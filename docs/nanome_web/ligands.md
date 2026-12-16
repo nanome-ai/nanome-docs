@@ -160,7 +160,7 @@ Nanome calculates these properties with RDKit on its server. You can also show S
 
 <Callout type="note" title="MolWeight is the exact mass">
 
-The **MolWeight** column (shown as **MW**) holds the monoisotopic mass, the sum of each atom's most abundant isotope. It's usually a little lower than the average molecular weight that suppliers and the RCSB list. For the 4CEO ligand G0T (C₃₀H₃₂N₂O₈), Nanome shows 548.216, while the RCSB lists a formula weight of 548.58.
+The **MolWeight** column (shown as **MW**) holds the monoisotopic mass: the sum of the masses of each atom's most abundant isotope. It's usually a little lower than the average molecular weight that suppliers and the RCSB list. For the 4CEO ligand G0T (C₃₀H₃₂N₂O₈), Nanome shows 548.216, while the RCSB lists a formula weight of 548.58.
 
 </Callout>
 

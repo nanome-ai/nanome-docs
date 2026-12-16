@@ -47,7 +47,7 @@ An example URL:
 nanome:///<base64-payload>
 ```
 
-Entering this URL in the browser would automatically launch Nanome from the Windows Registry (PC Setup Installer) or the in-VR web browser would automatically handle the commands.
+On a PC with Nanome installed by the PC Setup Installer, enter this URL in a browser to launch Nanome through the protocol registered in Windows. In Nanome's in-VR web browser, the commands run directly.
 
 Note: the 3rd forward-slash (`/`) in the URL is intentional and important.
 

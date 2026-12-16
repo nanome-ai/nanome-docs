@@ -17,7 +17,7 @@ model-indexing, one model per step.
 |--------|------------|--------|--------|
 | **PDB** | `.pdb` `.ent` | 👁 ✏️ ▶️ 🆕 | 💾 PDB |
 | **mmCIF / PDBx** | `.cif` `.mmcif` `.mcif`† `.bcif`† | 👁 ✏️ ▶️ 🆕 | — |
-| **SDF** | `.sdf` `.sd`† `.mol`† | 👁 ✏️ ▶️ | 💾 SDF |
+| **SDF** | `.sdf` `.sd`† | 👁 ✏️ ▶️ | 💾 SDF |
 | **MOL / MOL2** | `.mol`† `.mol2`† | 👁 ✏️ | — |
 | **SMILES** | `.smi` `.smiles` / typed | 👁 ✏️ | 💾 SMILES |
 | **XYZ** | `.xyz` | 👁 ✏️ ▶️ | — |

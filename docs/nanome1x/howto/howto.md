@@ -146,11 +146,11 @@ To find a session's log file, look for the session's starting time in the file n
 
 ## How to access Nanome on the Oculus Quest family of headsets
 
-Load Nanome onto the Oculus Quest or Oculus Quest 2 with any of a few different methods. In 2021, Nanome was added to the [Oculus App Lab](https://www.oculus.com/experiences/quest/3077598929010226/). To find it, search for Nanome in the Meta Horizon Store. The animation below shows the 2021 App Lab search on a smartphone.
+Load Nanome onto the Oculus Quest or Oculus Quest 2 with any of a few different methods. In 2021, Nanome was added to the Oculus App Lab, which Meta has since merged into the [Meta Horizon Store](https://www.oculus.com/experiences/quest/3077598929010226/). To find it, search for Nanome in the Meta Horizon Store. The animation below shows the 2021 App Lab search on a smartphone.
 
 <vimg src="howto-page/nanome_on_oculus_quest.gif" alt="Searching for Nanome in the Oculus phone app and opening its App Lab page" />
 
-For the easiest method of getting access to the software on your Quest device, download Nanome from Oculus App Lab. For other methods, such as sideloading, see the [Nanome Classic downloads](https://nanome.ai/versions#classic).
+For the easiest install on a Quest, download Nanome from the Meta Horizon Store. For other methods, such as sideloading, see the [Nanome Classic downloads](https://nanome.ai/versions#classic).
 
 ## How to use Oculus Dash
 

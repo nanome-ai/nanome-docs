@@ -82,7 +82,7 @@ For a click to count, keep the mouse movement to 4 pixels or less between pressi
 Hover to highlight the whole residue under the cursor, whether the cursor is on an atom, a bond or the ribbon. Click to add that residue to the selection, or to remove it when it's already selected. Click empty space to clear the selection, and double-click to zoom to a residue or an entry.
 
 <UiList label="Hover">
-<UiItem icon="droplet" name="Hovered residue" area="34.4,28.0,9.4,11.4">Outlined in blue, with a label giving the entry name, then the chain, residue and residue number, such as A|GLY'59. On an atom, the label adds the atom name.</UiItem>
+<UiItem icon="droplet" name="Hovered residue" area="34.4,28.0,9.4,11.4">Outlined in blue, with a two-line label: the entry name, then the chain, residue and residue number, such as A|GLY'59. On an atom, the label adds the atom name.</UiItem>
 </UiList>
 
 </ShotRow>

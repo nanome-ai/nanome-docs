@@ -109,7 +109,7 @@ For the full per-format list, with import and export capability, trajectory play
 
 </Accordion>
 
-<Accordion title="What file formats does Nanome support, and how do I import them?" teaser="PDB and SDF are the most stable, plus many more." tag="v1.24">
+<Accordion title="What file formats does Nanome support, and how do I import them?" teaser="PDB and SDF are the most stable, plus many more." tag="Classic">
 
 *For Nanome Classic (v1.24).*
 
@@ -123,7 +123,7 @@ We recommend making Nanome the default software for .pdb files. Then double-clic
 
 </Accordion>
 
-<Accordion title="What are the supported files and limits for trajectory (MD) files?" teaser="Formats, the 500-frame subsample, and atom counts by device." tag="v1.24">
+<Accordion title="What are the supported files and limits for trajectory (MD) files?" teaser="Formats, the 500-frame subsample, and atom counts by device." tag="Classic">
 
 *For Nanome Classic (v1.24). For trajectories in Nanome XR and Nanome Web, see [Supported File Formats](/nanome_web/fileformats#trajectory-molecular-dynamics).*
 

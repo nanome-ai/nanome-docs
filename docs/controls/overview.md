@@ -47,10 +47,10 @@ title: Nanome Controls
 **Joystick**
 
 <UiList label="Joystick">
-<UiItem name="Left stick" area="35.9,35.7,4.7,9.9">Modifier: rotate axes at MAX while clicked.</UiItem>
-<UiItem name="L3" area="37.0,38.2,2.4,5.0">Modifier: move axes at MAX while clicked.</UiItem>
-<UiItem name="Right stick" area="49.6,46.7,4.9,10.1">Set move axes to low preset.</UiItem>
-<UiItem name="R3" area="50.8,49.2,2.5,5.1">Modifier: rotate axes at MAX while clicked.</UiItem>
+<UiItem name="Left stick" area="35.9,35.7,4.7,9.9">Move left, right, forward and back.</UiItem>
+<UiItem name="L3" area="37.0,38.2,2.4,5.0">Press to jump to the highest move preset.</UiItem>
+<UiItem name="Right stick" area="49.6,46.7,4.9,10.1">Turn, and look up or down.</UiItem>
+<UiItem name="R3" area="50.8,49.2,2.5,5.1">Press to jump to the highest rotate preset.</UiItem>
 </UiList>
 
 **D-Pad**
@@ -88,7 +88,7 @@ title: Nanome Controls
 **Axes values preset**
 
 <UiList label="Axes values preset">
-<UiItem name="Presets">Low: Max = 1.5. Medium: Max = 3. High: Max = 5. Max: Max = 10.</UiItem>
+<UiItem name="Presets">Six speeds each for moving and rotating, from lowest to highest: 0.375, 0.75, 1.5, 2.5, 5 and 10.</UiItem>
 </UiList>
 
 </ShotRow>

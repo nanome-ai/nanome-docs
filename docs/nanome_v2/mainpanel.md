@@ -355,7 +355,7 @@ Nanome calculates the properties with RDKit on its server, and Nanome Web shows 
 
 <Callout type="note" title="MolWeight is the exact mass">
 
-**MolWeight** holds the monoisotopic mass, the sum of each atom's most abundant isotope. It's usually a little lower than the average molecular weight that suppliers and the RCSB list. For B96 in 1KV2, Nanome shows 527.290, while the RCSB lists a formula weight of 527.66.
+**MolWeight** holds the monoisotopic mass: the sum of the masses of each atom's most abundant isotope. It's usually a little lower than the average molecular weight that suppliers and the RCSB list. For B96 in 1KV2, Nanome shows 527.290, while the RCSB lists a formula weight of 527.66.
 
 </Callout>
 
