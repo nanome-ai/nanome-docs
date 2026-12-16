@@ -7,7 +7,7 @@ pageClass: n-wide
 
 <Callout type="note" title="Nanome XR, as of 2.7.1">
 
-This page covers the current release of Nanome. For Nanome Classic (v1.24), see
+Hardware for the current release of Nanome. For Nanome Classic (v1.24), see
 [Choosing Hardware (Nanome Classic)](/help/choosinghardware-classic).
 
 </Callout>
@@ -81,14 +81,14 @@ Nanome XR.
       <td>Meta Horizon managed services (HMS); ArborXR and ManageXR on top of it</td>
       <td>ArborXR, ManageXR, Samsung Knox Manage</td>
       <td>Apple Business Manager with an Apple MDM (Jamf, Mosyle, Intune, Omnissa)</td>
-      <td>Standard Windows endpoint management; headset MDMs do not manage PCs</td>
+      <td>Standard Windows endpoint management; PCs not managed by headset MDMs</td>
       <td>None needed</td>
     </tr>
     <tr>
       <th>MDM cost</th>
-      <td>HMS is free; ArborXR and ManageXR from $7 per headset per month</td>
+      <td>Free with HMS; ArborXR and ManageXR from $7 per headset per month</td>
       <td>ArborXR and ManageXR from $7 per headset per month</td>
-      <td>Depends on the MDM; Mosyle Business is free up to 30 devices, Jamf Now for the first 3</td>
+      <td>Depends on the MDM; Mosyle Business free up to 30 devices, Jamf Now for the first 3</td>
       <td>—</td>
       <td>—</td>
     </tr>
@@ -105,7 +105,7 @@ Nanome XR.
       <td>No</td>
       <td>No</td>
       <td>No</td>
-      <td>The download runs offline once unzipped; signing in needs a network</td>
+      <td>The download runs offline once unzipped; network needed to sign in</td>
       <td>No</td>
     </tr>
     <tr>
@@ -122,7 +122,7 @@ Nanome XR.
       <td>Collab or Full</td>
       <td>Collab or Full</td>
       <td>Collab or Full</td>
-      <td>Free Web Seat covers 3 workspaces and view-only collaboration</td>
+      <td>Free Web Seat, with 3 workspaces and view-only collaboration</td>
     </tr>
     <tr>
       <th>Price (US, September 2026)</th>
@@ -143,9 +143,9 @@ Nanome XR.
   </tbody>
 </table>
 
-Prices are list prices at the time of writing and change; the links above carry
-the current figure. MDM details, enrollment steps and network requirements are
-in [Getting Started](/getting-started#mdm).
+Prices are list prices at the time of writing. They change, so check the links
+above for the current figure. For MDM details, enrollment steps and network
+requirements, see [Getting Started](/getting-started#mdm).
 
 ## <AppIcon name="headset" /> Minimum and recommended Quest headsets {#quest-minimum-recommended}
 
@@ -157,8 +157,8 @@ in [Getting Started](/getting-started#mdm).
 When a scene needs more than its drawing budget, Nanome XR lowers the detail
 of the largest entries first, and hides whole entries if the scene stays far
 over budget. Quest 2 and Quest Pro get a little over half the Quest 3 drawing
-budget, so heavy scenes lose detail and hide entries sooner. The comfort
-tables below don't rate Quest 2 or Quest Pro.
+budget, so heavy scenes lose detail and hide entries sooner. No ratings for
+Quest 2 or Quest Pro in the comfort tables below.
 
 ## <AppIcon name="ban" /> Headsets not supported {#headsets-not-supported}
 
@@ -166,32 +166,32 @@ tables below don't rate Quest 2 or Quest Pro.
 
 ## <AppIcon name="mood-smile" /> All-in-one vs PCVR vs Web comfort comparison {#comfort-comparison}
 
-The tables below show how much structure each platform shows comfortably.
-'Shown Atom Count' is what's displayed in the workspace, not what's loaded.
+How much structure each platform shows comfortably. 'Shown Atom Count' means
+what's displayed in the workspace, not what's loaded.
 
 The ratings Comfortable, Moderate and Not recommended are Nanome's guidance
 for each platform, with nothing else on screen.
 
 <Accordion title="Notes 1 to 6 on the comfort tables" teaser="What the atom counts assume, and how the PCVR, Web, Galaxy XR and M5 columns are rated.">
 
-1. 'Shown Atom Count' only refers to the count of atoms displayed in the
-   workspace. Larger structures can be loaded within the workspace and hidden.
+1. 'Shown Atom Count': only the atoms displayed in the workspace. Larger
+   structures can be loaded within the workspace and hidden.
 2. Surfaces, cartoons, labels and images in the scene all add to what has to
    be drawn. The 'Shown Atom Count' column assumes nothing else is shown.
-3. Desktop is assumed to be "VR ready"; see the
-   [minimum and recommended PC specs](/help/pchardware). PCVR ratings carry
+3. The PCVR column assumes a "VR ready" desktop; see the
+   [minimum and recommended PC specs](/help/pchardware). Its ratings carry
    over from Nanome Classic (v1.24). Nanome XR sets no drawing budget on PCVR,
    so the PC's graphics card sets the limit.
-4. Web performance depends entirely on the computer's GPU, so the Web column
-   has no single rating. The example column shows an Apple M1 Max (32-core
-   GPU); a lower-end laptop GPU will sit a rating or two lower, and a desktop
+4. No single rating in the Web column, since Web performance depends entirely
+   on the computer's GPU. The example column shows an Apple M1 Max (32-core GPU).
+   Expect a lower-end laptop GPU to sit a rating or two lower, and a desktop
    GPU higher.
-5. Samsung Galaxy XR ratings are estimates. Nanome XR gives Galaxy XR the same
+5. Estimated ratings for Samsung Galaxy XR. Nanome XR gives Galaxy XR the same
    drawing budget as Quest 3, so the ratings match Quest 3's. Its Snapdragon
    XR2+ Gen 2 carries the same GPU as the Quest 3 clocked 15% higher, but its
    displays have about 3 times as many pixels. The 16 GB of memory (Quest 3:
    8 GB) helps large structures load.
-6. Ratings for Apple Vision Pro with M5 are projected from the M2 model.
+6. Apple Vision Pro with M5: ratings projected from the M2 model.
 
 </Accordion>
 
@@ -359,6 +359,6 @@ for each platform, with nothing else on screen.
   </tbody>
 </table>
 
-Keeping a session inside these numbers is covered in
+To keep a session inside these numbers, see
 [Keep it comfortable](/session-guide#comfort): hide what a scene doesn't need,
 keep surfaces small, and show atoms only for the part under discussion.

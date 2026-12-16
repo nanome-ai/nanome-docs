@@ -4,7 +4,7 @@ title: Nanome Web
 
 # Nanome Web
 
-Nanome Web is the browser version of Nanome, at [app.nanome.ai](https://app.nanome.ai). It opens the same projects, workspaces and scenes as the Nanome XR headset app, so a colleague on a laptop and a colleague in a headset can work in one workspace at the same time.
+The browser version of Nanome, at [app.nanome.ai](https://app.nanome.ai). Open the same projects, workspaces and scenes as in the Nanome XR headset app, so a colleague on a laptop and a colleague in a headset can work in one workspace at the same time.
 
 <ScreenMap src="nanome-web/workspace-overview.webp" alt="A workspace in Nanome Web" label="Top bar">
 <MapCard icon="home" title="Home" href="/nanome_web/home" side="top" area="12.9,2.5,3.4,4.4">The start page: workspace and project lists, search and joining by code.</MapCard>
@@ -13,7 +13,7 @@ Nanome Web is the browser version of Nanome, at [app.nanome.ai](https://app.nano
 <MapCard icon="tool" title="Tools" href="/mara/tools" side="top" area="32.3,2.5,3.1,4.4">MARA's tools, integrations, workflows and knowledge, including your custom tools.</MapCard>
 </ScreenMap>
 
-These pages describe Nanome Web as of Nanome release 2.7.1. The last line of the [account menu](/nanome_web/account) shows the web app's own version, which was 1.4.4 when these pages were written.
+These pages describe Nanome Web as of Nanome release 2.7.1. Find the web app's own version on the last line of the [account menu](/nanome_web/account); it was 1.4.4 when these pages were written.
 
 ## Pages in this section
 

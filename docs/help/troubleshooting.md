@@ -5,11 +5,11 @@ outline: [2, 3]
 
 # Troubleshooting
 
-Fixes for Nanome XR and Nanome Web: sign-in messages, the device limit, licenses, the network and sound. The ports, VPN and firewall steps for Nanome Classic (v1.24) are in [their own section](#classic) at the end.
+Fixes for Nanome XR and Nanome Web: sign-in messages, the device limit, licenses, the network and sound. For the ports, VPN and firewall steps for Nanome Classic (v1.24), see [their own section](#classic) at the end.
 
 <IconGrid label="Troubleshooting topics" :cols="3">
 <IconCard icon="alert-triangle" title="Sign-in messages" href="#sign-in">What each message means, and what to do next.</IconCard>
-<IconCard icon="devices" title="Device limit" href="#device-limit">Each license covers one device at a time.</IconCard>
+<IconCard icon="devices" title="Device limit" href="#device-limit">One device at a time per license.</IconCard>
 <IconCard icon="license" title="License" href="#license">No license for Nanome XR, or one about to expire.</IconCard>
 <IconCard icon="wifi" title="Network" href="#network">Nanome cloud checks, and on-prem deployments.</IconCard>
 <IconCard icon="volume" title="No sound" href="#audio">Your mic, muted people and device audio.</IconCard>
@@ -18,49 +18,49 @@ Fixes for Nanome XR and Nanome Web: sign-in messages, the device limit, licenses
 
 ## <AppIcon name="alert-triangle" /> Sign-in messages {#sign-in}
 
-Since release 2.7, the Nanome XR login screen says why a sign-in failed. **Details** shows the error code, HTTP status and time, which are worth including when you [contact support](/help/contact).
+Since release 2.7, the Nanome XR login screen says why a sign-in failed. Choose **Details** to see the error code, HTTP status and time, which are worth including when you [contact support](/help/contact).
 
 | The message is about | What to do |
 | --- | --- |
-| A wrong username or password | Check both. Forgotten passwords are reset at [home.nanome.ai](https://home.nanome.ai). |
-| An account that has to use the Code tab | Accounts created with Google, Microsoft or Apple, accounts that use SSO, and accounts with two-factor authentication sign in with the <Btn icon="key">Code</Btn> tab. [How the Code tab works](/nanome_v2/login#code). The Apple Vision Pro beta has no Code tab, so these accounts can't sign in there yet. |
+| A wrong username or password | Check both. Reset a forgotten password at [home.nanome.ai](https://home.nanome.ai). |
+| An account that has to use the Code tab | For accounts created with Google, Microsoft or Apple, accounts that use SSO, and accounts with two-factor authentication, sign in with the <Btn icon="key">Code</Btn> tab. [How the Code tab works](/nanome_v2/login#code). No Code tab in the Apple Vision Pro beta, so these accounts can't sign in there yet. |
 | An organization IP restriction | The organization only allows sign-in from certain networks. Try again from one of them, or ask the organization's Nanome admin. |
 | No license for Nanome XR | See [License](#license). |
 | A network problem | See [Network](#network). |
 
-[Login Screen](/nanome_v2/login#sign-in-messages) describes every button on the screen.
+For every button on the screen, see [Login Screen](/nanome_v2/login#sign-in-messages).
 
 ## <AppIcon name="devices" /> Device limit {#device-limit}
 
-Each Nanome license covers one device at a time.
+One device at a time per Nanome license.
 
-- **A Device Limit screen at sign-in** means the account is already in use on another device. The screen lists those sessions. Choose **Sign Out** on one of them, then **Retry**.
+- **A Device Limit screen at sign-in** means the account is already in use on another device. Choose **Sign Out** on one of the sessions the screen lists, then **Retry**.
 - **Signed out with a notice** can mean the same account signed in on another device. An expired license also signs out with a notice (see [License](#license)).
 
-On a shared headset, <Btn icon="outbound">Log Out</Btn> at the bottom of the [Settings tab](/nanome_v2/mainpanel#settings-tab) signs you out, so the next person starts with their own account.
+On a shared headset, sign out with <Btn icon="outbound">Log Out</Btn> at the bottom of the [Settings tab](/nanome_v2/mainpanel#settings-tab), so the next person starts with their own account.
 
 ## <AppIcon name="license" /> License {#license}
 
-- **No license for Nanome XR.** Working in a headset takes a Collab or Full seat. A free license covers the browser at [app.nanome.ai](https://app.nanome.ai), with 1 owned project, 3 owned workspaces and 5 structures per workspace.
+- **No license for Nanome XR.** To work in a headset, get a Collab or Full seat. On a free license, use the browser at [app.nanome.ai](https://app.nanome.ai), with 1 owned project, 3 owned workspaces and 5 structures per workspace.
 - **Assigning a seat.** An admin assigns licenses at home.nanome.ai under **Licenses** > **Assign Users**, using each user's account email. The license activates once that user confirms the email Nanome sends. Step by step: [Manage Licenses](/home.nanome.ai/licenses).
 - **Expiring soon.** Nanome warns when a license will expire within 30 days. When it expires, Nanome signs out with a notice.
 
-Every new account starts with a 14-day Full license trial. [Account Tiers](/home.nanome.ai/accounttiers) compares the seats and lists prices.
+A 14-day Full license trial with every new account. To compare the seats and see prices, go to [Account Tiers](/home.nanome.ai/accounttiers).
 
 ## <AppIcon name="wifi" /> Network {#network}
 
-The full checklist and the firewall allowlist for IT are in [Getting Started: Wi-Fi & network](/getting-started#network).
+For the full checklist and the firewall allowlist for IT, see [Getting Started: Wi-Fi & network](/getting-started#network).
 
 ### <AppIcon name="world" /> Nanome cloud (app.nanome.ai) {#network-cloud}
 
-These checks narrow down most connection problems.
+Checks that narrow down most connection problems.
 
 <Steps>
 
 1. **Read the sign-in message.** The login screen names network problems, such as no connection or a network that blocks the sign-in request.
 2. **Rule out a sign-in page.** Guest networks that ask for a browser sign-in (captive portals) block headset setup. A Quest also shows a no-internet message whenever it can't reach Meta, before Nanome opens.
-3. **Check the firewall.** Nanome needs outbound TCP 443 to `*.nanome.ai` and `*.nanome.com`, allowed by hostname, since the servers' IP addresses change. These hosts should also be exempt from TLS/SSL inspection.
-4. **Test the connection.** From the same network, `curl -v https://api.nanome.com` confirms port 443 is open (ping uses ICMP and doesn't test it). When a phone hotspot works and the office network doesn't, the office network is blocking something.
+3. **Check the firewall.** Allow outbound TCP 443 to `*.nanome.ai` and `*.nanome.com` by hostname, since the servers' IP addresses change. Exempt these hosts from TLS/SSL inspection too.
+4. **Test the connection.** From the same network, run `curl -v https://api.nanome.com` to confirm port 443 is open (ping uses ICMP and doesn't test it). When a phone hotspot works and the office network doesn't, the office network is blocking something.
 
 </Steps>
 
@@ -68,13 +68,13 @@ Collaboration and voice use the same secure WebSocket connection on TCP 443, so 
 
 ### <AppIcon name="server" /> On-prem or private VM {#network-on-prem}
 
-Only for Nanome v2 running on the organization's own VM. Its ports, DNS names and auth proxy are in [Getting Started: On-prem or private VM](/getting-started#on-prem), and installation is in Nanome's [v2 deployment guide](https://nanome.ai/deploy).
+Only for Nanome v2 running on the organization's own VM. For its ports, DNS names and auth proxy, see [Getting Started: On-prem or private VM](/getting-started#on-prem). For installation, see Nanome's [v2 deployment guide](https://nanome.ai/deploy).
 
 <AccordionGroup label="3 on-prem problems">
 
 <Accordion title="A headset can't reach Nanome's servers" teaser="Without internet access, headsets sign in through the auth proxy.">
 
-Headsets sign in and check licenses through Nanome's API at api.nanome.com. On an internal network that stops them from reaching it, point Meta Quest and Galaxy XR headsets at the auth proxy on the VM with a config file from the MDM: [auth proxy setup](/getting-started#on-prem). The proxy forwards their requests to api.nanome.com. Once the file is on the headset, Nanome shows **Nanome Routing unreachable** with **Read routing file on device**.
+Headsets sign in and check licenses through Nanome's API at api.nanome.com. On an internal network that stops them from reaching it, point Meta Quest and Galaxy XR headsets at the auth proxy on the VM with a config file from the MDM: [auth proxy setup](/getting-started#on-prem). The proxy forwards their requests to api.nanome.com. Once the file is on the headset, Nanome shows **Nanome Routing unreachable**: choose **Read routing file on device**.
 
 </Accordion>
 
@@ -103,7 +103,7 @@ docker compose up -d --wait
 ## <AppIcon name="volume" /> No sound {#audio}
 
 - **Nobody can hear you.** Check <Btn icon="microphone">Mic</Btn> in the [Users tab](/nanome_v2/mainpanel#user-settings): its meter moves when your mic picks up sound. The off-hand controller's primary button (**X**, or **A** when left-handed) also mutes you.
-- **You can't hear one person.** <Btn icon="volume-3">Mute</Btn> in that person's <AppIcon name="dots" /> menu, under **Users in workspace**, mutes them for you only. Check you haven't muted them.
+- **You can't hear one person.** Check you haven't muted them with <Btn icon="volume-3">Mute</Btn> in that person's <AppIcon name="dots" /> menu, under **Users in workspace**, which mutes them for you only.
 - **No sound at all.** Check the device's own audio: [sound problems in Windows](https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows), or the [Meta Quest Help Center](https://www.meta.com/help/quest/).
 
 ## <AppIcon name="headset" /> Nanome Classic (v1.24) {#classic}
@@ -236,7 +236,7 @@ Then create the VPN-enabled hotspot:
 <Tabs :labels="['Installed with Oculus', 'Installed with Steam']">
 <Tab>
 
-Click the three dots button, then **Details**. The location of Nanome is on the right.
+Click the three dots button, then **Details**. Find the location of Nanome on the right.
 
 <vimg src="howto-page/Path_Oculus0.png" alt="The three dots menu for Nanome in the Oculus app" />
 <vimg src="howto-page/Path_Oculus1.png" alt="Nanome's install location in the Oculus app" />

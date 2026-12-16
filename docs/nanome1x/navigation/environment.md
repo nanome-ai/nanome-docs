@@ -10,21 +10,21 @@ title: Environment
 
 <vimg src="navigating-page/Teleportation.gif" alt="Teleporting to new spots around a protein" />
 
-In addition to physically moving around in VR, users can teleport around the environment. Since version 1.24.6, teleporting is turned on with [Edit Position](/nanome1x/navigation/wristmenu) on the wrist menu. Users then point to a spot on the floor and press and hold the trigger button with their index finger.
+To get around the environment, move around physically in VR or teleport. Since version 1.24.6, turn teleporting on with [Edit Position](/nanome1x/navigation/wristmenu) on the wrist menu. Then point to a spot on the floor and press and hold the trigger button with your index finger.
 
 ## Scaling
 
 <vimg src="navigating-page/Scale_Molecule.gif" alt="Scaling a protein up and then down with both controllers" />
 
-In order to scale the environment or molecular structures, press down on the middle finger 'grip' button on each controller. Next, bring the controllers together to scale the environment smaller or pull them apart to scale the environment larger.
+To scale the environment or molecular structures, press down on the middle finger 'grip' button on each controller. Next, bring the controllers together to scale the environment smaller or pull them apart to scale the environment larger.
 
 ## Structure Grabbing & Moving
 
 <vimg src="navigating-page/Grab_Molecule.gif" alt="Grabbing a protein and moving it" />
 
-In order to grab a structure, reach out and press the middle finger 'grip' button on one of the left or right controllers. Users can also grab structures from a distance by pointing their ray/laser and then pressing the 'grip' button.
+To grab a structure, reach out and press the middle finger 'grip' button on the left or right controller. To grab a structure from a distance, point your ray/laser at it and then press the 'grip' button.
 
-Once the structure is grabbed, users can use the joystick or touchpad of their controllers to move the structure closer or further away from them.
+Once you've grabbed the structure, use the joystick or touchpad of your controllers to move it closer to you or further away.
 
 ## Entry List Grabbing & Scaling {#entry-menu-grabbing-scaling}
 

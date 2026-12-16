@@ -4,33 +4,33 @@ title: Deep Linking
 
 # Deep Linking
 
-Deep linking (also known as application protocol) enables 3rd party applications to construct a URL to automatically launch Nanome with various parameters, files, and scripts programmatically.
+Deep linking (also known as application protocol): a way for 3rd party applications to construct a URL that automatically launches Nanome with various parameters, files, and scripts programmatically.
 
-An example of this would be having a Molecular Database Partner or customer's internal web application that could have a button to "Open in Nanome" for a single or specific set of molecules. Clicking the button would prompt the user to launch the pre-installed Nanome Application and immediately load the files into the corresponding Nanome room.
+An example: a Molecular Database Partner or customer's internal web application with a button to "Open in Nanome" for a single or specific set of molecules. Clicking the button would prompt the user to launch the pre-installed Nanome Application and immediately load the files into the corresponding Nanome room.
 
-Please note that:
+Requirements and limits:
 
-1. The deep linking/app protocol requires the Nanome application to be downloaded and requires Windows registry binding. Thus, users who want to use this method will need to have installed Nanome Classic with the Windows installer from the [Nanome Classic downloads](https://nanome.ai/versions#classic).
+1. The deep linking/app protocol requires the Nanome application to be downloaded and requires Windows registry binding. So, to use this method, install Nanome Classic with the Windows installer from the [Nanome Classic downloads](https://nanome.ai/versions#classic).
 
-2. All-in-one headsets support this deep linking protocol only through the Nanome in-VR web browser.
+2. All-in-one headsets: supported only through the Nanome in-VR web browser.
 
 ## Use cases
 
 - Loading a single file
 
-> A scientist visits a web page that is showing a single molecule or project with information about it. Clicking the "Open in Nanome" button would launch Nanome and automatically load in a PDB, Nanome/PyMOL session file, or any of our supported file types.
+> For a scientist on a web page showing a single molecule or project with information about it, clicking the "Open in Nanome" button would launch Nanome and automatically load in a PDB, Nanome/PyMOL session file, or any of our supported file types.
 
 <a href="https://open.nanome.ai/#/W3sidHlwZSI6ImxvYWQiLCJzb3VyY2VzIjpbeyJ0eXBlIjoiaHR0cCIsInBhdGgiOiJodHRwczovL2ZpbGVzLnJjc2Iub3JnL2Rvd25sb2FkLzZMVTcuY2lmIn1dfV0=" class="btn">Open a single file in Nanome</a>
 
 - Loading multiple files
 
-> A scientist visits a web page that has many ligands and a protein. The scientist could then select several compounds and click "Open in Nanome". The Nanome application launches automatically loading in the ligands aligned to the protein.
+> On a web page that has many ligands and a protein, a scientist could select several compounds and click "Open in Nanome". The Nanome application would then launch, automatically loading in the ligands aligned to the protein.
 
 <a href="https://open.nanome.ai/#/W3sidHlwZSI6ImxvYWQiLCJzb3VyY2VzIjpbeyJ0eXBlIjoiaHR0cCIsInBhdGgiOiJodHRwczovL2ZpbGVzLnJjc2Iub3JnL2Rvd25sb2FkLzZMVTcuY2lmIn0seyJ0eXBlIjoiaHR0cCIsInBhdGgiOiJodHRwczovL2ZpbGVzLnJjc2Iub3JnL2Rvd25sb2FkLzVDRU8uY2lmIn1dfV0=" class="btn">Open multiple files in Nanome</a>
 
 - Run a script
 
-> A scientist can click a button in the web browser and it would load and run a Nanome Macro (written in Lua) in the room and apply changes such as changing the molecular representation for the secondary structure. [The Lua script](#run-script-functions-lua-directly) is below.
+> A scientist can click a button in the web browser and it would load and run a Nanome Macro (written in Lua) in the room and apply changes such as changing the molecular representation for the secondary structure. See [the Lua script](#run-script-functions-lua-directly) below.
 
 <a href="https://open.nanome.ai/#/W3sidHlwZSI6InNjcmlwdCIsInNjcmlwdCI6IlxuICAgICAgICAgICAgZnVuY3Rpb24gbWFpbiAoKVxuICAgICAgICAgICAgICAgIGlmIExpc3RfTGVuZ3RoKFNlbGVjdGlvbl9HZXRDb21wbGV4ZXMoKSkgPD0gMCB0aGVuXG4gICAgICAgICAgICAgICAgICAgIHJldHVybiBcIkVycm9yOiBObyBTdHJ1Y3R1cmUgU2VsZWN0ZWRcIlxuICAgICAgICAgICAgICAgIGVuZFxuICAgICAgICAgICAgICAgIENvbW1hbmRfU2V0UmliYm9uc1JlbmRlcihcInNlY29uZGFyeS1zdHJ1Y3R1cmVzXCIpXG4gICAgICAgICAgICAgICAgQ29tbWFuZF9TZXRTdXJmYWNlc1RyYW5zcGFyZW5jeSgwLjUpXG4gICAgICAgICAgICAgICAgQ29tbWFuZF9Db2xvcmluZ0F0b21zQm9uZHMoXCJkZWZhdWx0XCIsIG5pbCwgbmlsLCB0cnVlKVxuICAgICAgICAgICAgICAgIENvbW1hbmRfQ29sb3JpbmdSaWJib25zKFwiZGVmYXVsdFwiKVxuICAgICAgICAgICAgICAgIENvbW1hbmRfQ29sb3JpbmdTdXJmYWNlcyhcImRlZmF1bHRcIilcbiAgICAgICAgICAgICAgICByZXR1cm4gXCJTdWNjZXNzXCJcbiAgICAgICAgICAgIGVuZCJ9XQ==" class="btn">Run a script in Nanome</a>
 
@@ -39,9 +39,9 @@ Please note that:
 
 ### Constructing the URL
 
-Each URL is `nanome:///` followed by the base64-encoded JSON of your commands.
+Start each URL with `nanome:///`, followed by the base64-encoded JSON of your commands.
 
-An example URL looks like:
+An example URL:
 
 ```text
 nanome:///<base64-payload>
@@ -51,7 +51,7 @@ Entering this URL in the browser would automatically launch Nanome from the Wind
 
 Note: the 3rd forward-slash (`/`) in the URL is intentional and important.
 
-To create the URL, first create the commands JSON. This one loads the protein mmCIF file of PDB 6LU7 (SARS-CoV-2 main protease):
+To create the URL, first create the commands JSON. For example, to load the protein mmCIF file of PDB 6LU7 (SARS-CoV-2 main protease):
 
 ```js
 const commands = [
@@ -67,24 +67,24 @@ const commands = [
 ]
 ```
 
-Now the JSON needs to be stringified and base64 encoded (btoa) then executed using the window.open() function:
+Next, stringify the JSON and base64 encode it (btoa), then execute it using the window.open() function:
 
 ```js
 const deepLink = "nanome:///" + btoa(JSON.stringify(commands))
 window.open(deepLink)
 ```
 
-Wrapping this entire thing into a function to be triggered on a button press in javascript would enable your web platform to automatically push data to Nanome as described.
+To enable your web platform to automatically push data to Nanome as described, wrap this entire thing into a function to be triggered on a button press in javascript.
 
-If you are accessing the button from inside the Nanome in-VR web browser, then only the link is needed. You can detect if the source of the request is coming from the Nanome in-VR web browser by looking at the UserAgent for the website requests and seeing the Nanome version.
+If you are accessing the button from inside the Nanome in-VR web browser, you only need the link. To detect if the source of the request is coming from the Nanome in-VR web browser, look at the UserAgent for the website requests and check for the Nanome version.
 
 Example button:
 
 <a href="nanome:///W3sidHlwZSI6ImxvYWQiLCJzb3VyY2VzIjpbeyJ0eXBlIjoiaHR0cCIsInBhdGgiOiJodHRwczovL2ZpbGVzLnJjc2Iub3JnL2Rvd25sb2FkLzZMVTcuY2lmIn1dfV0=" class="btn">Open in Nanome Example Button</a>
 
-Alternatively, you can pass it through Nanome's landing page by adding the base64 part of your link (everything after nanome:///) to the end of https://open.nanome.ai/#/.
+Alternatively, pass it through Nanome's landing page by adding the base64 part of your link (everything after nanome:///) to the end of https://open.nanome.ai/#/.
 
-An example is below:
+An example:
 
 <a href="https://open.nanome.ai/#/W3sidHlwZSI6ImxvYWQiLCJzb3VyY2VzIjpbeyJ0eXBlIjoiaHR0cCIsInBhdGgiOiJodHRwczovL2ZpbGVzLnJjc2Iub3JnL2Rvd25sb2FkLzZMVTcuY2lmIn1dfV0=" class="btn">Open using Nanome landing page</a>
 
@@ -116,7 +116,7 @@ window.open(deepLink)
 
 ### Run script functions (Lua) directly
 
-Runs Nanome Macro (Lua) commands directly in the JSON. See the [Nanome Macro documentation](https://github.com/nanome-ai/nanome-macros/blob/master/Documentation/API.md) for supported Macro Script commands.
+Run Nanome Macro (Lua) commands directly in the JSON. For supported Macro Script commands, see the [Nanome Macro documentation](https://github.com/nanome-ai/nanome-macros/blob/master/Documentation/API.md).
 
 ```js
 const commands = [
@@ -173,6 +173,6 @@ window.open(deepLink)
 
 ## Additional Notes
 
-- The Nanome in-VR web browser catches the data/type and handles it so this works on all-in-one devices. This does not work on the all-in-one VR/AR devices' native browser due to them not exposing the necessary browser APIs.
-- Sequential commands are stored in a collection that implies order.
-- Opening a Session file (Nanome, PyMOL, MOE, Maestro) or Spatial recording will prompt to clear your existing room if you already have Nanome open.
+- Support on all-in-one devices through the Nanome in-VR web browser, which catches the data/type and handles it. No support on the all-in-one VR/AR devices' native browser, because those don't expose the necessary browser APIs.
+- Store sequential commands in a collection that implies order.
+- A prompt to clear your existing room when opening a Session file (Nanome, PyMOL, MOE, Maestro) or Spatial recording, if you already have Nanome open.

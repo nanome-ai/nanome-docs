@@ -4,7 +4,7 @@ title: Account Management and Billing
 
 # Account Management and Billing
 
-You manage your account and billing at [home.nanome.ai](https://home.nanome.ai). There you can view your account information, manage billing information, see your billing history, upgrade your account, assign licenses and manage team members.
+Manage your account and billing at [home.nanome.ai](https://home.nanome.ai). There, view your account information, manage billing information, see your billing history, upgrade your account, assign licenses and manage team members.
 
 <IconGrid label="Account management" :cols="3">
 <IconCard icon="list" title="Licenses" href="/home.nanome.ai/licenses">Assign licenses to people, or take them back.</IconCard>
@@ -17,7 +17,7 @@ You manage your account and billing at [home.nanome.ai](https://home.nanome.ai).
 
 ## <AppIcon name="upload" /> Quick Drop {#quickdrop}
 
-Drag and drop files into the Quick Drop section to load them into Nanome Classic. They're ready the next time you open Nanome Classic on your headset or computer. [Quick Drop](/nanome1x/integration/quickdrop) has the details.
+Drag and drop files into the Quick Drop section to load them into Nanome Classic. They're ready the next time you open Nanome Classic on your headset or computer. For details, see [Quick Drop](/nanome1x/integration/quickdrop).
 
 Supported file types:
 

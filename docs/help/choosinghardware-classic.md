@@ -7,7 +7,7 @@ pageClass: n-wide
 
 <Callout type="note" title="Nanome Classic, v1.24">
 
-Everything on this page applies to **Nanome Classic (v1.24)**. For the current
+Hardware guidance for **Nanome Classic (v1.24)**. For the current
 release, see [Choosing Hardware](/help/choosinghardware).
 
 </Callout>
@@ -134,7 +134,7 @@ release, see [Choosing Hardware](/help/choosinghardware).
             <td>$1100, optional vive business annual fee</td>
             <td>$499</td>
             <td>$380</td>
-            <td>Link cables can be purchased for $30-$100 + PC</td>
+            <td>Link cables for $30-$100 + PC</td>
             <td></td>
         </tr>
         <tr>
@@ -164,22 +164,22 @@ release, see [Choosing Hardware](/help/choosinghardware).
 
 ## <AppIcon name="ban" /> Headsets not supported {#headsets-not-supported}
 
-**Meta Quest 1**, originally sold as Oculus Quest, is not supported. It does not appear as
-a supported platform on any current Nanome store listing. Meta Quest 2 is the oldest
+**Meta Quest 1**, originally sold as Oculus Quest, is not supported, and doesn't appear
+as a supported platform on any current Nanome store listing. Meta Quest 2 is the oldest
 all-in-one headset Nanome supports.
 
 ## <AppIcon name="mood-smile" /> All-in-one (Quest Pro, Quest 2 and Focus 3) vs PCVR {#comfort-comparison}
 
-The tables below give a brief overview of what the Meta Quest Pro, Meta Quest 2 and Vive Focus 3 can do compared with desktop VR.
+A brief overview of what the Meta Quest Pro, Meta Quest 2 and Vive Focus 3 can do, compared with desktop VR.
 
 <Accordion title="Notes 1 to 3 on the tables" teaser="What the atom counts assume, and what counts as VR-ready.">
 
-1. ‘Shown Atom Count’ only refers to the count of atoms displayed in the workspace and larger
+1. ‘Shown Atom Count’: only the atoms displayed in the workspace. Larger
 structures can be loaded within the workspace in the Meta Quest 2 & Vive Focus 3.
 2. Surfaces (on/off), secondary structures (ribbons on/off), and supplemental materials
-(PDF/JPEGs, whiteboards, web browsers, labels) all affect performance in different ways
-significantly. ‘Shown Atom Count’ column is given assuming nothing else is displayed in the scene.
-3. Desktop is assumed to be “VR ready”; see the [minimum and recommended PC specs](/help/pchardware).
+(PDF/JPEGs, whiteboards, web browsers, labels) all affect performance significantly, each
+in a different way. The ‘Shown Atom Count’ column assumes nothing else is displayed in the scene.
+3. The PCVR column assumes a “VR ready” desktop; see the [minimum and recommended PC specs](/help/pchardware).
 
 </Accordion>
 

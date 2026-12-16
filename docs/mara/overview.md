@@ -4,7 +4,7 @@ title: MARA Overview
 
 # MARA
 
-**MARA** (Molecular Analysis and Reasoning Assistant) is Nanome's AI assistant. You ask in plain language, and MARA picks the tools that answer the question, runs them, and returns the results as text, files, tables, plots and 3D structures.
+**MARA** (Molecular Analysis and Reasoning Assistant) is Nanome's AI assistant. Ask in plain language, and MARA picks the tools that answer the question, runs them, and returns the results as text, files, tables, plots and 3D structures.
 
 ## Where MARA is {#where-mara-is}
 
@@ -17,7 +17,7 @@ title: MARA Overview
 
 ## <AppIcon name="message-2-share" /> What you can ask {#what-you-can-ask}
 
-The example chats on the [Conversations](/mara/conversations#examples) page show one complete task for each field:
+For one complete task in each field, see the example chats on the [Conversations](/mara/conversations#examples) page:
 
 <IconGrid label="Example chats">
 <IconCard icon="hexagons" title="Cheminformatics" href="/mara/conversations#examples">Calculate molecular properties, analyze SAR data, visualize data.</IconCard>
@@ -26,35 +26,35 @@ The example chats on the [Conversations](/mara/conversations#examples) page show
 <IconCard icon="atom" title="Comp Chemistry" href="/mara/conversations#examples">Process molecular dynamics trajectories, calculate distances, prepare structures.</IconCard>
 </IconGrid>
 
-More tasks by kind, and what MARA does with tables and structures, are under [What MARA can do](/mara/features).
+For more tasks by kind, and what MARA does with tables and structures, see [What MARA can do](/mara/features).
 
 ## <AppIcon name="device-vision-pro" /> In Nanome XR {#in-nanome-xr}
 
 <ShotRow src="mara/xr-mara-buttons.webp" alt="The Wrist Menu and the Tools Panel in a headset, with MARA's buttons on each">
 
 <UiList label="MARA in Nanome XR">
-<UiItem icon="sparkles" name="MARA on the Wrist Menu" href="#talking-to-mara" area="18.0,78.9,6.4,11.5">Opens MARA and starts listening.</UiItem>
+<UiItem icon="sparkles" name="MARA on the Wrist Menu" href="#talking-to-mara" area="18.0,78.9,6.4,11.5">Open MARA, already listening.</UiItem>
 <UiItem icon="sparkles" name="Open MARA" href="#talking-to-mara" area="90.2,72.2,1.8,3.3">At the bottom of the Tools Panel. The same as the Wrist Menu button.</UiItem>
-<UiItem icon="tool" name="MARA Tools" href="/nanome_v2/toolspanel#mara-tools" area="90.2,53.5,1.8,3.3">In the Tools Panel, in beta. Runs your MARA tools from the headset.</UiItem>
+<UiItem icon="tool" name="MARA Tools" href="/nanome_v2/toolspanel#mara-tools" area="90.2,53.5,1.8,3.3">In the Tools Panel, in beta. Run your MARA tools from the headset.</UiItem>
 </UiList>
 
 </ShotRow>
 
 ### Talking to MARA {#talking-to-mara}
 
-In a headset, MARA changes how the workspace is drawn when you ask out loud. Changes to the selection aren't supported yet.
+In a headset, ask MARA out loud to change how the workspace is drawn. No support yet for changes to the selection.
 
 <Steps>
 
 1. Open MARA from the Wrist Menu or the Tools Panel, or press the off-hand controller's second button (**Y**, or **B** when left-handed) once a workspace is open.
-2. MARA shows **Listening...** and writes out what you say as you speak. **Cancel** stops without sending.
+2. MARA shows **Listening...** and writes out what you say as you speak. To stop without sending, select **Cancel**.
 3. When you finish, MARA shows your request, then **MARA Processing...**, then its answer, and the workspace changes.
-4. **New** asks something else. **Close** puts MARA away.
+4. Select **New** to ask something else, or **Close** to put MARA away.
 
 </Steps>
 
-- MARA needs the headset's microphone. Without permission, it says so instead of listening.
-- Its buttons need Editor access to the workspace.
+- Headset microphone required. Without permission to use it, MARA says so instead of listening.
+- Editor access to the workspace required for MARA's buttons.
 
 ## <AppIcon name="code" /> For administrators and developers {#administrators-and-developers}
 

@@ -14,9 +14,9 @@ classic: true
 
 ## <AppIcon name="device-vision-pro" /> Recommended headsets {#headsets}
 
-These headsets are for Nanome Classic. For Nanome XR on Meta Quest, Quest 2
-and Quest Pro are the minimum and Quest 3 and 3S are recommended, as
-[Choosing Hardware](/help/choosinghardware#quest-minimum-recommended) explains.
+Headsets for Nanome Classic. For Nanome XR on Meta Quest, see
+[Choosing Hardware](/help/choosinghardware#quest-minimum-recommended): Quest 2
+and Quest Pro are the minimum, and Quest 3 and 3S are recommended.
 
 <vimg src="gettingStarted-page/SupportedHeadsets2023-2.png" alt="Supported headsets" />
 

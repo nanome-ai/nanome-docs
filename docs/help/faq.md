@@ -25,7 +25,7 @@ Answers tagged **Classic** describe Nanome Classic (v1.24), the earlier headset 
 
 <Accordion title="What is Nanome?" teaser="Collaborative molecular modeling for researchers, in a headset or a browser.">
 
-Nanome is a collaborative molecular modeling tool made for professional researchers working on structures and proteins at the nano scale. It runs in a headset as Nanome XR and in a browser as Nanome Web, with MARA, Nanome's AI assistant, built in. You can analyze the 3D arrangement of molecules from inside a protein binding pocket, surround yourself with crystal data, or show your ligand design to colleagues in the same virtual room. It's made for structural biologists, crystallographers, computational chemists, medicinal chemists and protein engineers.
+A collaborative molecular modeling tool made for professional researchers working on structures and proteins at the nano scale. Nanome runs in a headset as Nanome XR and in a browser as Nanome Web, with MARA, Nanome's AI assistant, built in. You can analyze the 3D arrangement of molecules from inside a protein binding pocket, surround yourself with crystal data, or show your ligand design to colleagues in the same virtual room. Made for structural biologists, crystallographers, computational chemists, medicinal chemists and protein engineers.
 
 </Accordion>
 
@@ -43,19 +43,19 @@ Nanome Classic supports up to 20 collaborators in VR in a room at once, and up t
 
 <Accordion title="What VR headsets does Nanome support?" teaser="Meta Quest 2, 3, 3S and Pro, Samsung Galaxy XR, Apple Vision Pro, and Windows PCs over Meta Link.">
 
-Nanome XR runs on Meta Quest 3 and 3S, Samsung Galaxy XR, Apple Vision Pro, and Windows PCs over Meta Link. It also runs on Meta Quest 2 and Quest Pro, the minimum Quest headsets for Nanome XR. Quest 3 and 3S are recommended: Quest 2 and Quest Pro have a little over half the Quest 3 drawing budget, so detail drops sooner as a scene grows. [Choosing Hardware](/help/choosinghardware#quest-minimum-recommended) compares them. The older list for Nanome Classic is on [Hardware Requirements](/help/hardwarerequirements).
+Nanome XR runs on Meta Quest 3 and 3S, Samsung Galaxy XR, Apple Vision Pro, and Windows PCs over Meta Link. It also runs on Meta Quest 2 and Quest Pro, the minimum Quest headsets for Nanome XR. Quest 3 and 3S are recommended: Quest 2 and Quest Pro have a little over half the Quest 3 drawing budget, so detail drops sooner as a scene grows. For a comparison, see [Choosing Hardware](/help/choosinghardware#quest-minimum-recommended). For the older list for Nanome Classic, see [Hardware Requirements](/help/hardwarerequirements).
 
 </Accordion>
 
 <Accordion title="What are the system requirements to run Nanome in VR?" teaser="Minimum and recommended PC specs." tag="Classic">
 
-The minimum and recommended specs are on [PC Hardware](/help/pchardware).
+For the minimum and recommended specs, see [PC Hardware](/help/pchardware).
 
 </Accordion>
 
 <Accordion title="Can I use Nanome on Mac or Linux?" teaser="Yes, with Nanome Web in a browser.">
 
-[Nanome Web](/nanome_web/overview) runs in a web browser at app.nanome.ai, so a Mac or Linux computer can open the same workspaces as a headset.
+Yes, in a browser. On a Mac or Linux computer, open [Nanome Web](/nanome_web/overview) at app.nanome.ai to reach the same workspaces as a headset.
 
 Nanome Classic ran on Windows for PC VR, and on all-in-one headsets such as the Meta Quest Pro, Meta Quest 2 or Vive Focus 3.
 
@@ -63,7 +63,7 @@ Nanome Classic ran on Windows for PC VR, and on all-in-one headsets such as the 
 
 <Accordion title="If I don't have a VR device, can I still use Nanome?" teaser="Yes, with Nanome Web in a browser.">
 
-Yes. [Nanome Web](/nanome_web/overview) at app.nanome.ai opens the same workspaces in a browser, and works alongside people in headsets.
+Yes. Open the same workspaces in a browser with [Nanome Web](/nanome_web/overview) at app.nanome.ai, and work alongside people in headsets.
 
 Nanome Classic had a 2D desktop mode for users without VR devices: you joined a room from a 2D interface and moved a camera with the mouse and keyboard, to spectate and record sessions without interacting with structures. It's on Steam, and in Nanome Classic downloaded from our website. It's on Oculus too, but needs a headset connected.
 
@@ -83,15 +83,15 @@ Yes. Nanome XR and Nanome Web sign in, check your license and open workspaces ov
 
 <Accordion title="Where can I download Nanome?" teaser="See Download &amp; install in Getting Started.">
 
-[Download &amp; install](/getting-started#install) covers Nanome XR on each headset.
+For Nanome XR on each headset, see [Download &amp; install](/getting-started#install).
 
-Nanome Classic is free to download from all major VR stores, including Oculus, Steam and VivePort, or directly from the [Versions page](https://nanome.ai/versions). Premium versions with upgraded features are for sale on our website.
+Download Nanome Classic free from all major VR stores, including Oculus, Steam and VivePort, or directly from the [Versions page](https://nanome.ai/versions). Premium versions with upgraded features are for sale on our website.
 
 </Accordion>
 
 <Accordion title="How do I update Nanome to the latest version?" teaser="See Download &amp; install in Getting Started.">
 
-[Download &amp; install](/getting-started#install) covers updates for Nanome XR on each headset. For Nanome Classic, the [Nanome update guide](https://drive.google.com/file/d/1x6LEc1-kV3yp9XYgSqxnIsU8iv1ou4fk/view?usp=sharing) has the steps.
+To update Nanome XR on each headset, see [Download &amp; install](/getting-started#install). For Nanome Classic, follow the steps in the [Nanome update guide](https://drive.google.com/file/d/1x6LEc1-kV3yp9XYgSqxnIsU8iv1ou4fk/view?usp=sharing).
 
 </Accordion>
 
@@ -103,29 +103,29 @@ Nanome Classic is free to download from all major VR stores, including Oculus, S
 
 <Accordion title="What file formats does Nanome Web support?" teaser="Structures, session files, trajectories and DX maps.">
 
-In short, Nanome Web imports structures (PDB, mmCIF, SDF, SMILES, XYZ, PQR, PDBQT, and MOL/MOL2 through a MARA tool), session files (MAE, MOE, PSE), trajectories (GRO, XTC, TRR, DCD), and DX electrostatic maps. Molecule export is single-frame, to PDB, SDF, or SMILES.
+In short, Nanome Web imports structures (PDB, mmCIF, SDF, SMILES, XYZ, PQR, PDBQT, and MOL/MOL2 through a MARA tool), session files (MAE, MOE, PSE), trajectories (GRO, XTC, TRR, DCD), and DX electrostatic maps. Molecule export: single-frame, to PDB, SDF, or SMILES.
 
-The full per-format list, with import and export capability, trajectory playback and per-release changes, is on [Supported File Formats](/nanome_web/fileformats).
+For the full per-format list, with import and export capability, trajectory playback and per-release changes, see [Supported File Formats](/nanome_web/fileformats).
 
 </Accordion>
 
 <Accordion title="What file formats does Nanome support, and how do I import them?" teaser="PDB and SDF are the most stable, plus many more." tag="v1.24">
 
-*This answer describes Nanome Classic (v1.24).*
+*For Nanome Classic (v1.24).*
 
 Nanome supports .pdb and .sdf, and has limited compatibility with other atomic coordinate files, like .cif. The .pdb and .sdf formats are the most stable, and we keep improving the parser's handling of anomalies.
 
 The full list of supported file formats: .pdb, .cif, .mmcif, .sdf, .mol, .xyz, .mol2, .ccp4, .dsn6, .dcd, .gro, .pqr, .trr, .xtc, .psf, .pse, .nanome, .png, .jpg, .jpeg, .pdf
 
-Structures can be imported directly from the RCSB Protein Data Bank, PubChem, DrugBank and other online databases from the VR Molecular Loading Menu.
+Import structures directly from the RCSB Protein Data Bank, PubChem, DrugBank and other online databases from the VR Molecular Loading Menu.
 
-We recommend making Nanome the default software for .pdb files. Double-clicking a local .pdb then opens it in Nanome.
+We recommend making Nanome the default software for .pdb files. Then double-click a local .pdb to open it in Nanome.
 
 </Accordion>
 
 <Accordion title="What are the supported files and limits for trajectory (MD) files?" teaser="Formats, the 500-frame subsample, and atom counts by device." tag="v1.24">
 
-*This answer describes Nanome Classic (v1.24). For trajectories in Nanome XR and Nanome Web, see [Supported File Formats](/nanome_web/fileformats#trajectory-molecular-dynamics).*
+*For Nanome Classic (v1.24). For trajectories in Nanome XR and Nanome Web, see [Supported File Formats](/nanome_web/fileformats#trajectory-molecular-dynamics).*
 
 | File Type | Description                                      | Source Software      |
 | --------- | ------------------------------------------------ | -------------------- |
@@ -136,7 +136,7 @@ We recommend making Nanome the default software for .pdb files. Double-clicking 
 | XTC       | Trajectory File (Compressed)                     | GROMACS              |
 | TRR       | Trajectory File (Lossless) (XDR backend)         | GROMACS              |
 
-Most molecular dynamics data comes as 2 files loaded in parallel: the topology file and the position coordinate file. Trajectories play back from the Advanced Menu of the Entry list for the loaded trajectory.
+Most molecular dynamics data comes as 2 files loaded in parallel: the topology file and the position coordinate file. Play back a trajectory from the Advanced Menu of the Entry list for the loaded trajectory.
 
 Nanome subsamples a molecular dynamics file to 500 frames. How many atoms a system can have depends on the device's hardware. A PCVR setup can play back rather large simulated systems at 500 frames (e.g., 200,000 to 300,000 atoms), while a standalone headset supports a much smaller system (e.g., 5,000 to 6,000 atoms).
 
@@ -150,10 +150,10 @@ We recommend keeping systems small, with only the atoms relevant to the collabor
 
 <Accordion title="Are there any limitations for Nanome Vault file storage?" teaser="No file size limit, but the client has to load what you store." tag="Classic">
 
-Nanome Vault has no particular file size limit. The limits come from the Nanome client loading files that are too large, in number of atoms and bonds or in sheer file size.
+No particular file size limit in Nanome Vault. The limits come from the Nanome client loading files that are too large, in number of atoms and bonds or in sheer file size.
 
-- Loading from Nanome Vault has more latency than loading locally, which is expected.
-- Only files the Nanome client officially supports can be uploaded to Nanome Vault.
+- Expect more latency loading from Nanome Vault than loading locally.
+- Uploads to Nanome Vault: only files the Nanome client officially supports.
 - Some larger OBJ files loaded through Nanome Vault struggle or fail to load. We recommend keeping OBJ files under 100,000 vertices.
 
 </Accordion>
@@ -166,19 +166,19 @@ Nanome Vault has no particular file size limit. The limits come from the Nanome 
 
 <Accordion title="How does the Nanome licensing system work? Isn't Nanome free?" teaser="The browser is free. Headsets take a Collab or Full seat.">
 
-A free license covers Nanome in the browser at app.nanome.ai, with 1 owned project, 3 owned workspaces and 5 structures per workspace. Working in a headset takes a Collab or Full seat, and every new account starts with a 14-day Full license trial. [Account Tiers](/home.nanome.ai/accounttiers) compares the seats and lists prices.
+On a free license, use Nanome in the browser at app.nanome.ai, with 1 owned project, 3 owned workspaces and 5 structures per workspace. To work in a headset, get a Collab or Full seat; every new account starts with a 14-day Full license trial. To compare the seats and see prices, go to [Account Tiers](/home.nanome.ai/accounttiers).
 
 </Accordion>
 
 <Accordion title="Can my team get a free trial?" teaser="Yes. Every new account starts with a 14-day trial.">
 
-Every new account at app.nanome.ai starts with a 14-day Full license trial. For a trial for your team, whether for research, training or presentations, use **Contact us** on [nanome.ai/pricing](https://nanome.ai/pricing#contact-form). Nanome's team also gives [live demos](https://nanome.ai/demo/).
+Yes. Every new account at app.nanome.ai starts with a 14-day Full license trial. For a trial for your team, whether for research, training or presentations, use **Contact us** on [nanome.ai/pricing](https://nanome.ai/pricing#contact-form). Nanome's team also gives [live demos](https://nanome.ai/demo/).
 
 </Accordion>
 
 <Accordion title="Can I use this for my school?" teaser="Yes, through the academic program.">
 
-Yes. [nanome.ai/edu](https://nanome.ai/edu) explains how.
+Yes. To find out how, see [nanome.ai/edu](https://nanome.ai/edu).
 
 </Accordion>
 
@@ -190,13 +190,13 @@ Yes. For a site license quote, use **Contact us** on [nanome.ai/pricing](https:/
 
 <Accordion title="What services do you offer once I purchase a license?" teaser="Security, integration and plugin support." tag="Enterprise">
 
-We provide full support for private data security, database integration, computational plugin integration, plugin development and customization.
+Full support for private data security, database integration, computational plugin integration, plugin development and customization.
 
 </Accordion>
 
 <Accordion title="Can I use plugins with an Academic License?" teaser="Plugins are Enterprise only for now." tag="Classic">
 
-Plugins are only available with an Enterprise license for now. We may open them up to early adopters in academic institutions. To ask about the Nanome Developer Program, email support@nanome.ai.
+No. For now, plugins are only available with an Enterprise license. We may open them up to early adopters in academic institutions. To ask about the Nanome Developer Program, email support@nanome.ai.
 
 </Accordion>
 
@@ -206,9 +206,9 @@ One workflow we recommend:
 
 <Steps>
 
-1. Choose a Nanome account to act as the "license administrator". It can be your own account, or one your department or lab maintains together. It doesn't need a license assigned to it, but it will own all the licenses you intend to use.
+1. Choose a Nanome account to act as the "license administrator": your own account, or one your department or lab maintains together. It doesn't need a license assigned to it, but it will own all the licenses you intend to use.
 2. Buy the licenses from that account. If you ask for a quote through **Contact us** on [nanome.ai/pricing](https://nanome.ai/pricing#contact-form), give the email address of the license administrator account.
-3. Once the licenses are allocated, they show in the Licenses section on home.nanome.ai. [Assign them to other users](/home.nanome.ai/licenses#assign-licenses).
+3. Once the licenses are allocated, find them in the Licenses section on home.nanome.ai. [Assign them to other users](/home.nanome.ai/licenses#assign-licenses).
 
 </Steps>
 
@@ -218,7 +218,7 @@ One of the licenses is assigned to the admin account automatically, but you can 
 
 <Accordion title="I have a coupon code. How do I redeem it?" teaser="Send it to the Nanome team through nanome.ai/pricing.">
 
-Checkout at app.nanome.ai has no field for coupon codes, so a code goes to the Nanome team instead.
+Checkout at app.nanome.ai has no field for coupon codes, so send the code to the Nanome team instead.
 
 <Steps>
 
@@ -235,7 +235,7 @@ The right person at Nanome will follow up.
 
 ## <AppIcon name="bug" /> Logs and support {#support}
 
-Nanome XR sends its log to Nanome on its own while you're signed in, every few minutes and after an error. Bug reports go to support@nanome.ai, and the time it happened helps us find the log.
+Nanome XR sends its log to Nanome on its own while you're signed in, every few minutes and after an error. Send bug reports to support@nanome.ai with the time the bug happened, which helps us find the log.
 
 Nanome XR also keeps the log on the device as `Nanome2_<date>_<time>.txt` in a History folder: on Windows in `C:\Users\[USERNAME]\AppData\LocalLow\Nanome Inc\Nanome\History`, and on Meta Quest or Galaxy XR in `Android/data/com.nanome.nanome/files/History`.
 
@@ -243,11 +243,11 @@ Nanome XR also keeps the log on the device as `Nanome2_<date>_<time>.txt` in a H
 
 <Accordion title="Where are the log files for PC-tethered VR?" teaser="In AppData on your computer." tag="Classic">
 
-With PC 2D mode or a PC-tethered VR headset, the logs for your session are on your computer. In File Explorer, go to:
+With PC 2D mode or a PC-tethered VR headset, find the logs for your session on your computer. In File Explorer, go to:
 
 `C:\Users\[USERNAME]\AppData\LocalLow\Nanome Inc_\Nanome\History`
 
-A log file is named "YYYY-MM-DD_HH-MM-SS_details.txt", after the time the session started. If you use Nanome often, add this path to your favorites in Windows File Explorer.
+Each log file is named "YYYY-MM-DD_HH-MM-SS_details.txt", after the time the session started. If you use Nanome often, add this path to your favorites in Windows File Explorer.
 
 </Accordion>
 
@@ -257,9 +257,9 @@ All-in-one headsets such as the Quest 2 and Vive Focus 3 run Android-based opera
 
 <Callout type="note" title="Before you start">
 
-- The headset needs to be turned on during this process.
-- The computer doesn't need to be VR-ready. A generic low-spec computer works.
-- Some USB-C cables only charge. You need one that transmits data.
+- Keep the headset turned on during this process.
+- No VR-ready computer needed. A generic low-spec computer works.
+- Use a USB-C cable that transmits data, since some only charge.
 
 </Callout>
 
@@ -273,7 +273,7 @@ All-in-one headsets such as the Quest 2 and Vive Focus 3 run Android-based opera
 
 The computer can now read the headset's storage.
 
-On Windows, open File Explorer and look at the left panel, which lists the storage devices connected to your computer. One of them is the headset's file storage, sometimes named "Quest" or "Oculus".
+On Windows, open File Explorer and look at the left panel, which lists the storage devices connected to your computer. Look for the headset's file storage among them; it's sometimes named "Quest" or "Oculus".
 
 </Accordion>
 
@@ -285,7 +285,7 @@ Email your requests to support@nanome.ai.
 
 <Accordion title="I'm in a country with GDPR. How do I ask to delete or view my customer data?" teaser="Email support@nanome.ai. It takes 2 to 3 weeks.">
 
-Contact support@nanome.ai to request the deletion of your customer data, or a downloadable copy. This is a manual process and takes 2 to 3 weeks.
+Contact support@nanome.ai to request the deletion of your customer data, or a downloadable copy. A manual process that takes 2 to 3 weeks.
 
 </Accordion>
 

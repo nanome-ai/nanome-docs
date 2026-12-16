@@ -4,11 +4,11 @@ title: Voice Command
 
 # Voice Command
 
-You can control Nanome with your voice. To start, hold down the Y button on the left controller or say "OK Nanome". When the voice command prompt appears, you can say a command into your headset's mic.
+Control Nanome with your voice. To start, hold down the Y button on the left controller or say "OK Nanome". When the voice command prompt appears, say a command into your headset's mic.
 
-An option in the action menu turns off the need for the activation phrase.
+To turn off the need for the activation phrase, use the option in the action menu.
 
-Here are the voice commands and combinations currently available:
+Voice commands and combinations currently available:
 
 ## Menu Commands
 

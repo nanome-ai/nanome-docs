@@ -4,7 +4,7 @@ title: Features
 
 # What MARA can do
 
-You ask MARA in plain language, in a [chat](/mara/conversations#chat) or a workspace's [MARA tab](/nanome_web/workspace#mara-tab). It picks the tools that reach your goal, runs them, and returns the results as text, files, tables, plots and 3D structures.
+Ask MARA in plain language, in a [chat](/mara/conversations#chat) or a workspace's [MARA tab](/nanome_web/workspace#mara-tab). It picks the tools that reach your goal, runs them, and returns the results as text, files, tables, plots and 3D structures.
 
 <IconGrid label="MARA features" :cols="3">
 <IconCard icon="messages" title="Tasks" href="#tasks">What you can ask for, by kind of task.</IconCard>
@@ -54,11 +54,11 @@ Some of the tasks MARA can do:
 </Tab>
 </Tabs>
 
-Besides plain language, a message can carry files, a structure drawn with <Btn icon="hexagon">Draw SMILES</Btn>, or a specific tool or workflow to run. MAE, MOE and PSE session files can be attached too. The 4 [example chats](/mara/conversations#examples) show complete tasks from start to finish.
+Besides plain language, include any of these in a message: files, a structure drawn with <Btn icon="hexagon">Draw SMILES</Btn>, or a specific tool or workflow to run. Attach MAE, MOE and PSE session files too. For complete tasks from start to finish, see the 4 [example chats](/mara/conversations#examples).
 
 ## <AppIcon name="table" /> Tables {#tables}
 
-With a CSV file in the chat, you can ask MARA to:
+With a CSV file in the chat, ask MARA to:
 
 - Query and extract specific data.
 - Make a 2D or 3D scatter plot, to see how data points relate.
@@ -67,10 +67,10 @@ With a CSV file in the chat, you can ask MARA to:
 - Summarize the file's contents, for a first look at the data.
 - Write the results to a new CSV file, or overwrite one, to export them.
 
-Tables for the chat live in the **Tables** section of the [Files panel](/mara/conversations#files-panel). A table comes from a CSV or SDF file dropped there, from Open as Data Table in a file's menu, or from MARA when asked in the chat.
+Find the chat's tables in the **Tables** section of the [Files panel](/mara/conversations#files-panel). To add one, drop a CSV or SDF file there, choose Open as Data Table in a file's menu, or ask MARA in the chat.
 
 ## <AppIcon name="atom" /> Structures {#structures}
 
-Structures that MARA finds or makes open in the chat's [3D viewer](/mara/conversations#3d-viewer), which steps through multi-model files such as docking poses. To keep working on them, <Btn icon="file-arrow-right">Add to Workspace</Btn> in the Files panel loads them into a Nanome workspace, where you can open them in Nanome Web or Nanome XR.
+Structures that MARA finds or makes open in the chat's [3D viewer](/mara/conversations#3d-viewer), which steps through multi-model files such as docking poses. To keep working on them, load them into a Nanome workspace with <Btn icon="file-arrow-right">Add to Workspace</Btn> in the Files panel, then open them in Nanome Web or Nanome XR.
 
-Inside a workspace, the [MARA tab](/nanome_web/workspace#mara-tab) changes the workspace's representations when you ask in plain language.
+Inside a workspace, ask in plain language in the [MARA tab](/nanome_web/workspace#mara-tab) to change the workspace's representations.

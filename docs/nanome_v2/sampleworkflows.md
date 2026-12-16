@@ -28,27 +28,27 @@ Examples of workflows in Nanome XR, including using MARA to load a structure and
 
 <Callout type="note" title="After opening">
 
-- A new workspace starts as private. Its permissions can be changed afterwards with **Share** in the [Users tab](/nanome_v2/mainpanel#share).
-- **Open in XR** can add the structure to an existing workspace or start a new one.
-- Representations might not match exactly between Mol* and Nanome. If one looks wrong, support@nanome.ai can help.
+- A new workspace, private to start. Change its permissions afterwards with **Share** in the [Users tab](/nanome_v2/mainpanel#share).
+- Use **Open in XR** to add the structure to an existing workspace or start a new one.
+- Representations might not match exactly between Mol* and Nanome. If one looks wrong, write to support@nanome.ai for help.
 
 </Callout>
 
 ## <AppIcon name="share" /> Sharing a workspace {#sharing-workspace}
 
-Sharing starts with <Btn icon="share">Share</Btn> in the Users tab. There are 2 ways to share:
+Start with <Btn icon="share">Share</Btn> in the Users tab, then use either of the 2 ways to share:
 
 <Tabs :labels="['Share the code', 'Invite by email']">
 <Tab>
 
-Anyone with the workspace code can open the workspace once the menu beside the code is set to **Viewer** or **Editor**. At **None**, only people added by email, or with access to its project, can open it.
+To let anyone with the workspace code open the workspace, set the menu beside the code to **Viewer** or **Editor**. At **None**, only people added by email, or with access to its project, can open it.
 
 </Tab>
 <Tab>
 
-Colleagues with a Nanome account can be added with **Add people by email**. The address must match exactly: there's no auto-completion.
+Use **Add people by email** to add colleagues with a Nanome account. Type the address exactly: there's no auto-completion.
 
-Each user added by email appears in the Share dialog's list. Each user's <AppIcon name="dots" /> menu has **Make Editor** (or **Make Viewer** for an Editor) and, for the workspace owner, **Remove User**.
+Find each user added by email in the Share dialog's list. In each user's <AppIcon name="dots" /> menu: **Make Editor** (or **Make Viewer** for an Editor) and, for the workspace owner, **Remove User**.
 
 </Tab>
 </Tabs>
@@ -59,15 +59,15 @@ Each user added by email appears in the Share dialog's list. Each user's <AppIco
 
 <YoutubeEmbed videoId="tgocYV6N0X8" title="Nanome v2.4 Quick Tips: Cross-Entry Interaction Components" />
 
-Recorded in Nanome 2.4. The steps are the same in 2.7.1.
+Recorded in Nanome 2.4. Same steps in 2.7.1.
 
 <ShotRow src="nanome-v2/display-interactions.gif" alt="Creating interaction components between 2 entries">
 
 <Steps>
 
-1. Make sure your structures show up as entries in the Main Panel's Components tab.
+1. Check that your structures show up as entries in the Main Panel's Components tab.
 2. Find one of the entries and click <Btn icon="layout-list">Structure actions</Btn> to the right of its name.
-3. Choose <Btn icon="polygon">Create interaction components</Btn> and then **Polymer-Ligand** or **Polymer-Polymer**, depending on the type of interaction you want to display. Polymer-Polymer works **Between Chains** or **Between Molecules**.
+3. Choose <Btn icon="polygon">Create interaction components</Btn> and then **Polymer-Ligand** or **Polymer-Polymer**, depending on the type of interaction you want to display. For Polymer-Polymer: **Between Chains** or **Between Molecules**.
 4. Select the target and click **Create**.
 
 </Steps>
@@ -80,7 +80,7 @@ Recorded in Nanome 2.4. The steps are the same in 2.7.1.
 
 Recorded in Nanome 2.5. The Interactions Tool works the same way in 2.7.1.
 
-Once interaction components exist, the <AppIcon name="link" /> **Interactions Tool** lists every interaction found, under **Visible**, **Pinned** and **All**. Hovering over a row highlights the interaction in 3D, and **Pin** adds it to the **Pinned** list. A pinned interaction can also be labeled. Interaction types, including clashes, are switched on and off in the component's [representation panel](/nanome_v2/mainpanel#interactions).
+Once interaction components exist, open the <AppIcon name="link" /> **Interactions Tool** to see every interaction found, under **Visible**, **Pinned** and **All**. Hover over a row to highlight the interaction in 3D, and use **Pin** to add it to the **Pinned** list. You can also label a pinned interaction. Switch interaction types, including clashes, on and off in the component's [representation panel](/nanome_v2/mainpanel#interactions).
 
 ## <AppIcon name="minimize" /> Minimizing a ligand in its pocket {#minimizing-a-ligand-in-its-pocket}
 
@@ -91,8 +91,8 @@ Once interaction components exist, the <AppIcon name="link" /> **Interactions To
 1. Open the <Btn icon="hexagon-plus-2">Builder Tool</Btn> and pick the ligand in 3D or from the list.
 2. Click <Btn icon="settings">Minimization settings</Btn> (the gear beside **Minimize**) and choose the protein entry as the **Receptor**.
 3. Choose a **Receptor flexibility** (Rigid receptor, Flexible pocket or Flexible side chains) and a **Pocket radius**, then click **Apply**.
-4. Click <Btn icon="minimize">Minimize</Btn>. The result shows the energy, the ligand RMSD and the pocket RMSD. <Btn icon="arrow-back-up">Undo</Btn> returns to the starting coordinates.
-5. <Btn icon="device-floppy">Save</Btn> keeps the minimized ligand as a new ligand or updates the original.
+4. Click <Btn icon="minimize">Minimize</Btn>, then read the energy, the ligand RMSD and the pocket RMSD in the result. To return to the starting coordinates, click <Btn icon="arrow-back-up">Undo</Btn>.
+5. Click <Btn icon="device-floppy">Save</Btn> to keep the minimized ligand as a new ligand or update the original.
 
 </Steps>
 
@@ -114,10 +114,10 @@ Recorded in Nanome 2.4. Since 2.6, each row labels its numbers **RMSD** and **Le
 
 <Steps>
 
-1. Make sure your proteins show up as entries in the Main Panel's Components tab.
+1. Check that your proteins show up as entries in the Main Panel's Components tab.
 2. Find one of the entries and click <Btn icon="layout-list">Structure actions</Btn> to the right of its name.
 3. Choose <Btn icon="arrow-left-to-arc">Align proteins to this</Btn> and then **CE-Align** or **TM-Align**.
-4. Choose which entries to align and click **Align**. Each aligned row shows the Cα **RMSD** and the number of aligned residues (**Length**).
+4. Choose which entries to align and click **Align**. On each aligned row, read the Cα **RMSD** and the number of aligned residues (**Length**).
 
 </Steps>
 

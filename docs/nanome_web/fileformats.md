@@ -27,11 +27,11 @@ model-indexing, one model per step.
 - 🆕 **PDB and mmCIF:** ligand bonds come from the RCSB Chemical Component Dictionary when the file has a PDB ID.
 - **PQR:** charges and radii are discarded.
 - **PDBQT:** charges, occupancy and B-factors are discarded, the torsion tree is ignored, and bonds are inferred.
-- **Nanome Web:** its Import tab and drag and drop don't take `.ent`, `.smi` or `.smiles` files. A `.ent` file loads once renamed to `.pdb`, and a molecule drawn with **Sketch new** on the [Ligands tab](/nanome_web/ligands#toolbar) loads as SMILES.
+- **Nanome Web:** no `.ent`, `.smi` or `.smiles` files through its Import tab or drag and drop. Rename a `.ent` file to `.pdb` to load it; a molecule drawn with **Sketch new** on the [Ligands tab](/nanome_web/ligands#toolbar) loads as SMILES.
 
 <Callout type="note" title="† Requires a MARA tool">
 
-A Nanome workspace on its own can't load `.bcif`, `.mcif`, `.sd`, `.mol` or `.mol2` directly. These and some other files need a MARA tool that supports them, which loads or converts the file into your workspace. The rest of the structure formats above load directly.
+A Nanome workspace on its own can't load `.bcif`, `.mcif`, `.sd`, `.mol` or `.mol2` directly. For these and some other files, use a MARA tool that supports them, which loads or converts the file into your workspace. The rest of the structure formats above load directly.
 
 </Callout>
 
@@ -42,7 +42,7 @@ All 4 import view-only (👁).
 | Format | Extensions | Notes |
 |--------|------------|-------|
 | **MAE (Maestro)** | `.mae` | Schrödinger. Also the LiveDesign ingestion format. |
-| **MAEGZ** | `.mae.gz` `.maegz` | Via the LiveDesign gadget. Nanome Web's Import tab needs these unzipped to `.mae` first. |
+| **MAEGZ** | `.mae.gz` `.maegz` | Via the LiveDesign gadget. For Nanome Web's Import tab, unzip these to `.mae` first. |
 | **MOE** | `.moe` | CCG's Molecular Operating Environment. |
 | **PSE (PyMOL session)** | `.pse` | QM/MM link atoms can break loading. |
 
@@ -62,13 +62,13 @@ frames.
 
 | Format | Extensions | Import | Notes |
 |--------|------------|--------|-------|
-| **DX** | `.dx` | overlay | Electrostatic map. Attaches to a loaded model; not standalone. |
+| **DX** | `.dx` | overlay | Electrostatic map. Attach to a loaded model; not standalone. |
 
 ## Export
 
-Molecule export is single-frame, to **PDB, SDF, or SMILES**. Nanome Web, MARA and the API export PDB and SDF. SMILES (new in 2.6.0) comes from the API's MCP `export_entry` route, and isn't yet a download option in Nanome Web. The API also exports sequences as FASTA.
+Single-frame molecule export, to **PDB, SDF, or SMILES**. Nanome Web, MARA and the API export PDB and SDF. For SMILES (new in 2.6.0), use the API's MCP `export_entry` route; it isn't yet a download option in Nanome Web. The API also exports sequences as FASTA.
 
-Since 2.7.0, **Export analysis** in Nanome Web downloads the current scene's chemical interactions, measurements and minimization history as a ZIP of 3 CSV files.
+Since 2.7.0, use **Export analysis** in Nanome Web to download the current scene's chemical interactions, measurements and minimization history as a ZIP of 3 CSV files.
 
 ## Import and export surfaces
 
@@ -99,7 +99,7 @@ Both animation types use the same step, play and speed controls, but they step o
 | **Model-indexing** | a whole model (full topology) | multi-MODEL **PDB / mmCIF / PDBQT**, multi-record **SDF**, multi-block **XYZ** |
 | **Frame-trajectory** | a coordinate set on one shared model | **GRO** (standalone or attached), **XTC / TRR / DCD** (attached to a loaded model) |
 
-There's no frame limit. An attached trajectory file can be up to **200 MB**, and every frame's atom count must equal the host model's.
+No frame limit. An attached trajectory file can be up to **200 MB**, and every frame's atom count must equal the host model's.
 
 - **Multi-entry**: several separate structures in the workspace (they don't animate together).
 - **Multi-model**: one entry holding many models, each a full topology. It animates by stepping through models.
@@ -107,7 +107,7 @@ There's no frame limit. An attached trajectory file can be up to **200 MB**, and
 
 ## Version history
 
-Each row names the format or IO capability that changed in that release.
+The format or IO capability that changed in each release.
 
 | Version | Format / IO change |
 |---------|--------------------|

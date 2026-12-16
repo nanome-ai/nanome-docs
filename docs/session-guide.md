@@ -5,7 +5,7 @@ outline: [2, 3]
 
 # Running a session in Nanome
 
-Once people can reach a workspace, in a browser or a headset, these steps take a group from an empty workspace to a working session. Each step links to the reference page that covers its buttons.
+Once people can reach a workspace, in a browser or a headset, take the group from an empty workspace to a working session with these steps. Each step links to the reference page that covers its buttons.
 
 <IconGrid label="Session steps">
 <IconCard icon="list-check" title="Plan" href="#plan">How many people, joining from what, with how much on screen.</IconCard>
@@ -20,7 +20,7 @@ Once people can reach a workspace, in a browser or a headset, these steps take a
 
 ## <AppIcon name="list-check" /> Plan the session {#plan}
 
-A session rests on 3 things: how many people join, what they join from, and how much structure is on screen.
+Plan for 3 things: how many people join, what they join from, and how much structure is on screen.
 
 ### Find the shape of your session
 
@@ -50,8 +50,8 @@ A session rests on 3 things: how many people join, what they join from, and how 
 
 <ChooserResult when="size=small mode=xr" verdict="One workspace, everyone as Editor.">
 
-- A review this size fits in one workspace, and edit access lets anyone change the view as the discussion moves.
-- Building 2 or 3 scenes ahead covers the views the discussion keeps coming back to.
+- Keep a review this size in one workspace, and give everyone edit access so anyone can change the view as the discussion moves.
+- Build 2 or 3 scenes ahead to cover the views the discussion keeps coming back to.
 - About 7,500 shown atoms or fewer suits a Quest 3 or Galaxy XR. Vision Pro and PCVR carry more.
 - Each headset needs a Collab or Full seat, and a Collab seat has Viewer access in Nanome XR, whatever its level in the workspace.
 
@@ -59,9 +59,9 @@ A session rests on 3 things: how many people join, what they join from, and how 
 
 <ChooserResult when="size=small mode=mixed" verdict="One workspace, with the browsers following.">
 
-- People in Nanome Web can follow someone in a headset and see what that person sees.
-- Nanome XR loads PDB entries by code. Other files are loaded in Nanome Web, and the workspace updates in the headset.
-- Everyone can be an Editor at this size, and each person's level can change later.
+- From Nanome Web, follow someone in a headset to see what that person sees.
+- Nanome XR loads PDB entries by code. Load other files in Nanome Web, and the workspace updates in the headset.
+- You can make everyone an Editor at this size, and change each person's level later.
 
 </ChooserResult>
 
@@ -69,54 +69,54 @@ A session rests on 3 things: how many people join, what they join from, and how 
 
 - Nanome Web opens the same workspaces and scenes as Nanome XR, so nothing needs rebuilding if a headset joins later.
 - Anyone can spotlight from the browser with **Spotlight Me**, and the others follow, in a browser or a headset.
-- Structures load from the RCSB by PDB ID, or from files uploaded or dragged onto the workspace.
+- Load structures from the RCSB by PDB ID, or from files uploaded or dragged onto the workspace.
 
 </ChooserResult>
 
 <ChooserResult when="size=group mode=xr" verdict="One prepared workspace, the group as Viewers.">
 
-- With the global level on Viewer before the code goes out, people can look around, point, read comments, spotlight, follow and move between scenes, and the workspace stays as it was prepared.
-- Scenes built ahead let the group start straight away.
-- The least powerful headset in the room sets how much a scene can show.
+- Set the global level to Viewer before the code goes out. As Viewers, people can look around, point, read comments, spotlight, follow and move between scenes, and the workspace stays as it was prepared.
+- Build scenes ahead so the group can start straight away.
+- Plan each scene for the least powerful headset in the room, which sets how much a scene can show.
 
 </ChooserResult>
 
 <ChooserResult when="size=group mode=mixed" verdict="One workspace, Viewer by default, headsets lead.">
 
-- People in headsets lead, and people in Nanome Web follow with the same scenes and spotlight.
-- Someone who needs to change something can be made an Editor for that moment, then a Viewer again.
-- Named scenes keep the group together: anyone can go to a scene without being walked there.
+- Have people in headsets lead, and people in Nanome Web follow with the same scenes and spotlight.
+- Make someone an Editor for the moment they need to change something, then a Viewer again.
+- Name the scenes to keep the group together: anyone can go to a scene without being walked there.
 
 </ChooserResult>
 
 <ChooserResult when="size=group mode=web" verdict="One workspace, with a headset or two leading.">
 
-- Most of the group works in Nanome Web while 1 or 2 people in headsets lead the walkthrough.
-- Nanome Web loads every supported file format, so file preparation happens there.
-- Viewer is still the right default: in a browser, an Editor can rearrange the workspace just as easily.
+- Have 1 or 2 people in headsets lead the walkthrough while most of the group works in Nanome Web.
+- Nanome Web loads every supported file format, so prepare files there.
+- Still use Viewer as the default: in a browser, an Editor can rearrange the workspace just as easily.
 
 </ChooserResult>
 
 <ChooserResult when="size=large mode=xr" verdict="Split into groups, with a copy of the workspace each.">
 
-- Each headset group gets its own copy of the workspace, made with **Duplicate**.
-- Splitting contains mistakes: a change in one copy stays in that copy.
-- Each copy stays on Viewer, so the prepared material survives the session.
+- Give each headset group its own copy of the workspace, made with **Duplicate**.
+- Split to contain mistakes: a change in one copy stays in that copy.
+- Keep each copy on Viewer, so the prepared material survives the session.
 
 </ChooserResult>
 
 <ChooserResult when="size=large mode=mixed" verdict="Groups in headsets, the rest following in a browser.">
 
-- Each headset group gets its own copy of the workspace, and people without a headset follow along in Nanome Web.
-- A scene order shared ahead of time lets every group cover the same ground.
-- Each group stays small enough to hold one conversation.
+- Give each headset group its own copy of the workspace, and have people without a headset follow along in Nanome Web.
+- Share a scene order ahead of time so every group covers the same ground.
+- Keep each group small enough to hold one conversation.
 
 </ChooserResult>
 
 <ChooserResult when="size=large mode=web" verdict="Browsers carry the session, headsets rotate.">
 
-- The cohort works in Nanome Web, and the headsets rotate so each person gets time in one.
-- With the workspace on Viewer, every rotation starts from the same prepared scenes.
+- Run the cohort in Nanome Web, and rotate the headsets so each person gets time in one.
+- Keep the workspace on Viewer so every rotation starts from the same prepared scenes.
 
 </ChooserResult>
 
@@ -124,21 +124,21 @@ A session rests on 3 things: how many people join, what they join from, and how 
 
 <Accordion title="Splitting a large group" teaser="One copy of the workspace per group, made with Duplicate.">
 
-One workspace works while the group fits in one conversation. Past that, each group gets its own copy built from the same material, so a change one group makes stays with that group.
+Use one workspace while the group fits in one conversation. Past that, give each group its own copy built from the same material, so a change one group makes stays with that group.
 
-**Duplicate**, in a workspace's <AppIcon name="dots" /> menu in Nanome XR or Nanome Web, makes the copy: the same structures and scenes, under the original name with "- Copy" added, owned by whoever made it. The copy keeps the global level but not the people added by email, and every workspace has its own code. On a free license, each copy counts toward the 3 workspaces you can own.
+Make the copy with **Duplicate**, in a workspace's <AppIcon name="dots" /> menu in Nanome XR or Nanome Web: the same structures and scenes, under the original name with "- Copy" added, owned by whoever made it. The copy keeps the global level but not the people added by email, and every workspace has its own code. On a free license, each copy counts toward the 3 workspaces you can own.
 
 </Accordion>
 
 <Callout type="note">
 
-A session starts on time when the workspace, its scenes and its permissions are ready before anyone joins. All 3 take less time to set up ahead than during the session.
+To start on time, get the workspace, its scenes and its permissions ready before anyone joins, since all 3 take less time to set up ahead than during the session.
 
 </Callout>
 
 ## <AppIcon name="cube-3d-sphere" /> Build the workspace {#build}
 
-A workspace holds structures, their components and representations, scenes and permissions. It can be built in Nanome Web, by a coding agent or in a headset, and opens the same way in both apps.
+Structures, their components and representations, scenes and permissions, all in one workspace. Build it in Nanome Web, with a coding agent or in a headset, and it opens the same way in both apps.
 
 ### Pick a build path
 
@@ -173,8 +173,8 @@ A workspace holds structures, their components and representations, scenes and p
 1. Create a [project](/nanome_web/home#projects), then a workspace in it.
 2. Load structures from the RCSB by PDB ID, or upload files. Nanome Web takes every [supported format](/nanome_web/fileformats), and the workspace carries them into Nanome XR.
 3. A structure with a ligand loads with its default components: the protein, and a binding site that holds the ligand, the pocket around it, and the pocket and ligand together. Waters and ions get components when the file has them.
-4. Give each component its representation: Cartoon for the fold, Stick or Ball & Stick for the part under discussion, a surface where shape matters. The [representations panel](/nanome_v2/mainpanel#representations) shows each style.
-5. Hide what the view doesn't need. Changes stay with the scene that's open, and [Scenes](#scenes) adds the next views.
+4. Give each component its representation: Cartoon for the fold, Stick or Ball & Stick for the part under discussion, a surface where shape matters. See each style in the [representations panel](/nanome_v2/mainpanel#representations).
+5. Hide what the view doesn't need. Changes stay with the scene that's open; to add the next views, see [Scenes](#scenes).
 
 </Steps>
 
@@ -186,20 +186,20 @@ A workspace holds structures, their components and representations, scenes and p
 
 <Steps>
 
-1. In the Workspaces tab, <Btn icon="plus">New</Btn> creates a workspace.
-2. <Btn icon="download">Load Structure</Btn>, in the Tools Panel, loads a PDB entry from the RCSB by its code. Its components appear as they do in Nanome Web.
+1. In the Workspaces tab, create a workspace with <Btn icon="plus">New</Btn>.
+2. Use <Btn icon="download">Load Structure</Btn>, in the Tools Panel, to load a PDB entry from the RCSB by its code. Its components appear as they do in Nanome Web.
 3. In the Components tab, set each component's representation and hide what the view doesn't need.
-4. Other file types are loaded in Nanome Web, and the workspace updates in the headset.
+4. Load other file types in Nanome Web, and the workspace updates in the headset.
 
 </Steps>
 
-Building in a headset suits a workspace that grows during a discussion. Material prepared ahead is usually quicker to build in Nanome Web.
+Build in a headset for a workspace that grows during a discussion. For material prepared ahead, Nanome Web is usually quicker.
 
 </ChooserResult>
 
 <ChooserResult when="surface=mcp" verdict="Describe it, and the agent builds it.">
 
-Through the Nanome MCP server, a coding agent can create projects, workspaces and scenes, load structures, add components and measurements, and export ligands as SDF. [MCP Setup](/nanome_web/account#mcp-setup), under Settings in Nanome Web, shows the command for each agent. The first time the agent connects, it asks you to sign in and approve access in your browser.
+Through the Nanome MCP server, a coding agent can create projects, workspaces and scenes, load structures, add components and measurements, and export ligands as SDF. Find the command for each agent in [MCP Setup](/nanome_web/account#mcp-setup), under Settings in Nanome Web. The first time the agent connects, sign in and approve access in your browser.
 
 </ChooserResult>
 
@@ -209,13 +209,13 @@ Through the Nanome MCP server, a coding agent can create projects, workspaces an
 
 <Steps>
 
-1. Run both commands, and sign in when the browser opens. Adding **-s user** to the first command makes Nanome available in every project.
+1. Run both commands, and sign in when the browser opens. To make Nanome available in every project, add **-s user** to the first command.
 2. Start a new Claude Code session so the Nanome tools load.
 3. Ask for a structure to check that the tools answer.
 
 </Steps>
 
-Nanome also publishes a [Claude Code plugin](https://github.com/nanome-ai/claude-code-nanome-plugin) that builds a workspace from a description and returns its link.
+Also from Nanome: a [Claude Code plugin](https://github.com/nanome-ai/claude-code-nanome-plugin) that builds a workspace from a description and returns its link.
 
 </ChooserResult>
 
@@ -263,34 +263,34 @@ The agent builds components from selection rules and measurements between atoms,
 
 ## <AppIcon name="box" /> Scenes {#scenes}
 
-Scenes are saved views in a workspace. Each one holds its own components, annotations, molecule positions and point of view, so each scene can show one step while the group moves through them together.
+Saved views in a workspace. Each one holds its own components, annotations, molecule positions and point of view, so each scene can show one step while the group moves through them together.
 
 ### Building a sequence
 
 <ShotRow src="nanome-v2/v2-7/scenes-multiuser.webp" alt="The left sidebar with 3 scenes, Overview, Binding site and Pocket surface, a colored dot for each person in a scene, and Ana's and Ben's name chips">
 
 <UiList label="Scenes Panel">
-<UiItem icon="plus" name="Create scene" area="6.0,17.5,13.4,6.1">Adds an empty scene. Editors only.</UiItem>
+<UiItem icon="plus" name="Create scene" area="6.0,17.5,13.4,6.1">Add an empty scene. Editors only.</UiItem>
 <UiItem icon="settings" name="Scene settings" href="/nanome_v2/scenespanel#scene-settings" area="21.0,17.5,13.4,6.1">Set scene POV, Disable Scene POVs and Recenter Self. Editors only.</UiItem>
-<UiItem icon="arrow-right" name="Previous and Next scene" area="50.9,17.5,28.4,6.1">Steps through the scenes. Anyone can use them.</UiItem>
-<UiItem icon="player-play" name="Play scenes" area="81.0,17.5,13.4,6.1">Plays the scenes, with their recordings.</UiItem>
-<UiItem name="Drag handle (=)" area="83.3,28.9,8.0,22.7">Reorders the scenes.</UiItem>
+<UiItem icon="arrow-right" name="Previous and Next scene" area="50.9,17.5,28.4,6.1">Step through the scenes. Available to anyone.</UiItem>
+<UiItem icon="player-play" name="Play scenes" area="81.0,17.5,13.4,6.1">Play the scenes, with their recordings.</UiItem>
+<UiItem name="Drag handle (=)" area="83.3,28.9,8.0,22.7">Reorder the scenes.</UiItem>
 <UiItem name="Scene dots" area="8.7,40.5,11.8,4.1">One dot for each person in that scene, in their color, you included.</UiItem>
-<UiItem name="Name chips" area="5.4,76.6,88.9,5.7">The others in the workspace. Selecting a chip follows that person.</UiItem>
+<UiItem name="Name chips" area="5.4,76.6,88.9,5.7">The others in the workspace. Select a chip to follow that person.</UiItem>
 </UiList>
 
 </ShotRow>
 
 <Steps>
 
-1. **Create scene** adds an empty scene: each entry in it starts hidden, and the entry's eye in the Components tab brings back its default components.
-2. **Set scene POV**, in Scene settings, saves your current view as the scene's point of view. Going to the scene then moves each person to that view.
-3. **Duplicate**, in the scene's <AppIcon name="dots" /> menu, copies the scene with its components, annotations and positions. One change in the copy makes the next step, so each scene shows a little more than the one before.
-4. **Rename**, in the same menu, names each scene for what it shows, and the drag handle puts the scenes in order.
+1. Add an empty scene with **Create scene**. Each entry in it starts hidden: select the entry's eye in the Components tab to bring back its default components.
+2. Save your current view as the scene's point of view with **Set scene POV**, in Scene settings. Going to the scene then moves each person to that view.
+3. Use **Duplicate**, in the scene's <AppIcon name="dots" /> menu, to copy the scene with its components, annotations and positions. Make one change in the copy for the next step, so each scene shows a little more than the one before.
+4. Use **Rename**, in the same menu, to name each scene for what it shows, and the drag handle to put the scenes in order.
 
 </Steps>
 
-A late change can still reach scenes already built: **Copy components**, in an entry's [Structure actions](/nanome_v2/mainpanel#structure-actions), copies its components to other scenes, and **Copy Scene POV** copies a point of view. Every button is on [Scenes Panel](/nanome_v2/scenespanel).
+To bring a late change into scenes already built, use **Copy components**, in an entry's [Structure actions](/nanome_v2/mainpanel#structure-actions), to copy its components to other scenes, and **Copy Scene POV** to copy a point of view. For every button, see [Scenes Panel](/nanome_v2/scenespanel).
 
 ### What makes a sequence work
 
@@ -298,31 +298,31 @@ A late change can still reach scenes already built: **Copy components**, in an e
 
 <Accordion title="Hide what the scene doesn't need" teaser="Everything shown counts, even behind a surface.">
 
-Nanome counts every shown atom, bond, cartoon and surface when it works out what a scene costs to draw, including atoms behind an opaque surface. [Keep it comfortable](#comfort) covers how much a headset shows.
+Nanome counts every shown atom, bond, cartoon and surface when it works out what a scene costs to draw, including atoms behind an opaque surface. For how much a headset shows, see [Keep it comfortable](#comfort).
 
 </Accordion>
 
 <Accordion title="Name scenes for what they show" teaser="&quot;Binding site&quot; says more than &quot;Scene 4&quot;.">
 
-Names such as Overview, Binding site and Pocket surface let anyone go straight to the right step, which matters most once the session splits into groups.
+Use names such as Overview, Binding site and Pocket surface so anyone can go straight to the right step, which matters most once the session splits into groups.
 
 </Accordion>
 
 <Accordion title="See where everyone is" teaser="A dot on each scene for each person in it.">
 
-Each person has a color, shown on their name chip and as a dot on the scene they're in. Pointing at the dots lists the names, so a glance shows whether the group is together.
+A color for each person, shown on their name chip and as a dot on the scene they're in. Point at the dots to list the names, so a glance shows whether the group is together.
 
 </Accordion>
 
 <Accordion title="Keep the sequence short" teaser="A workspace holds up to 50 scenes.">
 
-A long sequence built before the first session often gets rebuilt after it. Starting with the handful of views the discussion needs, and adding scenes as questions come up, saves that work.
+Start with the handful of views the discussion needs, and add scenes as questions come up: a long sequence built before the first session often gets rebuilt after it.
 
 </Accordion>
 
 <Accordion title="A recording locks the workspace" teaser="Recorded walkthroughs play back with Play scenes.">
 
-A scene can hold a recorded walkthrough, with the presenter's voice and pointer, that plays with **Play scenes**. A workspace that holds a recording is locked against changes until someone chooses **Modify anyway**.
+Record a walkthrough in a scene, with the presenter's voice and pointer, and play it back with **Play scenes**. A workspace that holds a recording is locked against changes until someone chooses **Modify anyway**.
 
 [Recording a scene →](/nanome_v2/scenespanel#recording-a-scene)
 
@@ -332,7 +332,7 @@ A scene can hold a recorded walkthrough, with the presenter's voice and pointer,
 
 ## <AppIcon name="mood-smile" /> Keep it comfortable {#comfort}
 
-Comfort in a headset depends on a steady frame rate. Every shown atom, bond, cartoon residue, surface and label adds to the work each frame.
+For comfort in a headset, keep the frame rate steady. Every shown atom, bond, cartoon residue, surface and label adds to the work each frame.
 
 ### Comfort by shown atom count
 
@@ -389,7 +389,7 @@ Nanome suggests these shown atom counts as starting points for each headset, wit
 
 Galaxy XR ratings are estimates: Nanome gives it the same drawing budget as Quest 3. PCVR ratings carry over from Nanome Classic (v1.24). Quest 2 and Quest Pro get a little over half the Quest 3 budget, so heavy scenes lose detail and hide entries sooner on them.
 
-The count covers what's shown: a large structure can sit in the workspace with most of it hidden.
+Count only what's shown: a large structure can sit in the workspace with most of it hidden.
 
 [Every headset and Nanome Web →](/help/choosinghardware#comfort-comparison)
 
@@ -397,9 +397,9 @@ The count covers what's shown: a large structure can sit in the workspace with m
 
 On Quest, Galaxy XR and Vision Pro, Nanome estimates what each shown entry costs to draw and aims to keep the scene within a budget for that headset. Over budget, it lowers the detail of the largest entry first, then the next, with no message. A cartoon gets visibly coarser, and surfaces keep their full detail. If the scene stays far over budget, Nanome hides whole entries, largest first.
 
-On Quest and Galaxy XR, a hidden entry leaves a pill with its name where it was, and its eye in the Components tab turns amber. Selecting either opens **Show Entry?**, with **Keep hidden**, **Show Entry**, **Show Entry in all scenes** and **Show all Entries**.
+On Quest and Galaxy XR, a hidden entry leaves a pill with its name where it was, and its eye in the Components tab turns amber. Select either to open **Show Entry?**, with **Keep hidden**, **Show Entry**, **Show Entry in all scenes** and **Show all Entries**.
 
-If the frame rate stays under 15 FPS for more than 5 seconds, Nanome opens **Slowdown detected** and hides every entry. They stay hidden until someone shows them again. The popup offers **Leave workspace**, **Disable detection**, which turns the check off until another workspace opens, and **Close popup**. This check also runs on PCVR, which has no drawing budget. On Vision Pro, it hides entries without the popup.
+If the frame rate stays under 15 FPS for more than 5 seconds, Nanome opens **Slowdown detected** and hides every entry. They stay hidden until someone shows them again. In the popup: **Leave workspace**, **Disable detection**, which turns the check off until another workspace opens, and **Close popup**. This check also runs on PCVR, which has no drawing budget. On Vision Pro, it hides entries without the popup.
 
 Each headset does this on its own, so one person can lose an entry that everyone else still sees.
 
@@ -409,35 +409,35 @@ Each headset does this on its own, so one person can lose an entry that everyone
 
 <Card title="Hide first">
 
-<Btn icon="eye">Hide All</Btn>, at the top of the Components tab, hides every entry, and each entry's eye brings one back. Everything shown counts, even behind an opaque surface.
+Hide every entry with <Btn icon="eye">Hide All</Btn>, at the top of the Components tab, and bring one back with its eye. Everything shown counts, even behind an opaque surface.
 
 </Card>
 
 <Card title="Keep surfaces small">
 
-A surface draws the same geometry at every detail level and opacity: **Sheer** and **Semi** only change how see-through it is, so they don't lighten the scene. A surface on the pocket costs far less than one over the whole protein.
+A surface draws the same geometry at every detail level and opacity: **Sheer** and **Semi** only change how see-through it is, so they don't lighten the scene. For a lighter scene, put a surface on the pocket: it costs far less than one over the whole protein.
 
 </Card>
 
 <Card title="Atoms where the discussion is">
 
-Cartoon for the fold, and atoms only for the part under discussion, keep the shown atom count low. Components give each part of a structure its own style.
+Keep the shown atom count low with Cartoon for the fold, and atoms only for the part under discussion. Give each part of a structure its own style with components.
 
 </Card>
 
 </CardGrid>
 
-Every style, drawn on 1KV2, is in the copy of the [representations panel](/nanome_v2/mainpanel#representations) on Main Panel.
+For every style, drawn on 1KV2, see the copy of the [representations panel](/nanome_v2/mainpanel#representations) on Main Panel.
 
 <Callout type="note" title="PCVR has no drawing budget">
 
-Nanome XR sets no drawing budget on PCVR, so the PC's graphics card sets the limit. Sessions that need heavy structures run better with the heavy views on desktop and the walkthrough in XR.
+Nanome XR sets no drawing budget on PCVR, so the PC's graphics card sets the limit. For a session with heavy structures to run better, put the heavy views on desktop and the walkthrough in XR.
 
 </Callout>
 
 ## <AppIcon name="lock" /> Permissions {#roles}
 
-Permissions are set per workspace. The global level applies to anyone who joins with the code, so it's best set before the code goes out.
+One set of permissions per workspace. The global level applies to anyone who joins with the code, so set it before the code goes out.
 
 ### The four levels
 
@@ -479,7 +479,7 @@ On a free license, people have Viewer access to workspaces they don't own, even 
 
 1. In Nanome XR, open the **Users** tab and choose <Btn icon="share">Share</Btn>. In Nanome Web, open the workspace's **Users** tab.
 2. Set the global level: **Viewer** for a prepared workspace, or **None** to keep it private. Nanome Web calls it **Link access**: **Members only**, **Anyone can view** or **Anyone can edit**.
-3. Add anyone who needs their own level with **Add people by email**. The address has to match their Nanome account exactly.
+3. Add anyone who needs their own level with **Add people by email**. Use the exact address of their Nanome account.
 4. To change one person later, open the menu beside their address: **Make Editor** or **Make Viewer**, and **Remove User** for the Owner.
 
 </Steps>
@@ -488,23 +488,23 @@ On a free license, people have Viewer access to workspaces they don't own, even 
 
 ## <AppIcon name="share" /> Share the workspace {#share}
 
-A workspace reaches other people 3 ways:
+Share a workspace in 3 ways:
 
 <IconGrid label="Ways to share a workspace" :cols="3">
-<IconCard icon="share" title="The workspace code" href="#workspace-code">Anyone who enters it joins at the global level.</IconCard>
-<IconCard icon="mail" title="An emailed invite" href="#named-access">One address gets its own level.</IconCard>
+<IconCard icon="share" title="The workspace code" href="#workspace-code">Access at the global level for anyone who enters it.</IconCard>
+<IconCard icon="mail" title="An emailed invite" href="#named-access">One address, with its own level.</IconCard>
 <IconCard icon="users" title="The org list" href="#org-list">Invite colleagues who are online, or join them.</IconCard>
 </IconGrid>
 
 ### <AppIcon name="share" /> The workspace code {#workspace-code}
 
-Every workspace has its own 8-character code, shown as <span style="white-space: nowrap">`XXXX-XXXX`</span> in the Share dialog and at the top of the Users tab in Nanome Web. Anyone who enters it joins at the global level, from a headset or a browser.
+Each workspace's own 8-character code, shown as <span style="white-space: nowrap">`XXXX-XXXX`</span> in the Share dialog and at the top of the Users tab in Nanome Web. Anyone who enters it joins at the global level, from a headset or a browser.
 
 <Steps>
 
 1. Set the global level first. While it's **None**, the code works only for people added by email or through the project.
-2. Send the code with the invitation or in the chat. **Copy link**, beside the code in Nanome Web, copies a link to the workspace and leaves access as it is.
-3. In a headset, the code goes in **Join Workspace** at the top of the Workspaces tab. In a browser, it goes in **Join via Code**.
+2. Send the code with the invitation or in the chat. To copy a link to the workspace and leave access as it is, use **Copy link**, beside the code in Nanome Web.
+3. In a headset, enter the code in **Join Workspace** at the top of the Workspaces tab. In a browser, enter it in **Join via Code**.
 
 </Steps>
 
@@ -512,44 +512,44 @@ Every workspace has its own 8-character code, shown as <span style="white-space:
 
 ### <AppIcon name="mail" /> Named access by email {#named-access}
 
-**Add people by email** gives one address its own level, Editor or Viewer, whatever the code allows. It suits a workspace that stays private, or one person who edits while the rest watch.
+With **Add people by email**, give one address its own level, Editor or Viewer, whatever the code allows. Use it for a workspace that stays private, or one person who edits while the rest watch.
 
 ### <AppIcon name="users" /> Colleagues already online {#org-list}
 
-**Users in organization**, in the Users tab, lists colleagues who are online.
+**Users in organization**, in the Users tab: colleagues who are online.
 
 <UiList label="Users in organization">
-<UiItem icon="plus" name="Invite">Asks them into your current workspace. They see <strong>Join Workspace?</strong> with Refuse or Accept.</UiItem>
-<UiItem icon="login" name="Join">Goes to the workspace they're in. Without access, it sends them a join request, which they can accept as Viewer or Editor.</UiItem>
+<UiItem icon="plus" name="Invite">Ask them into your current workspace. They see <strong>Join Workspace?</strong> with Refuse or Accept.</UiItem>
+<UiItem icon="login" name="Join">Go to the workspace they're in. Without access, it sends them a join request, which they can accept as Viewer or Editor.</UiItem>
 </UiList>
 
 <Callout type="note" title="Taking access back">
 
-The global level can drop to **None** at any point, and one person can be changed, or removed by the Owner, from the menu beside them in the Share dialog. Nobody else is affected.
+You can drop the global level to **None** at any point. To change one person, use the menu beside them in the Share dialog, where the Owner can also remove them. Nobody else is affected.
 
 </Callout>
 
 ## <AppIcon name="crown" /> Run the session {#live}
 
-Nobody has to be the designated presenter. Anyone in the workspace can spotlight their view or follow someone else, whatever their permission level or seat, so handing over the session is a matter of who spotlights next.
+No designated presenter needed. Anyone in the workspace can spotlight their view or follow someone else, whatever their permission level or seat, so to hand over the session, have the next person spotlight.
 
 ### Spotlight and follow
 
-The copy of the Users section below works like Nanome XR's: selecting Ana or Ben follows them, and **Spotlight Me** has both of them follow you.
+The copy of the Users section below works like Nanome XR's: select Ana or Ben to follow them, and select **Spotlight Me** to have both of them follow you.
 
 <SpotlightDemo />
 
 - In a headset, a new spotlight shows a prompt, and the headset follows after about 6 seconds unless the person chooses **Not now**. Nanome Web follows straight away.
 - People who join or reconnect during a spotlight follow it too, and followers see the leader's scene, tool and edits as they happen.
-- Pointers sit on the same part of the structure for everyone, so pointing at a residue works even when nobody is following.
+- Point at a residue, and your pointer sits on that residue for everyone, even when nobody is following.
 
 [Spotlight Mode →](/nanome_v2/scenespanel#spotlight-mode) · [Following from Nanome Web →](/nanome_web/collaboration#following-from-the-web)
 
 ### Moving the group
 
-**Load for All**, in the Workspaces tab, takes everyone in your session to the selected workspace. Each of them sees **Loading Workspace**, with **Cancel** to stay or **Go Now**, and moves with you if they do nothing. When some of them can't open the destination, Nanome first offers to add them as Viewers or Editors. **Load** moves only you.
+To take everyone in your session to the selected workspace, use **Load for All**, in the Workspaces tab. Each of them sees **Loading Workspace**, with **Cancel** to stay or **Go Now**, and moves with you if they do nothing. When some of them can't open the destination, first choose whether to add them as Viewers or Editors. To move only yourself, use **Load**.
 
-In Nanome Web, **Queue for All**, at the bottom of a workspace's Users tab, sends it to every member. People in a headset move to it right away, and the rest get it the next time they open Nanome XR.
+In Nanome Web, send a workspace to every member with **Queue for All**, at the bottom of its Users tab. People in a headset move to it right away, and the rest get it the next time they open Nanome XR.
 
 [Load for All vs. Load →](/nanome_v2/collaboration#load-for-all-vs-load-for-me)
 
@@ -559,13 +559,13 @@ In Nanome Web, **Queue for All**, at the bottom of a workspace's Users tab, send
 
 <Accordion title="Recenter each headset" teaser="Holding the Meta button lines up each person's view.">
 
-On Meta Quest, holding the Meta button recenters your view. Each person can do this before the session, and again if the spotlight sits off-center for them. Editors also have **Recenter Self** in Scene settings.
+On Meta Quest, hold the Meta button to recenter your view. Each person can do this before the session, and again if the spotlight sits off-center for them. Editors also have **Recenter Self** in Scene settings.
 
 </Accordion>
 
 <Accordion title="Check audio in the Users tab" teaser="Your mic, your name, and muting someone for yourself.">
 
-The Users tab shows your mic with a level meter, the display name others see, and a menu beside each person with **Mute**, which mutes them for you only. The off-hand controller's primary button (**X**, or **A** when left-handed) and the Wrist Menu also mute you.
+In the Users tab: your mic with a level meter, the display name others see, and a menu beside each person with **Mute**, which mutes them for you only. You can also mute yourself with the off-hand controller's primary button (**X**, or **A** when left-handed) or the Wrist Menu.
 
 [User settings →](/nanome_v2/mainpanel#user-settings)
 
@@ -573,7 +573,7 @@ The Users tab shows your mic with a level meter, the display name others see, an
 
 <Accordion title="Step through every scene once" teaser="On the least powerful headset in the room.">
 
-Going through the sequence once on the least powerful headset shows whether any scene loses detail or hides an entry before the group sees it. On Quest and Galaxy XR, a hidden entry leaves a pill with its name.
+Go through the sequence once on the least powerful headset to see whether any scene loses detail or hides an entry before the group sees it. On Quest and Galaxy XR, a hidden entry leaves a pill with its name.
 
 [When a scene is too heavy →](#too-heavy)
 
@@ -583,13 +583,13 @@ Going through the sequence once on the least powerful headset shows whether any 
 
 ## <AppIcon name="alert-triangle" /> Troubleshooting {#fixes}
 
-Most live problems come from 3 places: too much on screen, a permission set after the code went out, or a network the headsets can't reach.
+The 3 places most live problems come from: too much on screen, a permission set after the code went out, and a network the headsets can't reach.
 
 <AccordionGroup label="6 checks">
 
 <Accordion title="The headset feels slow, or an entry vanished" teaser="Usually too much on screen.">
 
-When a scene is far over a headset's budget, Nanome lowers detail and then hides entries, and after a long slowdown it hides every entry. Hiding everything and bringing back only what the current scene is about usually fixes it, and a surface on the pocket costs far less than one over the whole protein.
+When a scene is far over a headset's budget, Nanome lowers detail and then hides entries, and after a long slowdown it hides every entry. Hide everything and bring back only what the current scene is about, which usually fixes it. A surface on the pocket costs far less than one over the whole protein.
 
 [When a scene is too heavy →](#too-heavy)
 
@@ -597,25 +597,25 @@ When a scene is far over a headset's budget, Nanome lowers detail and then hides
 
 <Accordion title="Someone can't change anything" teaser="Their level is Viewer, which is usually on purpose.">
 
-**My Permission**, at the top of the Users tab, shows each person their own level. An Editor or the Owner can choose **Make Editor** from the menu beside their address in the Share dialog. On a free license, people stay Viewers in workspaces they don't own. A Collab seat stays a Viewer in Nanome XR whatever its level, under a **You have a Viewer seat** banner.
+Each person can check their own level in **My Permission**, at the top of the Users tab. An Editor or the Owner can choose **Make Editor** from the menu beside their address in the Share dialog. On a free license, people stay Viewers in workspaces they don't own. A Collab seat stays a Viewer in Nanome XR whatever its level, under a **You have a Viewer seat** banner.
 
 </Accordion>
 
 <Accordion title="Someone can't get in with the code" teaser="The global level is probably None.">
 
-While the global level is **None** (**Members only** in Nanome Web), the code works only for people added by email or through the workspace's project. Setting it to **Viewer**, or adding the person by email, lets them in.
+While the global level is **None** (**Members only** in Nanome Web), the code works only for people added by email or through the workspace's project. To let them in, set it to **Viewer**, or add the person by email.
 
 </Accordion>
 
 <Accordion title="A follower's view is turned sideways" teaser="Reset orientation lines it up again.">
 
-While following, **Reset orientation**, in the bar under the name chips, lines the leader's view up with the way the follower faces now.
+While following, use **Reset orientation**, in the bar under the name chips, to line the leader's view up with the way you face now.
 
 </Accordion>
 
 <Accordion title="Headsets struggle while browsers are fine" teaser="The headsets are probably on a different network.">
 
-Headsets often sit on a separate network from laptops, and that network can be slower or more restricted. While a connection is poor, a warning icon appears beside the workspace name in the left sidebar, and its tooltip shows the ping. A phone hotspot makes a quick comparison.
+Headsets often sit on a separate network from laptops, and that network can be slower or more restricted. While a connection is poor, look for a warning icon beside the workspace name in the left sidebar; its tooltip shows the ping. For a quick comparison, try a phone hotspot.
 
 [Wi-Fi and network requirements →](/getting-started#network)
 
@@ -623,7 +623,7 @@ Headsets often sit on a separate network from laptops, and that network can be s
 
 <Accordion title="Nanome Web shows 3D viewer unavailable" teaser="The browser can't use WebGL 2 right now.">
 
-The viewer needs WebGL 2. The message lists fixes for the browser in use, such as restarting it or turning on hardware acceleration, and **Technical details** holds a report to send to support.
+The viewer needs WebGL 2. Try the fixes the message lists for the browser in use, such as restarting it or turning on hardware acceleration, and send support the report in **Technical details**.
 
 [Email support](mailto:support@nanome.ai)
 

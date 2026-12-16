@@ -5,9 +5,9 @@ title: Main Panel
 
 # Main Panel
 
-The Main Panel is where you manage structures, ligands, workspaces, people and settings. It opens from the [Wrist Menu](/nanome_v2/wristmenu) or, in right-handed mode, with the **Menu** button on the left controller. Everyone in a session has their own.
+The panel for managing structures, ligands, workspaces, people and settings. Open it from the [Wrist Menu](/nanome_v2/wristmenu) or, in right-handed mode, with the **Menu** button on the left controller. One for each person in a session.
 
-The [Scenes Panel](/nanome_v2/scenespanel) sits on the left of the Main Panel and the [Tools Panel](/nanome_v2/toolspanel) on the right. The 2 buttons at the panel's top right change the panel itself.
+Beside the Main Panel, the [Scenes Panel](/nanome_v2/scenespanel) on the left and the [Tools Panel](/nanome_v2/toolspanel) on the right. Use the 2 buttons at the panel's top right to change the panel itself.
 
 <ShotRow src="nanome-v2/v2-7/main-panel-header.webp" alt="The top of the Main Panel: the 5 tabs, then Lock menu position and Increase menu size" stack>
 
@@ -17,26 +17,26 @@ The [Scenes Panel](/nanome_v2/scenespanel) sits on the left of the Main Panel an
 <UiItem icon="layout-grid" name="Workspaces" href="#workspaces-tab" area="35.7,2.0,19.9,42.0">Join, open and create workspaces.</UiItem>
 <UiItem icon="users-group" name="Users" href="#users-tab" area="55.3,2.0,13.6,42.0">People, your mic and sharing.</UiItem>
 <UiItem icon="settings" name="Settings" href="#settings-tab" area="68.8,2.0,15.9,42.0">Skybox, passthrough, controls and sign-out.</UiItem>
-<UiItem icon="lock-open" name="Lock menu position" area="86.8,8.3,5.5,29.7">In a headset: keeps the panel where it is, so grabbing it doesn't move it. The icon shows a closed lock while it's on.</UiItem>
-<UiItem icon="arrows-maximize" name="Increase menu size" area="92.8,8.3,5.5,29.7">Widens the panel. Nanome remembers the choice next time.</UiItem>
+<UiItem icon="lock-open" name="Lock menu position" area="86.8,8.3,5.5,29.7">In a headset: keep the panel where it is, so grabbing it doesn't move it. The icon shows a closed lock while it's on.</UiItem>
+<UiItem icon="arrows-maximize" name="Increase menu size" area="92.8,8.3,5.5,29.7">Widen the panel. Remembered for next time.</UiItem>
 </UiList>
 
 </ShotRow>
 
 ## <AppIcon name="hierarchy" /> Components tab {#components-tab}
 
-Every structure in the workspace, and the components that control how it's drawn. It's the same list as the [Entries tab](/nanome_web/entries) in Nanome Web.
+Every structure in the workspace, and the components that control how it's drawn. The same list as the [Entries tab](/nanome_web/entries) in Nanome Web.
 
 <ShotRow src="nanome-v2/v2-7/components-tab.webp" alt="The Components tab with 1KV2 and its components" stack>
 
 <UiList label="Components toolbar">
-<UiItem icon="caret-down-filled" name="Collapse All" area="2.7,9.5,8.0,7.5">Collapses every entry. With every entry collapsed it reads Expand All and expands them.</UiItem>
-<UiItem icon="eye" name="Hide All" area="11.5,9.5,8.0,7.5">Hides everything in the list. While anything is hidden it reads Show All and shows it all again.</UiItem>
-<UiItem icon="sort-ascending-letters" name="Sort by Name" area="20.3,9.5,8.0,7.5">Sorts entries by name, Z to A first, then A to Z.</UiItem>
-<UiItem icon="copy-plus" name="Create Component" area="29.1,9.5,8.0,7.5">Makes a component of a type, an amino acid or a nucleotide, in all entries or the ones you pick.</UiItem>
-<UiItem name="Search" area="56.2,10.2,41.2,6.2">Filters entries and components by name.</UiItem>
-<UiItem name="Position Molecules" area="4.7,92.2,38.1,4.7">At the bottom: lets structures be moved one by one.</UiItem>
-<UiItem icon="mist" name="Sequences" href="/nanome_v2/sequencepanel" area="74.8,91.3,22.7,6.3">At the bottom: opens the Sequence Panel.</UiItem>
+<UiItem icon="caret-down-filled" name="Collapse All" area="2.7,9.5,8.0,7.5">Collapse every entry. With every entry collapsed, it reads Expand All, to expand them.</UiItem>
+<UiItem icon="eye" name="Hide All" area="11.5,9.5,8.0,7.5">Hide everything in the list. While anything is hidden, it reads Show All, to show it all again.</UiItem>
+<UiItem icon="sort-ascending-letters" name="Sort by Name" area="20.3,9.5,8.0,7.5">Sort entries by name, Z to A first, then A to Z.</UiItem>
+<UiItem icon="copy-plus" name="Create Component" area="29.1,9.5,8.0,7.5">Make a component of a type, an amino acid or a nucleotide, in all entries or the ones you pick.</UiItem>
+<UiItem name="Search" area="56.2,10.2,41.2,6.2">Filter entries and components by name.</UiItem>
+<UiItem name="Position Molecules" area="4.7,92.2,38.1,4.7">At the bottom: move structures one by one.</UiItem>
+<UiItem icon="mist" name="Sequences" href="/nanome_v2/sequencepanel" area="74.8,91.3,22.7,6.3">At the bottom: open the Sequence Panel.</UiItem>
 </UiList>
 
 **Default components**: what a structure with a ligand, such as 1KV2, loads with.
@@ -52,15 +52,15 @@ Every structure in the workspace, and the components that control how it's drawn
 
 </ShotRow>
 
-While a structure loads, a **Loading...** button with a progress bar takes the place of the list. Clicking it cancels the load.
+While a structure loads, a **Loading...** button with a progress bar takes the place of the list. Click it to cancel the load.
 
 <Accordion title="Loading Report" teaser="Shown when the server has notes on a file you load.">
 
-The report lists warnings and errors, with the line number when it's known.
+Warnings and errors, with the line number when it's known.
 
-- A report with only warnings closes with **Dismiss**.
-- When a problem can be fixed, **Resolve** carries on with the fix, and **Cancel** stops the load.
-- A file with errors that can't be fixed shows **Fatal Loading Errors**, with **Cancel** only.
+- For a report with only warnings, close it with **Dismiss**.
+- When a problem can be fixed, select **Resolve** to carry on with the fix, or **Cancel** to stop the load.
+- For a file with errors that can't be fixed: **Fatal Loading Errors**, with **Cancel** only.
 
 <vimg src="nanome-v2/v2-7/loading-report.webp" alt="A Loading Report noting that bonding for ligand B96 is assigned from the PDB Chemical Component Dictionary" />
 
@@ -70,56 +70,56 @@ The report lists warnings and errors, with the line number when it's known.
 
 <ShotRow src="nanome-v2/v2-7/entry-more-options.webp" alt="An entry's More options menu with Rename, Duplicate and Delete" stack>
 
-Each structure you load is an **entry**. Its row has these buttons:
+An **entry** for each structure you load, with these buttons on its row:
 
 <UiList label="Entry row">
-<UiItem icon="caret-down-filled" name="Expand" area="3.6,19.2,5.5,6.2">Shows the entry's components.</UiItem>
-<UiItem icon="eye" name="Hide" area="9.2,19.2,5.6,6.2">Hides or shows the entry.</UiItem>
+<UiItem icon="caret-down-filled" name="Expand" area="3.6,19.2,5.5,6.2">Show the entry's components.</UiItem>
+<UiItem icon="eye" name="Hide" area="9.2,19.2,5.6,6.2">Hide or show the entry.</UiItem>
 <UiItem icon="layout-list" name="Structure actions" href="#structure-actions" area="62.0,19.2,5.6,6.2">Align, create components, interactions and more.</UiItem>
-<UiItem icon="zoom" name="Zoom on this structure" area="67.7,19.2,5.6,6.2">Brings the entry into view.</UiItem>
-<UiItem icon="dots" name="More options" area="73.4,19.2,5.6,6.2">Rename, Duplicate or Delete. Delete asks first.</UiItem>
+<UiItem icon="zoom" name="Zoom on this structure" area="67.7,19.2,5.6,6.2">Bring the entry into view.</UiItem>
+<UiItem icon="dots" name="More options" area="73.4,19.2,5.6,6.2">Rename, Duplicate or Delete, with a confirmation before Delete.</UiItem>
 </UiList>
 
 </ShotRow>
 
-- Pointing at a component's name shows how many atoms it holds. An empty component is grayed out.
-- An entry with more than one model or a trajectory also has [playback buttons](#model-and-trajectory-playback).
-- An entry with an electrostatic map loaded shows a <AppIcon name="paperclip" /> paperclip.
+- Point at a component's name to see how many atoms it holds. An empty component is grayed out.
+- [Playback buttons](#model-and-trajectory-playback) as well, on an entry with more than one model or a trajectory.
+- A <AppIcon name="paperclip" /> paperclip on an entry with an electrostatic map loaded.
 
 ### Entries and components
 
-Each entry holds **components**: named parts of the structure, each with its own look. A structure with a ligand loads with a default breakdown, listed under **Default components** in the [Components tab](#components-tab). Water and Ion components appear when the file has them: Stick, hidden by default.
+Inside each entry, **components**: named parts of the structure, each with its own look. For the default breakdown of a structure with a ligand, see **Default components** in the [Components tab](#components-tab). Water and Ion components too, when the file has them: Stick, hidden by default.
 
-In a headset, **Load Structure** in the Tools Panel loads a structure by PDB code. Other file types are loaded in [Nanome Web](/nanome_web/loading), and the workspace updates in XR.
+In a headset, load a structure by PDB code with **Load Structure** in the Tools Panel. Load other file types in [Nanome Web](/nanome_web/loading), and the workspace updates in XR.
 
 ### Component menu
 
 <ShotRow src="nanome-v2/v2-7/component-more-options.webp" alt="A component's More options menu" stack>
 
 <UiList label="Component More options">
-<UiItem icon="pencil" name="Rename" area="67.3,48.3,29.6,4.6">Renames the component.</UiItem>
-<UiItem icon="trash" name="Remove" area="67.3,53.4,29.6,4.6">Removes the component. Its atoms stay in the entry.</UiItem>
-<UiItem icon="trash" name="Delete Atoms" area="67.3,58.3,29.6,4.6">Permanently deletes the component's atoms from the entry, after a confirmation.</UiItem>
-<UiItem icon="mist" name="Edit Selection" area="67.3,63.2,29.6,4.6">Selects the component's atoms.</UiItem>
-<UiItem icon="list-check" name="Copy Component" area="67.3,68.2,29.6,4.6">Copies the component to other scenes.</UiItem>
-<UiItem icon="copy" name="Duplicate to Entry" area="67.3,73.2,29.6,4.6">Copies the atoms into a new entry.</UiItem>
-<UiItem icon="scissors" name="Extract to Entry" area="67.3,78.2,29.6,4.6">Moves the atoms into a new entry.</UiItem>
-<UiItem icon="edit" name="Set substructure" area="67.3,83.1,29.6,4.6">Marks it as ligand, ion, protein, nucleic, sugar or solvent.</UiItem>
+<UiItem icon="pencil" name="Rename" area="67.3,48.3,29.6,4.6">Rename the component.</UiItem>
+<UiItem icon="trash" name="Remove" area="67.3,53.4,29.6,4.6">Remove the component. Its atoms stay in the entry.</UiItem>
+<UiItem icon="trash" name="Delete Atoms" area="67.3,58.3,29.6,4.6">Permanently delete the component's atoms from the entry, after a confirmation.</UiItem>
+<UiItem icon="mist" name="Edit Selection" area="67.3,63.2,29.6,4.6">Select the component's atoms.</UiItem>
+<UiItem icon="list-check" name="Copy Component" area="67.3,68.2,29.6,4.6">Copy the component to other scenes.</UiItem>
+<UiItem icon="copy" name="Duplicate to Entry" area="67.3,73.2,29.6,4.6">Copy the atoms into a new entry.</UiItem>
+<UiItem icon="scissors" name="Extract to Entry" area="67.3,78.2,29.6,4.6">Move the atoms into a new entry.</UiItem>
+<UiItem icon="edit" name="Set substructure" area="67.3,83.1,29.6,4.6">Mark it as ligand, ion, protein, nucleic, sugar or solvent.</UiItem>
 <UiItem icon="circle-dashed" name="Create Distance Component" area="67.3,88.1,29.6,4.6">The atoms within a set distance of this component.</UiItem>
-<UiItem icon="resize" name="Update Distance Filter" href="#distance-components" area="67.3,93.1,29.6,4.6">On a distance component, such as this pocket: changes its distance.</UiItem>
+<UiItem icon="resize" name="Update Distance Filter" href="#distance-components" area="67.3,93.1,29.6,4.6">On a distance component, such as this pocket: change its distance.</UiItem>
 </UiList>
 
 </ShotRow>
 
 #### Distance components {#distance-components}
 
-**Create Distance Component** makes a component of the atoms within a set distance of this one, named for it, such as `within 4Å of Ligand A:FOL_161`. The copy of its popup below shows what each distance and switch picks around folate in 1RX2: E. coli dihydrofolate reductase, with folate and NADP+ bound side by side. A second entry, 1RX3, sits in the same place.
+Use **Create Distance Component** to make a component of the atoms within a set distance of this one, named for it, such as `within 4Å of Ligand A:FOL_161`. Try each distance and switch in the copy of its popup below to see what it picks around folate in 1RX2: E. coli dihydrofolate reductase, with folate and NADP+ bound side by side. A second entry, 1RX3, sits in the same place.
 
 <DistanceDemo />
 
-- The distance runs from 2 Å to 10 Å, with 4 Å to start. The app's slider moves freely, and the copy above stops every 2 Å.
-- **Include ligands** is off to start, so other ligands, such as NADP+ here, are left out. Waters and ions in range still count. **All entries** searches every entry in the workspace, and the name then starts with "all within".
-- A distance component's menu also has **Update Distance Filter**, which changes the distance and keeps the other options. The name stays as it was.
+- Distance: 2 Å to 10 Å, with 4 Å to start. The app's slider moves freely, and the copy above stops every 2 Å.
+- **Include ligands**: off to start, so other ligands, such as NADP+ here, are left out. Waters and ions in range still count. Turn on **All entries** to search every entry in the workspace. The name then starts with "all within".
+- To change the distance and keep the other options, use **Update Distance Filter** in a distance component's menu. The name stays as it was.
 
 <Accordion title="Where the distance example comes from" teaser="1RX2 and 1RX3, E. coli DHFR, from Sawaya and Kraut (1997).">
 
@@ -132,18 +132,18 @@ Both entries are crystal structures of E. coli dihydrofolate reductase from Sawa
 
 ### Representations
 
-The button on a component that names its current style, such as **Cartoon**, opens its representations: a switch for each style, the hydrogens shown, and the surface's look. The <AppIcon name="palette" /> button beside each style sets its [colors](#color-schemes).
+Select the button on a component that names its current style, such as **Cartoon**, to open its representations: a switch for each style, the hydrogens shown, and the surface's look. Set a style's [colors](#color-schemes) with the <AppIcon name="palette" /> button beside it.
 
-The copy of the panel below works like the app's: each switch shows 1KV2's binding site drawn that way, rendered in Nanome.
+In the copy of the panel below, which works like the app's, each switch shows 1KV2's binding site drawn that way, rendered in Nanome.
 
 <RepresentationDemo app="xr" />
 
 <Accordion title="How the styles are drawn" teaser="Radii, hydrogens and the surface probe.">
 
-- **Ball & Stick** draws atoms at a quarter of their van der Waals radius.
-- **Van der Waals** draws atoms at their full van der Waals radii. Main-group radii come from Mantina et al. (2009), for example 1.70 Å for carbon.
-- **Polar** hydrogens are every hydrogen except those bonded to carbon.
-- **Surface** is the solvent-excluded molecular surface, computed with a 1.4 Å probe. **Sheer** is 15% opacity and **Semi** is 50%.
+- **Ball & Stick**: atoms at a quarter of their van der Waals radius.
+- **Van der Waals**: atoms at their full van der Waals radii. Main-group radii from Mantina et al. (2009), for example 1.70 Å for carbon.
+- **Polar** hydrogens: every hydrogen except those bonded to carbon.
+- **Surface**: the solvent-excluded molecular surface, computed with a 1.4 Å probe. Opacity: 15% for **Sheer**, 50% for **Semi**.
 
 </Accordion>
 
@@ -155,25 +155,25 @@ Recorded in Nanome 2.4. The panel works the same way in 2.7.1, with 2 additions:
 
 ### Interactions {#interactions}
 
-Each component's representations end with an **Interactions** row and the number of interaction types switched on. **Show** lists each type with its own switch:
+At the end of each component's representations: an **Interactions** row and the number of interaction types switched on. **Show** lists each type with its own switch:
 
 <Btn>Hydrogen Bonds</Btn> <Btn>VDW Clashes</Btn> <Btn>π Stacking</Btn> <Btn>Salt Bridges</Btn> <Btn>Cation-π</Btn> <Btn>Halogen Bonds</Btn> <Btn>Hydrophobic</Btn> <Btn>Metal Coordination</Btn> <Btn>Halogen-π</Btn>
 
-The <AppIcon name="filter" /> **Filter** switch, there when the component has a ligand and a type is on, shows only interactions between ligand and non-ligand atoms. The [Interactions Tool](/nanome_v2/toolspanel#interactions-tool) lists interactions and can pin them.
+To show only interactions between ligand and non-ligand atoms, turn on the <AppIcon name="filter" /> **Filter** switch, there when the component has a ligand and a type is on. To list interactions and pin them, use the [Interactions Tool](/nanome_v2/toolspanel#interactions-tool).
 
 <AccordionGroup label="Interaction details">
 
 <Accordion title="Which interactions a component shows" teaser="Inside one entry, or between entries.">
 
-A component within one entry shows the interactions inside it, which is how **Pocket + Ligand** works. A component that spans several entries shows only the interactions between entries.
+For a component within one entry, the interactions inside it, which is how **Pocket + Ligand** works. For a component that spans several entries, only the interactions between entries.
 
-Metal coordination has been an interaction type since release 2.4. Since 2.7, metal-ligand bonds that the Chemical Component Dictionary flags as coordination are no longer also drawn as covalent bonds.
+Metal coordination: an interaction type since release 2.4. Since 2.7, metal-ligand bonds that the Chemical Component Dictionary flags as coordination are no longer also drawn as covalent bonds.
 
 </Accordion>
 
 <Accordion title="How clashes are counted" teaser="Any overlap, hydrogens included.">
 
-**VDW Clashes** are computed only between entries, for atoms closer than the sum of their van der Waals radii. Any overlap counts and hydrogens are included, so ordinary close contacts, such as hydrogen-bonded atoms, can also show as clashes. Clash markers grow larger and brighter the more the atoms overlap.
+**VDW Clashes**: computed only between entries, for atoms closer than the sum of their van der Waals radii. Any overlap counts, hydrogens included, so ordinary close contacts, such as hydrogen-bonded atoms, can also show as clashes. Clash markers grow larger and brighter the more the atoms overlap.
 
 </Accordion>
 
@@ -188,7 +188,7 @@ Metal coordination has been an interaction type since release 2.4. Since 2.7, me
 - **Hydrophobic**: contacts within 4 Å between carbons bonded only to carbon or hydrogen.
 - **Metal coordination**: donor atoms within 3.0 Å of a metal.
 
-Anion-π, CH-π and water-bridged interactions aren't detected.
+Not detected: anion-π, CH-π and water-bridged interactions.
 
 </Accordion>
 
@@ -196,15 +196,15 @@ Anion-π, CH-π and water-bridged interactions aren't detected.
 
 ### Color schemes
 
-The <AppIcon name="palette" /> button beside a style opens its colors. The copy below colors 1KV2's binding site, drawn as Stick, with each scheme.
+To open a style's colors, select the <AppIcon name="palette" /> button beside it. The copy below colors 1KV2's binding site, drawn as Stick, with each scheme.
 
 <ColorSchemeDemo app="xr" />
 
-**Uniform** shows 19 preset colors and a custom color with a hex field.
+**Uniform**: 19 preset colors and a custom color with a hex field.
 
 <Accordion title="Electrostatic coloring" teaser="In a surface's colors, when the entry has a DX map loaded.">
 
-**Electrostatic** colors a surface by the map's value, sampled 1.4 Å out along each surface normal: red at the minimum, white in the middle and blue at the maximum. The default range is −5 to +5 and can be widened to ±20. Values are in the map's own units (APBS maps use kT/e). Nanome doesn't compute the electrostatic potential itself.
+**Electrostatic** colors a surface by the map's value, sampled 1.4 Å out along each surface normal: red at the minimum, white in the middle and blue at the maximum. Default range: −5 to +5, which can be widened to ±20. Values in the map's own units (APBS maps use kT/e). Nanome doesn't compute the electrostatic potential itself.
 
 </Accordion>
 
@@ -213,14 +213,14 @@ The <AppIcon name="palette" /> button beside a style opens its colors. The copy 
 <ShotRow src="nanome-v2/v2-7/structure-actions.webp" alt="The Structure actions menu for 1KV2, with 1A9U loaded below it" stack>
 
 <UiList label="Structure actions">
-<UiItem icon="arrow-left-to-arc" name="Align proteins to this" area="57.1,26.9,35.9,6.2">Superposes other protein entries onto this one.</UiItem>
+<UiItem icon="arrow-left-to-arc" name="Align proteins to this" area="57.1,26.9,35.9,6.2">Superpose other protein entries onto this one.</UiItem>
 <UiItem icon="copy-plus" name="Create component" area="57.1,33.3,35.9,6.2">From ligands, residues, molecule types, amino acids or nucleotides.</UiItem>
-<UiItem icon="list-check" name="Copy components" area="57.1,39.6,35.9,6.2">Copies this entry's components to other scenes.</UiItem>
-<UiItem icon="refresh" name="Reset components" area="57.1,46.0,35.9,6.2">Restores the default components in this scene.</UiItem>
-<UiItem icon="polygon" name="Create interaction components" area="57.1,52.4,35.9,6.2">Computes interactions with a ligand or between chains.</UiItem>
-<UiItem icon="square-x" name="Remove interaction components" area="57.1,58.8,35.9,6.2">Removes them from the scene.</UiItem>
-<UiItem icon="list-check" name="Copy position" area="57.1,65.2,35.9,6.2">Copies the entry's position to other scenes.</UiItem>
-<UiItem icon="progress-x" name="Reset position" area="57.1,71.6,35.9,6.2">Moves the entry back to its original coordinates.</UiItem>
+<UiItem icon="list-check" name="Copy components" area="57.1,39.6,35.9,6.2">Copy this entry's components to other scenes.</UiItem>
+<UiItem icon="refresh" name="Reset components" area="57.1,46.0,35.9,6.2">Restore the default components in this scene.</UiItem>
+<UiItem icon="polygon" name="Create interaction components" area="57.1,52.4,35.9,6.2">Compute interactions with a ligand or between chains.</UiItem>
+<UiItem icon="square-x" name="Remove interaction components" area="57.1,58.8,35.9,6.2">Remove them from the scene.</UiItem>
+<UiItem icon="list-check" name="Copy position" area="57.1,65.2,35.9,6.2">Copy the entry's position to other scenes.</UiItem>
+<UiItem icon="progress-x" name="Reset position" area="57.1,71.6,35.9,6.2">Move the entry back to its original coordinates.</UiItem>
 </UiList>
 
 </ShotRow>
@@ -230,21 +230,21 @@ The <AppIcon name="palette" /> button beside a style opens its colors. The copy 
 
 <vimg src="nanome-v2/v2-7/align-proteins.webp" alt="Align proteins to this, with 1A9U aligned to 1KV2 by CE-Align" />
 
-The popup offers **CE-Align** or **TM-Align**, then the entries and chains to align. The alignment runs on Nanome's server. Each aligned row shows **RMSD**, the Cα RMSD over the aligned residues, and **Length**, the number of aligned residues. At least 8 Cα atoms are needed.
+In the popup, choose **CE-Align** or **TM-Align**, then the entries and chains to align. The alignment runs on Nanome's server. On each aligned row: **RMSD**, the Cα RMSD over the aligned residues, and **Length**, the number of aligned residues. At least 8 Cα atoms required.
 
 </Tab>
 <Tab>
 
 <vimg src="nanome-v2/v2-7/create-component.webp" alt="The Create component options" />
 
-The options are **Ligands**, **Residues**, a **Type** (protein, nucleic acid, ligand, water and others), **Amino Acids** and **Nucleotides**.
+Options: **Ligands**, **Residues**, a **Type** (protein, nucleic acid, ligand, water and others), **Amino Acids** and **Nucleotides**.
 
 </Tab>
 <Tab>
 
 <vimg src="nanome-v2/v2-7/create-interactions.webp" alt="Create interaction components, on the Polymer-Ligand tab" />
 
-**Polymer-Ligand** uses a ligand in another entry. **Polymer-Polymer** works **Between Chains** or **Between Molecules**.
+**Polymer-Ligand**: with a ligand in another entry. **Polymer-Polymer**: **Between Chains** or **Between Molecules**.
 
 </Tab>
 </Tabs>
@@ -257,80 +257,80 @@ Recorded in Nanome 2.4. **Create component** works the same way in 2.7.1.
 
 ### Model and trajectory playback
 
-Entries with several models, such as a multi-MODEL PDB, and entries with a trajectory get playback buttons on their row.
+For entries with several models, such as a multi-MODEL PDB, and entries with a trajectory: playback buttons on their row.
 
 <ShotRow src="nanome-v2/v2-7/model-playback.webp" alt="1D3Z, an entry with 10 models, playing, with the playback settings open below its row" stack>
 
 <UiList label="Playback">
 <UiItem name="Model or frame" area="42.6,36.3,5.1,6.2">Which one is showing, out of how many.</UiItem>
-<UiItem icon="arrow-narrow-left" name="Previous model" area="48.0,36.3,6.0,6.2">Steps back one. On a trajectory it's Previous frame.</UiItem>
-<UiItem icon="player-play" name="(BETA) Autoplay" area="54.2,36.3,5.9,6.2">Opens the playback settings.</UiItem>
-<UiItem icon="arrow-narrow-right" name="Next model" area="60.3,36.3,6.0,6.2">Steps forward one. On a trajectory it's Next frame.</UiItem>
-<UiItem icon="player-track-prev" name="Play backwards" area="65.1,44.2,7.1,7.5">Plays in reverse order.</UiItem>
-<UiItem icon="player-pause" name="Play / Pause" area="72.9,44.2,7.1,7.5">Pauses or resumes.</UiItem>
-<UiItem icon="player-track-next" name="Play forwards" area="80.8,44.2,7.1,7.5">Plays in order. The lit button shows which way it's playing.</UiItem>
+<UiItem icon="arrow-narrow-left" name="Previous model" area="48.0,36.3,6.0,6.2">Step back one. On a trajectory it's Previous frame.</UiItem>
+<UiItem icon="player-play" name="(BETA) Autoplay" area="54.2,36.3,5.9,6.2">Open the playback settings.</UiItem>
+<UiItem icon="arrow-narrow-right" name="Next model" area="60.3,36.3,6.0,6.2">Step forward one. On a trajectory it's Next frame.</UiItem>
+<UiItem icon="player-track-prev" name="Play backwards" area="65.1,44.2,7.1,7.5">Play in reverse order.</UiItem>
+<UiItem icon="player-pause" name="Play / Pause" area="72.9,44.2,7.1,7.5">Pause or resume.</UiItem>
+<UiItem icon="player-track-next" name="Play forwards" area="80.8,44.2,7.1,7.5">Play in order. The lit button shows which way it's playing.</UiItem>
 <UiItem name="Speed" area="55.8,52.4,41.3,6.2">×1, ×2, ×5, ×10 or ×20.</UiItem>
-<UiItem icon="player-stop" name="Stop model playback and reset active models" area="33.3,8.9,7.1,7.4">In the Components toolbar while anything plays. Stops playback and returns each entry to the model or frame it showed before playback.</UiItem>
+<UiItem icon="player-stop" name="Stop model playback and reset active models" area="33.3,8.9,7.1,7.4">In the Components toolbar while anything plays. Stop playback and return each entry to the model or frame it showed before playback.</UiItem>
 </UiList>
 
 </ShotRow>
 
-- Playback shows only for you and the people following you.
+- Playback: visible only to you and the people following you.
 - Speeds of ×5 and above may run slowly on standalone headsets.
 - While it plays, that entry's Surface switch is grayed out.
 
-Each speed steps that many models or frames a second, so ×1 plays 1 a second and ×20 plays 20. A model or frame that isn't ready yet holds playback until it is. The copy below plays 1D3Z's 10 NMR models at each speed.
+Each speed steps that many models or frames a second, so ×1 plays 1 a second and ×20 plays 20. A model or frame that isn't ready yet holds playback until it is. Play 1D3Z's 10 NMR models at each speed in the copy below.
 
 <PlaybackDemo app="xr" />
 
 ## <AppIcon name="affiliate" /> Ligands tab {#ligands-tab}
 
-Every ligand in the workspace in one table, with a 2D drawing and calculated properties for each. Nanome Web's [Ligands tab](/nanome_web/ligands) lists the same ligands with the same properties.
+Every ligand in the workspace in one table, with a 2D drawing and calculated properties for each. The same ligands, with the same properties, as Nanome Web's [Ligands tab](/nanome_web/ligands).
 
 <ShotRow src="nanome-v2/v2-7/ligands-tab.webp" alt="The Ligands tab" stack>
 
 <UiList label="Ligands toolbar">
-<UiItem icon="filter" name="Filter ligands" area="2.7,9.5,14.6,7.6">Filters on property values, or to the ligands that are visible. It shows how many ligands are listed out of the total.</UiItem>
-<UiItem icon="columns-3" name="Select property columns" href="#ligand-property-columns" area="18.0,9.5,8.0,7.6">Chooses the property columns and their order.</UiItem>
+<UiItem icon="filter" name="Filter ligands" area="2.7,9.5,14.6,7.6">Filter on property values, or to the ligands that are visible. The button shows how many ligands are listed out of the total.</UiItem>
+<UiItem icon="columns-3" name="Select property columns" href="#ligand-property-columns" area="18.0,9.5,8.0,7.6">Choose the property columns and their order.</UiItem>
 <UiItem icon="bookmark" name="View presets" area="26.8,9.5,8.0,7.6">Saved sets of columns and filters, shared across the project.</UiItem>
-<UiItem icon="copy-check" name="Bulk-Display" area="35.5,9.5,8.0,7.6">Shows ligands from several models at once.</UiItem>
-<UiItem name="Search" area="56.2,10.2,41.2,6.2">Matches the name, the tag or any property value.</UiItem>
+<UiItem icon="copy-check" name="Bulk-Display" area="35.5,9.5,8.0,7.6">Show ligands from several models at once.</UiItem>
+<UiItem name="Search" area="56.2,10.2,41.2,6.2">Search by name, tag or any property value.</UiItem>
 </UiList>
 
 <UiList label="Ligands table">
-<UiItem icon="arrows-sort" name="Sort" area="4.9,19.0,5.4,5.1">Sorts by that column, ascending, then descending, then back to entry, model and name order.</UiItem>
-<UiItem name="Name" area="5.6,25.3,15.4,14.5">The 2D drawing above the ligand's name. Pointing at the drawing shows it larger.</UiItem>
+<UiItem icon="arrows-sort" name="Sort" area="4.9,19.0,5.4,5.1">Sort by that column, ascending, then descending, then back to entry, model and name order.</UiItem>
+<UiItem name="Name" area="5.6,25.3,15.4,14.5">The 2D drawing above the ligand's name. Point at the drawing to see it larger.</UiItem>
 <UiItem name="Property columns" href="#ligand-property-columns" area="24.0,19.0,44.0,17.6">NumAtoms and MolWeight to start.</UiItem>
-<UiItem icon="zoom" name="Zoom" area="76.1,26.7,5.8,5.3">Centers the view on the ligand.</UiItem>
-<UiItem icon="info-small" name="Details" area="82.0,26.7,5.8,5.3">Lists the ligand's tag and properties, each with a switch that shows it as a 3D label, and a Duplicate to Entry button.</UiItem>
-<UiItem icon="edit-circle" name="Edit ligand" href="/nanome_v2/toolspanel#builder-tool" area="87.9,26.7,5.8,5.3">Opens the ligand in the Builder Tool.</UiItem>
-<UiItem icon="caret-down-filled" name="Set Tag" area="73.8,32.7,22.3,5.3">Tags it, for example as Hit or Lead. Also Remove Tag, Edit list and Show 3D tag.</UiItem>
+<UiItem icon="zoom" name="Zoom" area="76.1,26.7,5.8,5.3">Center the view on the ligand.</UiItem>
+<UiItem icon="info-small" name="Details" area="82.0,26.7,5.8,5.3">The ligand's tag and properties, each with a switch that shows it as a 3D label, and a Duplicate to Entry button.</UiItem>
+<UiItem icon="edit-circle" name="Edit ligand" href="/nanome_v2/toolspanel#builder-tool" area="87.9,26.7,5.8,5.3">Open the ligand in the Builder Tool.</UiItem>
+<UiItem icon="caret-down-filled" name="Set Tag" area="73.8,32.7,22.3,5.3">Tag it, for example as Hit or Lead. Also Remove Tag, Edit list and Show 3D tag.</UiItem>
 </UiList>
 
 </ShotRow>
 
-While Bulk-Display is on, the table lists only ligands from entries with more than one model, and clicking a row adds its ligand to the ones on show or takes it away. A bar under the table counts the ones on show. **Set Labels** gives them all one tag, and <AppIcon name="x" /> **Clear displayed ligands** puts them away.
+While Bulk-Display is on, the table lists only ligands from entries with more than one model. Click a row to add its ligand to the ones on show, or to take it away. A bar under the table counts the ones on show. Use **Set Labels** to give them all one tag, and <AppIcon name="x" /> **Clear displayed ligands** to put them away.
 
 ### <AppIcon name="columns-3" /> Property columns {#ligand-property-columns}
 
 <ShotRow src="nanome-v2/v2-7/ligand-property-columns.webp" alt="The property column picker, with NumAtoms and MolWeight picked" stack>
 
-**Select property columns** lists every property the ligands have, including SDF data fields from the source file. Each one you pick becomes a column when you save.
+**Select property columns**: every property the ligands have, including SDF data fields from the source file. Pick the ones you want and save to make them columns.
 
 <UiList label="Property column picker">
-<UiItem icon="columns-3" name="Select property columns" area="18.3,9.2,7.5,6.8">Opens and closes the list.</UiItem>
-<UiItem name="Picked properties" area="20.0,17.6,30.5,10.0">Numbered in column order. Picking one again takes it out.</UiItem>
-<UiItem name="Other properties" area="20.0,28.0,30.5,62.2">In alphabetical order. Picking one adds it as the next column.</UiItem>
-<UiItem icon="x" name="Cancel" area="20.0,91.6,17.0,5.7">Closes the list and keeps the columns as they were.</UiItem>
-<UiItem icon="check" name="Save" area="38.2,91.6,14.6,5.7">Shows the picked columns in their numbered order.</UiItem>
+<UiItem icon="columns-3" name="Select property columns" area="18.3,9.2,7.5,6.8">Open and close the list.</UiItem>
+<UiItem name="Picked properties" area="20.0,17.6,30.5,10.0">Numbered in column order. Pick one again to take it out.</UiItem>
+<UiItem name="Other properties" area="20.0,28.0,30.5,62.2">In alphabetical order. Pick one to add it as the next column.</UiItem>
+<UiItem icon="x" name="Cancel" area="20.0,91.6,17.0,5.7">Close the list and keep the columns as they were.</UiItem>
+<UiItem icon="check" name="Save" area="38.2,91.6,14.6,5.7">Show the picked columns in their numbered order.</UiItem>
 </UiList>
 
 </ShotRow>
 
-- Items stay in place while the list is open. The next time it opens, the picked ones are at the top.
+- No reordering while the list is open. The next time it opens, the picked ones are at the top.
 - Numbers with a fractional part show to 3 decimals, so B96's MolWeight shows as 527.290. Columns sort by value, so 9 comes before 10.
-- When an SDF data field has the same name as a calculated property, the column shows the value from the file.
-- A view preset saves the columns along with the filters.
+- For an SDF data field with the same name as a calculated property, the column shows the value from the file.
+- To keep the columns along with the filters, save a view preset.
 
 Nanome calculates the properties with RDKit on its server, and Nanome Web shows the same values.
 
@@ -351,7 +351,7 @@ Nanome calculates the properties with RDKit on its server, and Nanome Web shows 
 | **NumSaturated<wbr>Rings** | Count of rings made only of single bonds |
 | **SMILES** | SMILES string |
 | **InChIKey** | Standard InChIKey |
-| **Rating** | A value people enter, stored with the ligand. The column shows 5 stars; picking the current star again clears it |
+| **Rating** | A value people enter, stored with the ligand. The column shows 5 stars; pick the current star again to clear it |
 
 <Callout type="note" title="MolWeight is the exact mass">
 
@@ -359,7 +359,7 @@ Nanome calculates the properties with RDKit on its server, and Nanome Web shows 
 
 </Callout>
 
-The table below holds 8 inhibitors of p38α MAP kinase from the PDB. It looks like Nanome Web's table, with NumAtoms headed **Atoms** and MolWeight **MW**, and it sorts, searches, filters, keeps view presets and enlarges drawings the way Nanome XR does. Its row menu follows Nanome Web's. In Nanome XR a row has Zoom, Details, Edit ligand and Set Tag, listed above.
+The table below holds 8 inhibitors of p38α MAP kinase from the PDB. It looks like Nanome Web's table, with NumAtoms headed **Atoms** and MolWeight **MW**, and it sorts, searches, filters, keeps view presets and enlarges drawings the way Nanome XR does. Its row menu follows Nanome Web's. A row in Nanome XR has Zoom, Details, Edit ligand and Set Tag, listed above.
 
 <LigandTableDemo app="xr" />
 
@@ -378,7 +378,7 @@ Each one comes from an X-ray structure of human p38α MAP kinase (UniProt Q16539
 | A:PQB_361 | [PQB](https://www.rcsb.org/ligand/PQB) | [2GFS](https://www.rcsb.org/structure/2GFS) | RO3201195 |
 | A:BAX_1 | [BAX](https://www.rcsb.org/ligand/BAX) | [3HEG](https://www.rcsb.org/structure/3HEG) | sorafenib |
 
-The RDKit calls are `Chem.AddHs` then `GetNumAtoms` for NumAtoms, `GetNumHeavyAtoms` for NumHeavyAtoms, `Descriptors.ExactMolWt` for MolWeight, `rdMolDescriptors.CalcExactMolWt(mol, onlyHeavy=True)` for HeavyAtomMolWeight, `Crippen.MolLogP` for LogP, `Chem.MolToInchiKey` for InChIKey, and the matching `rdMolDescriptors` function for TPSA, HbondD, HbondA and the 4 ring counts.
+RDKit calls: `Chem.AddHs` then `GetNumAtoms` for NumAtoms, `GetNumHeavyAtoms` for NumHeavyAtoms, `Descriptors.ExactMolWt` for MolWeight, `rdMolDescriptors.CalcExactMolWt(mol, onlyHeavy=True)` for HeavyAtomMolWeight, `Crippen.MolLogP` for LogP, `Chem.MolToInchiKey` for InChIKey, and the matching `rdMolDescriptors` function for TPSA, HbondD, HbondA and the 4 ring counts.
 
 The copy lists NumRotatableBonds, Rating and SMILES in its picker but leaves their columns out. NumRotatableBonds depends on RDKit settings that haven't been matched to Nanome's, people enter Rating, and one molecule can be written as many valid SMILES.
 
@@ -391,30 +391,30 @@ The tags are examples, and so are the 2 hidden entries, 1BL6 and 1BL7, that **Fi
 <ShotRow src="nanome-v2/v2-7/workspaces-tab.webp" alt="The Workspaces tab" stack>
 
 <UiList label="Workspaces tab">
-<UiItem name="Join Workspace" area="2.7,9.5,94.7,9.7">An 8-character code, shown as XXXX-XXXX. Go joins that workspace.</UiItem>
-<UiItem name="Filter By Name Or Owner" area="3.9,26.5,92.4,6.3">Filters the list.</UiItem>
+<UiItem name="Join Workspace" area="2.7,9.5,94.7,9.7">An 8-character code, shown as XXXX-XXXX. Select Go to join that workspace.</UiItem>
+<UiItem name="Filter By Name Or Owner" area="3.9,26.5,92.4,6.3">Filter the list.</UiItem>
 <UiItem icon="dots" name="More options" area="88.0,42.7,5.9,5.5">Info, View Project, Permissions, Rename, Duplicate, and Delete (owner) or Leave.</UiItem>
-<UiItem icon="plus" name="New" area="2.7,91.3,23.3,6.4">Creates a workspace.</UiItem>
-<UiItem icon="users-group" name="Load for All" area="50.1,91.3,23.3,6.4">Opens the selected workspace and brings everyone with you.</UiItem>
-<UiItem icon="user" name="Load" area="74.1,91.3,23.3,6.4">Opens the selected workspace just for you.</UiItem>
+<UiItem icon="plus" name="New" area="2.7,91.3,23.3,6.4">Create a workspace.</UiItem>
+<UiItem icon="users-group" name="Load for All" area="50.1,91.3,23.3,6.4">Open the selected workspace and bring everyone with you.</UiItem>
+<UiItem icon="user" name="Load" area="74.1,91.3,23.3,6.4">Open the selected workspace just for you.</UiItem>
 </UiList>
 
 </ShotRow>
 
-- Codes use letters (without I and O) and digits.
-- The list shows **Name**, **Owner** and **Last Opened**, and sorts by any column.
+- Codes: letters (without I and O) and digits.
+- List columns: **Name**, **Owner** and **Last Opened**. Sort by any of them.
 - **Load for All** can first add people who don't have access as Viewers or Editors.
-- A workspace sent from Nanome Web with **Open in XR** opens straight away when you're alone in the session. With other people there, a **Load from Web** prompt offers **Just Me** or **Load for All**.
+- A workspace sent from Nanome Web with **Open in XR** opens straight away when you're alone in the session. With other people there, choose **Just Me** or **Load for All** in the **Load from Web** prompt.
 
 ### Projects
 
 <ShotRow src="nanome-v2/v2-7/workspaces-tab-projects.webp" alt="The Projects list in the Workspaces tab" stack>
 
-The **Projects** tab lists projects with their workspace count, owner and modified date. Choosing a project opens its page: a back arrow, the project's **Description**, **Focus** and **Lead**, and its workspaces with **New**, **Load for All** and **Load**. There the date column is **Modified** instead of **Last Opened**. Projects are edited in [Nanome Web](/nanome_web/home#projects).
+The **Projects** tab, listing projects with their workspace count, owner and modified date. Choose a project to open its page: a back arrow, the project's **Description**, **Focus** and **Lead**, and its workspaces with **New**, **Load for All** and **Load**. There the date column is **Modified** instead of **Last Opened**. Edit projects in [Nanome Web](/nanome_web/home#projects).
 
 </ShotRow>
 
-A free license works in Nanome Web only, with 1 owned project, 3 owned workspaces and 5 structures per workspace. Nanome XR needs a Collab or Full seat.
+Free license: Nanome Web only, with 1 owned project, 3 owned workspaces and 5 structures per workspace. Nanome XR needs a Collab or Full seat.
 
 ## <AppIcon name="users-group" /> Users tab {#users-tab}
 
@@ -428,37 +428,37 @@ Who is in the workspace, your mic, and who can open it.
 <UiItem name="My Permission" area="2.6,10.4,35.7,4.1">Your access to this workspace.</UiItem>
 <UiItem icon="share" name="Share" href="#share" area="83.1,9.7,14.2,5.1">Who can open the workspace, and with what access.</UiItem>
 <UiItem name="Display Name" area="4.3,18.2,63.6,10.4">The name others see.</UiItem>
-<UiItem icon="microphone" name="Mic" area="68.5,22.2,26.7,6.4">Mutes or unmutes you. The meter moves when your mic picks up sound.</UiItem>
-<UiItem name="Users in workspace" area="5.0,34.8,44.1,5.3">The other people in the workspace. Each one's menu has Mute, which mutes them for you only.</UiItem>
+<UiItem icon="microphone" name="Mic" area="68.5,22.2,26.7,6.4">Mute or unmute yourself, with a meter that moves when your mic picks up sound.</UiItem>
+<UiItem name="Users in workspace" area="5.0,34.8,44.1,5.3">The other people in the workspace. Use Mute in each one's menu to mute them for you only.</UiItem>
 <UiItem name="Users in organization" area="49.3,34.8,46.2,5.3">Colleagues who are online.</UiItem>
 </UiList>
 
 </ShotRow>
 
-- The off-hand controller's primary button (**X**, or **A** when left-handed) also mutes you.
-- In **Users in organization**, <AppIcon name="login" /> **Join** goes to a colleague's workspace, or asks to join it, and the owner lets you in as a Viewer or Editor, or denies it. <AppIcon name="plus" /> **Invite** asks a colleague to yours, and they see **Join Workspace?** with **Refuse** or **Accept**.
+- Mute shortcut: the off-hand controller's primary button (**X**, or **A** when left-handed).
+- In **Users in organization**, <AppIcon name="login" /> **Join** either goes to a colleague's workspace or asks to join it, and the owner lets you in as a Viewer or Editor, or denies it. Use <AppIcon name="plus" /> **Invite** to ask a colleague to yours, and they see **Join Workspace?** with **Refuse** or **Accept**.
 
 ### <AppIcon name="share" /> Share {#share}
 
 <ShotRow src="nanome-v2/v2-7/users-tab-share-dialog.webp" alt="The Share dialog with the workspace code and the people with access" stack>
 
-The dialog shows the workspace code, and has:
+The workspace code, along with:
 
 <UiList label="Share dialog">
 <UiItem name="Global permission level" area="68.6,23.0,19.1,6.2">None, Viewer or Editor, for anyone with the code.</UiItem>
-<UiItem icon="user-plus" name="Add people by email" area="11.0,31.6,78.2,6.2">Adds a person as Editor or Viewer. The address has to match their Nanome account exactly.</UiItem>
-<UiItem icon="dots" name="Email / Permission" area="11.0,38.6,78.2,32.3">The people with access. Each one's menu has Make Editor or Make Viewer, and Remove User for the owner.</UiItem>
+<UiItem icon="user-plus" name="Add people by email" area="11.0,31.6,78.2,6.2">Add a person as Editor or Viewer, using the exact address of their Nanome account.</UiItem>
+<UiItem icon="dots" name="Email / Permission" area="11.0,38.6,78.2,32.3">The people with access. In each one's menu: Make Editor or Make Viewer, and Remove User for the owner.</UiItem>
 </UiList>
 
 </ShotRow>
 
 <Callout type="note" title="Viewer or Editor">
 
-Viewers can look around, select, point, read comments, follow and spotlight. These are for Editors only:
+Viewers can look around, select, point, read comments, follow and spotlight. Editors only:
 
 <Btn icon="ruler-2">Measurement</Btn> <Btn icon="link">Interactions</Btn> <Btn icon="hexagon-plus-2">Builder</Btn> <Btn icon="rotate-360">Torsion</Btn> <Btn icon="arrow-rotary-first-left">Residue Editor</Btn> <Btn icon="tool">MARA Tools</Btn> <Btn icon="download">Load Structure</Btn> <Btn icon="sparkles">Open MARA</Btn>
 
-A Collab seat has Viewer access in Nanome XR, whatever its level in the workspace. A free license works in Nanome Web only.
+A Collab seat: Viewer access in Nanome XR, whatever its level in the workspace. A free license: Nanome Web only.
 
 </Callout>
 
@@ -468,12 +468,12 @@ A Collab seat has Viewer access in Nanome XR, whatever its level in the workspac
 
 <UiList label="Settings">
 <UiItem icon="moon" name="Night mode" area="4.4,9.1,6.9,5.3">Night or day skybox, when passthrough is off. The icon is a sun while it's off.</UiItem>
-<UiItem icon="view-360" name="Floor" area="12.0,9.1,6.9,5.3">Shows or hides the floor. The icon is crossed out while the floor is hidden.</UiItem>
+<UiItem icon="view-360" name="Floor" area="12.0,9.1,6.9,5.3">Show or hide the floor, with the icon crossed out while it's hidden.</UiItem>
 <UiItem name="Skybox theme" href="#day-night-mode-and-themes" area="19.7,9.2,25.2,5.1">7 themes, each with a day and a night version except Pure Black.</UiItem>
-<UiItem icon="scan-eye" name="Passthrough" area="50.9,9.1,44.4,5.3">Mixed reality or a full skybox. On to start where the headset supports it, grayed out where it doesn't. While it's on, Night mode, Floor and Skybox theme are grayed out.</UiItem>
-<UiItem icon="hand-stop" name="Left-handed mode" area="4.4,19.0,90.9,5.4">Makes the left hand dominant.</UiItem>
-<UiItem icon="refresh" name="Allow two-handed grab rotation" area="4.4,28.9,90.9,5.3">When off, molecules rotate with one hand only.</UiItem>
-<UiItem icon="arrow-move-down" name="Enable far grab snap-to-hand" area="4.4,38.7,90.9,5.3">When on, grabbing a distant molecule brings it to your hand.</UiItem>
+<UiItem icon="scan-eye" name="Passthrough" area="50.9,9.1,44.4,5.3">Mixed reality or a full skybox. On to start where the headset supports it, grayed out where it doesn't. Night mode, Floor and Skybox theme grayed out while it's on.</UiItem>
+<UiItem icon="hand-stop" name="Left-handed mode" area="4.4,19.0,90.9,5.4">Make the left hand dominant.</UiItem>
+<UiItem icon="refresh" name="Allow two-handed grab rotation" area="4.4,28.9,90.9,5.3">When off, one-handed rotation only.</UiItem>
+<UiItem icon="arrow-move-down" name="Enable far grab snap-to-hand" area="4.4,38.7,90.9,5.3">Bring a distant molecule to your hand when you grab it.</UiItem>
 <UiItem icon="users-group" name="Show other user Avatars" area="4.4,48.6,90.9,5.4">Off to start.</UiItem>
 <UiItem icon="volume" name="Enable interface sounds" area="4.4,58.5,90.9,5.4">Sounds when you use the menus.</UiItem>
 <UiItem icon="help" name="Show tutorial guides" area="4.4,68.3,90.9,5.3">The in-headset tutorials.</UiItem>
@@ -484,13 +484,13 @@ A Collab seat has Viewer access in Nanome XR, whatever its level in the workspac
 
 </ShotRow>
 
-When more than one server is set up, a <AppIcon name="server" /> **Change Server** button appears at the bottom too.
+With more than one server set up, there's also a <AppIcon name="server" /> **Change Server** button at the bottom.
 
 ### Day/Night mode and themes {#day-night-mode-and-themes}
 
-The themes are Default, Arctic Cyan, Aurora Green, Black & White, Gold Orange, Island and Pure Black. Since release 2.7 the skyboxes are procedurally generated mountains in each theme's colors, and Night mode switches each one between its day and night version. Pure Black is a plain black sky by day and by night.
+Themes: Default, Arctic Cyan, Aurora Green, Black & White, Gold Orange, Island and Pure Black. Since release 2.7 the skyboxes are procedurally generated mountains in each theme's colors. Use Night mode to switch each one between its day and night version. Pure Black: a plain black sky by day and by night.
 
-Each theme, by day and by night, is on the [Environment](/nanome_v2/environment#skybox-and-floor) page.
+For each theme, by day and by night, see the [Environment](/nanome_v2/environment#skybox-and-floor) page.
 
 <style scoped>
 /* The long RDKit names in the Property columns table break at their <wbr>

@@ -4,7 +4,7 @@ title: Get a Copy of Your Invoice
 
 # Get a copy of your receipt or invoice
 
-Your invoices are under **Billing** at [home.nanome.ai](https://home.nanome.ai).
+Find your invoices under **Billing** at [home.nanome.ai](https://home.nanome.ai).
 
 <Steps>
 

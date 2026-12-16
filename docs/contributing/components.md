@@ -4,19 +4,43 @@ title: Interactive components
 
 # Interactive components
 
-Every page here is markdown, and markdown pages can use the components below.
-They cover the patterns a guided page needs: a picker that narrows to one
-answer, collapsible detail, tabs, cards, numbered steps, and copyable blocks.
+Use the components below in any page here, since every page is markdown. They
+cover the patterns a guided page needs: a picker that narrows to one answer,
+collapsible detail, tabs, cards, numbered steps, and copyable blocks.
 
-Headings still belong in markdown. The right-hand rail is built from the
-headings on the page, so a heading rendered inside a component is one a reader
-cannot navigate to.
+Keep headings in markdown. The right-hand rail is built from the headings on
+the page, so a reader can't navigate to a heading rendered inside a component.
+
+## Voice
+
+Apply Alex McNerney's rule to every sentence a reader sees:
+
+> Avoid gnomic present and aphorisms, instead prefer imperatives and noun
+> phrases.
+
+Gnomic present: a timeless statement of general truth, such as "Each license
+covers one device at a time." Rewrite it as one of these, and cut an aphorism
+or turn it into the instruction or fact behind it.
+
+- **Something the reader does:** an imperative. "To bring a structure closer,
+  grab the workspace and pull it toward you."
+- **A control, setting or menu item:** an imperative verb phrase, like a menu
+  item. "Send this workspace to Nanome XR on your headset."
+- **What something is** (a caption, card blurb, status or limit): a noun
+  phrase. "One device at a time per license."
+- **Something the app does on its own:** a noun phrase, or the reader's side of
+  it. "No pointer while a hand is on a menu." Never tell the reader to do the
+  app's job.
+
+Where none of these fits, or converting would change the meaning, keep a plain
+sentence with a concrete subject. Keep the connecting words ("so", "because")
+that hold a paragraph together.
 
 ## Chooser
 
-A sequence of questions that ends in one answer. Questions appear one at a
-time, and the answers are written to the query string, so any state of the
-picker is a link that can be pasted into a ticket.
+A sequence of questions, shown one at a time, that ends in one answer. The
+answers are written to the query string, so any state of the picker is a link
+you can paste into a ticket.
 
 <Chooser
   param="mdm"
@@ -53,49 +77,48 @@ picker is a link that can be pasted into a ticket.
 
 <ChooserResult when="fleet=one" verdict="A single headset needs no MDM">
 
-One headset is set up by hand in less time than it takes to enrol it. Skip
+Set up the headset by hand, which takes less time than enrolling it. Skip
 device management and go straight to installing Nanome.
 
 </ChooserResult>
 
 <ChooserResult when="device=meta fleet=many budget=no" verdict="Meta Horizon Managed Services">
 
-The only free option, and it manages Meta hardware only.
+The only free option, for Meta hardware only.
 
 </ChooserResult>
 
 <ChooserResult when="device=meta fleet=many budget=yes" verdict="ArborXR or ManageXR">
 
-Both are paid, both manage Quest fleets, and both handle app distribution and
-kiosk mode.
+Paid services for Quest fleets, both with app distribution and kiosk mode.
 
 </ChooserResult>
 
 <ChooserResult when="device=samsung|apple fleet=many" verdict="A paid service, or an Apple MDM">
 
-Meta's free tooling manages Meta hardware only, so a Galaxy XR or Vision Pro
-fleet needs a paid service.
+Meta's free tooling manages Meta hardware only, so use a paid service for a
+Galaxy XR or Vision Pro fleet.
 
 </ChooserResult>
 
 </Chooser>
 
-Conditions are written as strings. `device=meta` matches one answer,
+Write conditions as strings. `device=meta` matches one answer,
 `device=meta fleet=many` requires both, `device=meta|samsung` matches either,
 and `device!=meta` matches anything else. Give the last result `when="*"` to
 catch whatever the others miss.
 
 ## Accordions
 
-A row shows a title and a one-line teaser, and holds the detail behind a
-toggle. Rows are native `<details>`, so the body is in the built HTML and both
-the site search and a browser's own find-on-page still reach it.
+Rows with a title and a one-line teaser, and the detail behind a toggle. Rows
+are native `<details>`, so the body is in the built HTML and both the site
+search and a browser's own find-on-page still reach it.
 
 <AccordionGroup label="6 network checks">
 
 <Accordion title="Outbound HTTPS" teaser="Port 443 has to reach Nanome's hosts.">
 
-Nanome connects outbound over 443. No inbound ports need opening.
+Nanome connects outbound over 443. No inbound ports to open.
 
 </Accordion>
 
@@ -108,8 +131,8 @@ headset has nowhere to show that page during setup.
 
 <Accordion title="Bandwidth" teaser="What a shared session actually uses.">
 
-Plan for a few Mbps per user in a session. Loading a large structure is a
-short burst; the session itself is steady and small.
+Plan for a few Mbps per user in a session: a short burst to load a large
+structure, and a steady, small flow for the session itself.
 
 </Accordion>
 
@@ -134,7 +157,7 @@ Add the device to a group in ManageXR, then assign Nanome to that group.
 </Tab>
 <Tab>
 
-Meta Horizon Managed Services is free and manages Meta hardware only.
+Meta Horizon Managed Services: free, for Meta hardware only.
 
 </Tab>
 </Tabs>
@@ -188,13 +211,13 @@ Fleet management with a configurable home screen.
 
 <Callout type="tip" title="Recommended">
 
-Build the workspace in the web app. Everything built there opens anywhere else.
+Build the workspace in the web app, then open it anywhere else.
 
 </Callout>
 
 <Callout type="warning" title="Check before the session">
 
-Permissions are set per workspace, before anyone joins. Changing them after
+Set permissions per workspace, before anyone joins. Changing them after
 invitations go out does not update who already has access.
 
 </Callout>

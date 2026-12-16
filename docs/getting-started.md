@@ -9,11 +9,11 @@ import { NANOME_HOSTS, NETWORK_ALLOWLIST, ONPREM_DNS, ONPREM_OUTBOUND, ONPREM_AL
 
 # Getting started with Nanome XR
 
-From boxed headsets to a shared session. Nanome works best in a headset, but no headset is needed to start: it also runs in any browser at [app.nanome.ai](https://app.nanome.ai).
+From boxed headsets to a shared session. For the best experience, use a headset. To start without one, open Nanome in any browser at [app.nanome.ai](https://app.nanome.ai).
 
 <Callout type="note" title="Looking for Nanome Classic?">
 
-This guide sets up Nanome XR, version 2. Nanome Classic (v1.24), the earlier headset app, has its own [Nanome Classic docs](/nanome1x/overview). In the Meta Horizon Store, Nanome XR has the purple icon and Classic the blue one.
+Setup for Nanome XR, version 2. For Nanome Classic (v1.24), the earlier headset app, see the [Nanome Classic docs](/nanome1x/overview). In the Meta Horizon Store, Nanome XR has the purple icon and Classic the blue one.
 
 </Callout>
 
@@ -36,12 +36,12 @@ Steps 2 and 3, device management, are for IT teams with several headsets. With o
 
 <p class="chapter-kicker">Step 1 of 7 · Headsets, and where to buy them</p>
 
-Nanome runs on Meta Quest 3 and 3S, Samsung Galaxy XR, Apple Vision Pro, and
-Windows PCs over Meta Link. It also runs on Meta Quest 2 and Quest Pro, the
-minimum Quest headsets for Nanome XR. Quest 3 and 3S are recommended: Quest 2
-and Quest Pro have a little over half the Quest 3 drawing budget, so detail
-drops sooner as a scene grows. [Choosing Hardware](/help/choosinghardware#quest-minimum-recommended)
-compares them.
+Supported devices: Meta Quest 3 and 3S, Samsung Galaxy XR, Apple Vision Pro,
+and Windows PCs over Meta Link, plus Meta Quest 2 and Quest Pro, the minimum
+Quest headsets for Nanome XR. Quest 3 and 3S are recommended: Quest 2 and Quest
+Pro have a little over half the Quest 3 drawing budget, so detail drops sooner
+as a scene grows. Compare them in
+[Choosing Hardware](/help/choosinghardware#quest-minimum-recommended).
 
 <div class="lineup">
   <figure>
@@ -64,10 +64,10 @@ compares them.
 
 <Card badge="Nanome hardware partner" title="Preconfigured through VR Expert" meta="Offices in the US and Europe">
 
-VR Expert prepares each headset before it ships: enrolled in the organization's
-MDM, configured, and loaded with Nanome. The US order form lists ready-to-go
-Nanome kits for Quest 3 and Galaxy XR, and installation and a year of support
-can be added to every headset.
+Headsets prepared by VR Expert before they ship: enrolled in the organization's
+MDM, configured, and loaded with Nanome. Order ready-to-go Nanome kits for
+Quest 3 and Galaxy XR from the US order form, with installation and a year of
+support available as add-ons for every headset.
 
 [Order Nanome kits (US)](https://dashboard.vr-expert.com/order-form/a0jTg00000LTeqnIAD)
 · [Europe and global](https://vr-expert.com/)
@@ -76,9 +76,9 @@ can be added to every headset.
 
 <Card badge="Buy direct" title="From a retailer">
 
-Meta Quest 3 and 3S are sold by Meta, Best Buy, and Amazon. Meta stopped
-selling business editions in February 2026, so organizations now buy the
-standard headsets and enroll them in Meta's free device management.
+Meta Quest 3 and 3S, sold by Meta, Best Buy, and Amazon. Meta stopped selling
+business editions in February 2026, so buy the standard headsets for an
+organization and enroll them in Meta's free device management.
 
 [Meta](https://www.meta.com/quest/quest-3/)
 · [Best Buy](https://www.bestbuy.com/site/meta/meta-quest/pcmcat1767121486992.c?id=pcmcat1767121486992)
@@ -90,9 +90,9 @@ standard headsets and enroll them in Meta's free device management.
 
 <Callout type="note" title="Accessories">
 
-For shared headsets, the accessories worth adding are an Elite Strap for long
-sessions, a facial interface that wipes clean, and a carrying case. A Link
-Cable only matters for Windows PCVR.
+Worth adding for shared headsets: an Elite Strap for long sessions, a facial
+interface that wipes clean, and a carrying case. For Windows PCVR only: a Link
+Cable.
 [Meta accessories](https://www.meta.com/quest/shop-all/accessories/)
 
 </Callout>
@@ -101,15 +101,16 @@ Cable only matters for Windows PCVR.
 
 <p class="chapter-kicker">Step 2 of 7 · Managing a fleet of headsets</p>
 
-A mobile device management (MDM) service enrolls headsets into an
-organization, pushes Wi-Fi and apps to them, and keeps every headset on the
+With a mobile device management (MDM) service, enroll headsets into an
+organization, push Wi-Fi and apps to them, and keep every headset on the
 version IT has approved. Managed headsets can also run without personal store
 accounts.
 
 <Callout type="note" title="For more than one headset">
 
-A single headset is set up by hand in less time than it takes to enroll one.
-This chapter matters once headsets are shared or spread across a team.
+With a single headset, set it up by hand, which takes less time than
+enrolling it. Use this chapter when headsets are shared or spread across a
+team.
 
 </Callout>
 
@@ -151,8 +152,8 @@ This chapter matters once headsets are shared or spread across a team.
 
 <ChooserResult when="device=meta fleet=one" verdict="No MDM needed.">
 
-A single headset installs Nanome from the Meta Horizon Store and signs in with
-its own Nanome account. Device management earns its place once headsets are
+Install Nanome on the headset from the Meta Horizon Store and sign in with its
+own Nanome account. Device management is worth adding once headsets are
 shared or spread across a team.
 
 [Go to Download & install →](#install)
@@ -161,9 +162,9 @@ shared or spread across a team.
 
 <ChooserResult when="device=galaxy fleet=one" verdict="No MDM needed.">
 
-A single headset installs the Nanome APK and signs in with its own Nanome
-account. Device management earns its place once headsets are shared or spread
-across a team.
+Install the Nanome APK on the headset and sign in with its own Nanome account.
+Device management is worth adding once headsets are shared or spread across a
+team.
 
 [Go to Download & install →](#install)
 
@@ -171,8 +172,8 @@ across a team.
 
 <ChooserResult when="device=visionpro fleet=one" verdict="No MDM needed.">
 
-A single headset installs the Nanome beta through Apple TestFlight and signs in
-with its own Nanome account. Device management earns its place once headsets
+Install the Nanome beta on the headset through Apple TestFlight and sign in
+with its own Nanome account. Device management is worth adding once headsets
 are shared or spread across a team.
 
 [Go to Download & install →](#install)
@@ -181,16 +182,16 @@ are shared or spread across a team.
 
 <ChooserResult when="device=meta fleet=many budget=none" verdict="Use HMS on its own.">
 
-Meta's free service enrolls Quest headsets, pushes Wi-Fi and Nanome to all of
-them, and keeps every headset on the version IT approved. It covers a shared
+With Meta's free service, enroll Quest headsets, push Wi-Fi and Nanome to all
+of them, and keep every headset on the version IT approved. Enough for a shared
 lab or classroom without a budget line.
 
-Meta Horizon managed services (HMS), formerly Quest for Business, has been
-free since February 20, 2026, and works with Quest 2, 3, 3S, and Pro.
+Meta Horizon managed services (HMS), formerly Quest for Business: free since
+February 20, 2026, and compatible with Quest 2, 3, 3S, and Pro.
 
-- Enrolls Meta Quest headsets and runs them without personal Meta accounts
+- Enroll Meta Quest headsets and run them without personal Meta accounts
 - Device presets, Wi-Fi profiles, app and file push, and remote wipe
-- Nanome installs from the Managed App Store under Discover Apps
+- Install Nanome from the Managed App Store under Discover Apps
 
 [Go to the HMS setup guide →](#mdm-setup)
 
@@ -198,21 +199,21 @@ free since February 20, 2026, and works with Quest 2, 3, 3S, and Pro.
 
 <ChooserResult when="device=meta fleet=many budget=paid" verdict="Add ArborXR or ManageXR on top of HMS.">
 
-Both enroll Quest headsets through HMS and add device management with
-a support team, plus headsets HMS can't manage. Either one works with Nanome,
-so the choice comes down to price, headset mix, and which team you'd rather
+With either service, enroll Quest headsets through HMS, get device management
+with a support team, and manage headsets HMS can't. Either one
+works with Nanome, so choose by price, headset mix, and which team you'd rather
 have on a call.
 
-ArborXR costs from $7 per headset per month, billed annually, with a 30-day free trial.
+ArborXR: from $7 per headset per month, billed annually, with a 30-day free trial.
 
-- Also manages PICO, HTC VIVE, Galaxy XR, and Magic Leap 2 headsets
+- Also manage PICO, HTC VIVE, Galaxy XR, and Magic Leap 2 headsets
 - ArborXR Home launcher or single-app kiosk, locked with an admin PIN
-- Release channels hold each group on the Nanome version IT approved
+- Release channels to hold each group on the Nanome version IT approved
 
-ManageXR costs from $7 per headset per month, billed annually, with a 30-day free trial.
+ManageXR: from $7 per headset per month, billed annually, with a 30-day free trial.
 
-- Also manages Samsung Galaxy XR, PICO, and HTC VIVE headsets
-- Imports Nanome from the Meta managed store as a CSV, or an uploaded APK
+- Also manage Samsung Galaxy XR, PICO, and HTC VIVE headsets
+- Import Nanome from the Meta managed store as a CSV, or an uploaded APK
 - Single-app kiosk and Wi-Fi with certificates on the Essential plan, though
   Galaxy XR can't be kiosk-locked yet
 
@@ -223,9 +224,9 @@ ManageXR costs from $7 per headset per month, billed annually, with a 30-day fre
 <ChooserResult when="device=galaxy fleet=many" verdict="ArborXR or ManageXR.">
 
 HMS manages Meta Quest headsets only, and Android XR has no free equivalent, so
-managing Galaxy XR headsets starts at a paid service. Both enroll Galaxy XR and
-push the Nanome APK. Samsung Knox Manage also reached Galaxy XR in 2026, quoted
-by Samsung sales rather than listed per device.
+manage Galaxy XR headsets with a paid service. With either one, enroll Galaxy
+XR and push the Nanome APK. Samsung Knox Manage also reached Galaxy XR in 2026,
+quoted by Samsung sales rather than listed per device.
 
 ManageXR supports most Galaxy XR features today, apart from locking a headset
 into a kiosk home screen.
@@ -238,12 +239,12 @@ into a kiosk home screen.
 <ChooserResult when="device=visionpro fleet=many" verdict="Managed with an Apple MDM.">
 
 ArborXR doesn't manage Apple hardware and ManageXR lists visionOS as planned,
-so Vision Pro headsets enroll in Apple Business Manager alongside an Apple MDM.
+so enroll Vision Pro headsets in Apple Business Manager alongside an Apple MDM.
 Several of those have free tiers at small fleet sizes, including Mosyle Business
 for up to 30 devices and Jamf Now for the first 3.
 
-Nanome on Vision Pro is a TestFlight beta, so a fleet rollout is worth planning
-with the Nanome team.
+Nanome on Vision Pro is a TestFlight beta, so plan a fleet rollout with the
+Nanome team.
 
 [Apple's device enrollment guide](https://support.apple.com/en-us/121160)
 · [Go to Download & install →](#install)
@@ -261,14 +262,14 @@ with the Nanome team.
 Free since February 20, 2026. HMS was called Quest for Business before Meta
 renamed it.
 
-- Manages Meta Quest headsets only, on Quest 2, 3, 3S, and Pro
-- Quest headsets that aren't already enrolled in an MDM enroll through HMS on
-  Horizon OS v74 and later
-- Runs shared headsets without personal Meta accounts, with a fresh session for
+- Meta Quest headsets only: Quest 2, 3, 3S, and Pro
+- Enrollment through HMS for Quest headsets that aren't already enrolled in an
+  MDM, on Horizon OS v74 and later
+- Run shared headsets without personal Meta accounts, with a fresh session for
   each user
 - Device presets, Wi-Fi profiles, app and file push, and remote wipe
-- Nanome is listed in the Managed App Store under Discover Apps
-- Meta supports the current version for Quest 3 and 3S through January 4, 2030,
+- Nanome listed in the Managed App Store under Discover Apps
+- Current version supported by Meta for Quest 3 and 3S through January 4, 2030,
   with no stated date for Quest 2 and Pro
 
 [Meta Horizon managed services](https://work.meta.com/)
@@ -279,12 +280,12 @@ renamed it.
 
 From $7 per headset per month, billed annually, with a 30-day free trial.
 
-- Adds a management layer on top of HMS for Quest headsets
-- Also manages PICO, HTC VIVE, Samsung Galaxy XR, and Magic Leap 2 headsets,
+- A management layer on top of HMS for Quest headsets
+- Also manage PICO, HTC VIVE, Samsung Galaxy XR, and Magic Leap 2 headsets,
   with features that vary by model
 - ArborXR Home launcher or single-app kiosk, locked with an admin PIN
 - Secure Wi-Fi provisioning and app, video, and file push on every plan
-- Release channels hold each device group on the Nanome version IT has approved
+- Release channels to hold each device group on the Nanome version IT has approved
 - Remote casting and usage analytics on the Essential plan
 
 [ArborXR pricing](https://arborxr.com/pricing)
@@ -295,10 +296,10 @@ From $7 per headset per month, billed annually, with a 30-day free trial.
 
 From $7 per headset per month, billed annually, with a 30-day free trial.
 
-- Enrolls Quest headsets through HMS with an organization enrollment token
-- Also manages Samsung Galaxy XR, PICO, and HTC VIVE headsets, with features
+- Enroll Quest headsets through HMS with an organization enrollment token
+- Also manage Samsung Galaxy XR, PICO, and HTC VIVE headsets, with features
   that vary by model
-- Imports Nanome from the Meta managed store as a CSV, or deploys an uploaded APK
+- Import Nanome from the Meta managed store as a CSV, or deploy an uploaded APK
 - Single-app kiosk and Wi-Fi with certificates on the Essential plan, though
   Galaxy XR can't be kiosk-locked yet
 - Multi-app home screen, release channels, remote screen streaming, and usage
@@ -314,14 +315,14 @@ From $7 per headset per month, billed annually, with a 30-day free trial.
 
 <p class="chapter-kicker">Step 3 of 7 · Setting up an MDM</p>
 
-Each guide covers signing up, enrolling headsets, and pushing Nanome.
+In each guide: signing up, enrolling headsets, and pushing Nanome.
 
 <Callout type="warning" title="Before new headsets are switched on">
 
-Enrollment happens during a headset's first-time setup, so it comes before apps
-and accounts, and that setup needs a working Wi-Fi network
-([Wi-Fi & network](#network)). On Meta Quest, a headset already signed in to a
-personal Meta account needs a factory reset before it can enroll.
+Enroll a headset during its first-time setup, before apps and accounts. For
+that setup, connect to a working Wi-Fi network ([Wi-Fi & network](#network)).
+On Meta Quest, factory reset a headset already signed in to a personal Meta
+account before enrolling it.
 
 </Callout>
 
@@ -330,21 +331,21 @@ personal Meta account needs a factory reset before it can enroll.
 <Tabs :labels="['HMS setup', 'ArborXR setup', 'ManageXR setup']" :notes="['Meta only', 'Multi-brand', 'Multi-brand']">
 <Tab>
 
-Manages Meta Quest headsets only.
+Meta Quest headsets only.
 
 [Official Meta Horizon managed services documentation](https://work.meta.com/help/1088202249750609)
 
 <Steps>
 
 1. [Sign up for a free HMS organization](https://work.meta.com/help/944423209536772)
-   with Meta. Adding at least 2 System admins, on shared role-based email
-   addresses, keeps access from depending on one admin.
-2. Factory reset any headset that has already been set up. Enrollment only
-   happens during first-time setup.
+   with Meta. Add at least 2 System admins, on shared role-based email
+   addresses, so access doesn't depend on one admin.
+2. Factory reset any headset that has already been set up, since enrollment
+   only happens during first-time setup.
 3. During setup, choose **Connect to your organization** and note the 8-digit
    code. Enter it at [work.meta.com/device](https://work.meta.com/device) while
-   signed in to a managed account. The Meta Horizon Device Setup app enrolls
-   headsets over USB instead, straight into Shared Mode, with no account needed.
+   signed in to a managed account. Or enroll headsets over USB with the Meta
+   Horizon Device Setup app, straight into Shared Mode, with no account needed.
 4. In [Device Manager](https://devicemanager.meta.com), put shared headsets in a
    Shared Mode device preset and assign the Wi-Fi network to it.
 5. Add Nanome from **Apps & Content** > **Discover Apps** in Device Manager.
@@ -354,7 +355,7 @@ Manages Meta Quest headsets only.
 </Tab>
 <Tab>
 
-Manages Meta Quest, Samsung Galaxy XR, PICO, HTC VIVE, and Magic Leap 2, with
+For Meta Quest, Samsung Galaxy XR, PICO, HTC VIVE, and Magic Leap 2, with
 features that vary by model.
 
 [Official ArborXR help center](https://help.arborxr.com/en/)
@@ -375,14 +376,14 @@ features that vary by model.
    an in-house launcher, then check that **Offline Mode** is on in its Shared
    Mode settings.
 7. Wi-Fi comes from the network details in the enrollment file. Once headsets
-   are enrolled in ArborXR, app and settings changes happen there.
+   are enrolled in ArborXR, make app and settings changes there.
 
 </Steps>
 
 </Tab>
 <Tab>
 
-Manages Meta Quest, Samsung Galaxy XR, PICO, and HTC VIVE, with features that
+For Meta Quest, Samsung Galaxy XR, PICO, and HTC VIVE, with features that
 vary by model.
 
 [Official ManageXR help center](https://help.managexr.com/en/)
@@ -401,8 +402,8 @@ vary by model.
    enter the code at work.meta.com/device.
 5. Save Nanome in HMS **Discover Apps**, export the app list as a CSV, and
    import it in ManageXR under **VR Content** > **Add Content** > **Meta Horizon
-   Store Apps**. Repeat that export when the app list changes. Organizations on
-   a private Nanome server upload the matching APK instead.
+   Store Apps**. Repeat that export when the app list changes. With a private
+   Nanome server, upload the matching APK instead.
 6. Deploy Nanome and the Wi-Fi network in the configuration, then save it.
 
 </Steps>
@@ -413,8 +414,8 @@ vary by model.
 <Callout type="note">
 
 Meta also supports Ivanti, Microsoft Intune, and Omnissa Workspace ONE as
-third-party enrollment providers, so an IT team already standardized on one of
-those can enroll Quest headsets the same way.
+third-party enrollment providers, so if IT is already standardized on one of
+those, it can enroll Quest headsets the same way.
 
 </Callout>
 
@@ -422,8 +423,9 @@ those can enroll Quest headsets the same way.
 
 <p class="chapter-kicker">Step 4 of 7 · A network Nanome can reach</p>
 
-Headsets need Wi-Fi with direct internet access and a short list of hostnames
-allowed through the firewall. What IT allows depends on where Nanome runs.
+Connect headsets to Wi-Fi with direct internet access, and allow a short list
+of hostnames through the firewall. To see what IT needs to allow, pick where
+Nanome runs.
 
 <IconGrid label="Where Nanome runs" :cols="2">
 <IconCard icon="world" title="Nanome cloud" href="#cloud">app.nanome.ai, run by Nanome. 6 checks for IT.</IconCard>
@@ -438,9 +440,9 @@ allowed through the firewall. What IT allows depends on where Nanome runs.
 
 <Accordion title="Direct internet, no sign-in page" teaser="Guest networks with a browser sign-in block headset setup.">
 
-Guest networks that ask for a browser sign-in (captive portals) block
-first-time headset setup. Quest also shows a no-internet message whenever it
-can't reach Meta, before Nanome ever opens.
+Avoid guest networks that ask for a browser sign-in (captive portals): they
+block first-time headset setup. On Quest, also expect a no-internet message
+whenever the headset can't reach Meta, before Nanome ever opens.
 
 </Accordion>
 
@@ -464,13 +466,13 @@ files.rcsb.org.
 
 <Accordion title="Enterprise Wi-Fi from the MDM" teaser="802.1X networks and certificates pushed to every headset.">
 
-HMS pushes WPA2 and WPA2-Enterprise networks (EAP-TLS and EAP-PEAP). ArborXR
-and ManageXR add WPA3, proxy settings, EAP-TTLS, and SCEP certificate
-enrollment, and ArborXR also supports EST. Headsets enrolled in ArborXR or
-ManageXR take their apps and settings, Wi-Fi included, from that MDM.
+Push WPA2 and WPA2-Enterprise networks (EAP-TLS and EAP-PEAP) with HMS. Add
+WPA3, proxy settings, EAP-TTLS, and SCEP certificate enrollment with ArborXR or
+ManageXR, and EST with ArborXR. For headsets enrolled in ArborXR or ManageXR,
+set apps and settings, Wi-Fi included, in that MDM.
 
-802.1X profiles need the RADIUS server's domain and a root certificate served
-with its full chain, intermediates included.
+For 802.1X profiles, provide the RADIUS server's domain and a root certificate
+served with its full chain, intermediates included.
 
 [HMS Wi-Fi profiles →](https://work.meta.com/help/326024393156613/)
 · [ArborXR Wi-Fi options →](https://help.arborxr.com/en/articles/6333203-supported-wifi-certificate-configurations)
@@ -497,10 +499,11 @@ ArborXR, or ManageXR Wi-Fi profile.
 
 <Accordion title="Testing the connection" teaser="A curl check and a phone hotspot narrow down network problems.">
 
-From the same network, `curl -v https://api.nanome.com` confirms port 443 is
-open (ping uses ICMP and doesn't test it). When a phone hotspot works and the
-office network doesn't, the network is blocking something. ArborXR and ManageXR
-both publish network tests that also run in the headset's browser.
+From the same network, run `curl -v https://api.nanome.com` to confirm port 443
+is open (ping uses ICMP and doesn't test it). Try a phone hotspot: when it works
+and the office network doesn't, the network is blocking something. Or use the
+network tests ArborXR and ManageXR both publish, which also run in the
+headset's browser.
 
 [ArborXR network test →](https://network-test.arborxr.com/)
 · [ManageXR network test →](https://console.managexr.com/network-test)
@@ -511,15 +514,15 @@ both publish network tests that also run in the headset's browser.
 
 ### <AppIcon name="server" /> On-prem or private VM {#on-prem}
 
-These apply only when Nanome v2 runs on the organization's own Linux VM. Nanome
-cloud users don't need any of them. Installation is covered in Nanome's
+Only for Nanome v2 on the organization's own Linux VM. Skip these checks on
+Nanome cloud. For installation, see Nanome's
 [v2 deployment guide](https://nanome.ai/deploy).
 
 <AccordionGroup label="6 checks for on-prem">
 
 <Accordion title="Ports on the VM" teaser="TCP 80, and TCP 443 when SSL certificates are provisioned.">
 
-The VM needs TCP 80 (HTTP) open, and TCP 443 (HTTPS) when SSL certificates are
+Open TCP 80 (HTTP) on the VM, and TCP 443 (HTTPS) when SSL certificates are
 provisioned. An nginx proxy on the VM routes each DNS name to its service, so
 headsets and browsers reach the VM only through those names, and no other port
 on it needs to be reachable from them.
@@ -528,8 +531,8 @@ on it needs to be reachable from them.
 
 <Accordion title="DNS names" teaser="Names under the organization's domain, pointing to the VM.">
 
-The deployment guide writes the organization's domain as company.com. These
-names point to the VM, and the Nanome team needs them to configure the
+The deployment guide writes the organization's domain as company.com. Point
+these names to the VM. The Nanome team needs them to configure the
 organization's licenses:
 
 <ul class="hosts">
@@ -541,7 +544,7 @@ organization's licenses:
 
 If the VM already has an A record, add CNAME records for these names that
 point to it. Otherwise, create A records that point to the VM's IP address.
-With HTTPS, the SSL certificate covers `*.company.com`, or each name.
+With HTTPS, use an SSL certificate that covers `*.company.com`, or each name.
 
 The deployment guide marks nanome-auth as optional. The deployer asks for it
 whenever it sets up workspaces, and headsets only need it when they can't
@@ -554,9 +557,9 @@ reach api.nanome.com.
 Headsets sign in and check licenses through Nanome's API at api.nanome.com,
 even on an on-prem deployment. When the internal network stops headsets from
 reaching the internet, the auth proxy on the VM takes those requests and
-forwards them to api.nanome.com. It starts on the VM during deployment and
-uses the nanome-auth name. Meta Quest and Galaxy XR read the setting from a
-file the MDM puts on the headset.
+forwards them to api.nanome.com. The proxy starts on the VM during
+deployment and uses the nanome-auth name. On Meta Quest and Galaxy XR, use the
+MDM to put the setting in a file on the headset.
 
 <Steps>
 
@@ -611,7 +614,7 @@ provider, ask [support@nanome.ai](mailto:support@nanome.ai).
 
 <Callout type="note" title="Samsung Galaxy XR under Android Enterprise">
 
-Galaxy XR fleets managed under Android Enterprise also need
+For Galaxy XR fleets managed under Android Enterprise, also allow
 [Google's endpoints](https://support.google.com/work/android/answer/10513641).
 
 </Callout>
@@ -620,8 +623,8 @@ Galaxy XR fleets managed under Android Enterprise also need
 
 <p class="chapter-kicker">Step 5 of 7 · Downloading and installing Nanome</p>
 
-Nanome comes from a store, through an MDM, or as a manual download to sideload.
-Picking a method and a device shows the matching download and steps, always for
+Get Nanome from a store, through an MDM, or as a manual download to sideload.
+Pick a method and a device to see the matching download and steps, always for
 the latest release.
 
 ### Pick a method and a device
@@ -662,8 +665,8 @@ the latest release.
 
 [Open the store listing](https://www.meta.com/experiences/nanome-v2/25124020873911281/)
 
-Headsets in HMS Shared Mode can't open the consumer store, so they get Nanome
-from Discover Apps through an MDM.
+Headsets in HMS Shared Mode can't open the consumer store, so push Nanome to
+them from Discover Apps through an MDM.
 
 </ChooserResult>
 
@@ -678,28 +681,28 @@ from Discover Apps through an MDM.
 
 [Join the TestFlight beta](https://testflight.apple.com/join/NEmqrrPF)
 
-TestFlight builds expire 90 days after upload. Newer builds show up as updates
-in the TestFlight app.
+TestFlight builds expire 90 days after upload. Find newer builds as updates in
+the TestFlight app.
 
 </ChooserResult>
 
 <ChooserResult when="method=store device=galaxy" verdict="Not available from a store.">
 
-Nanome isn't listed on Google Play. Android XR headsets install the APK, either
-sideloaded or through an MDM.
+Nanome isn't listed on Google Play. On Android XR headsets, install the APK,
+either sideloaded or through an MDM.
 
 </ChooserResult>
 
 <ChooserResult when="method=store device=windows" verdict="Not available from a store.">
 
 Current Nanome for Windows isn't sold through a store (the Steam listing is
-Nanome Classic). It's a direct download.
+Nanome Classic). Download it directly.
 
 </ChooserResult>
 
 <ChooserResult when="method=mdm device=meta" verdict="Push it from the MDM's app library.">
 
-Quest headsets enroll through HMS first. Each MDM then adds Nanome from its own
+Enroll Quest headsets through HMS first, then add Nanome from each MDM's own
 app library:
 
 - HMS: add Nanome from **Apps & Content** > **Discover Apps** in Device
@@ -721,9 +724,9 @@ matched to a private Nanome server.
 
 <ChooserResult when="method=mdm device=galaxy" verdict="Upload the Android XR APK to the MDM.">
 
-HMS manages Meta Quest only. ArborXR and ManageXR both manage Samsung Galaxy XR
-headsets; ManageXR enrolls them over USB with its Device Setup Tool for now and
-can't lock them into kiosk mode yet.
+HMS manages Meta Quest only. Manage Samsung Galaxy XR headsets with ArborXR or
+ManageXR. With ManageXR, enroll them over USB with its Device Setup Tool for
+now; it can't lock them into kiosk mode yet.
 
 <Steps>
 
@@ -732,8 +735,8 @@ can't lock them into kiosk mode yet.
 
 </Steps>
 
-For Managed Google Play deployments, such as through Microsoft Intune,
-[support@nanome.ai](mailto:support@nanome.ai) has the current guidance.
+For Managed Google Play deployments, such as through Microsoft Intune, ask
+[support@nanome.ai](mailto:support@nanome.ai) for the current guidance.
 
 [Download the Android XR APK](https://nanome.ai/versions)
 · [MDM setup guides →](#mdm-setup)
@@ -742,13 +745,13 @@ For Managed Google Play deployments, such as through Microsoft Intune,
 
 <ChooserResult when="method=mdm device=windows" verdict="Not managed this way.">
 
-Headset MDMs don't manage Windows PCs. Nanome for Windows is a direct download.
+Headset MDMs don't manage Windows PCs. Download Nanome for Windows directly.
 
 </ChooserResult>
 
 <ChooserResult when="method=mdm device=visionpro" verdict="Not managed this way.">
 
-The Vision Pro beta installs through Apple TestFlight.
+Install the Vision Pro beta through Apple TestFlight.
 
 </ChooserResult>
 
@@ -770,7 +773,7 @@ The Vision Pro beta installs through Apple TestFlight.
 
 </Steps>
 
-Sideloaded apps don't update themselves, so each new release installs the same
+Sideloaded apps don't update themselves, so install each new release the same
 way.
 [Meta's developer mode guide](https://developers.meta.com/horizon/documentation/native/android/mobile-device-setup/)
 
@@ -787,7 +790,7 @@ way.
 
 </Steps>
 
-Sideloaded apps don't update themselves, so each new release installs the same
+Sideloaded apps don't update themselves, so install each new release the same
 way.
 
 [Download the Android XR APK](https://nanome.ai/versions)
@@ -813,7 +816,7 @@ way.
 
 <ChooserResult when="method=sideload device=visionpro" verdict="Not installed this way.">
 
-Vision Pro apps install through Apple, and the Nanome beta is on TestFlight.
+On Vision Pro, install apps through Apple. The Nanome beta is on TestFlight.
 
 </ChooserResult>
 
@@ -821,8 +824,8 @@ Vision Pro apps install through Apple, and the Nanome beta is on TestFlight.
 
 <Callout type="note" title="Looking for prior versions?">
 
-Nanome Classic downloads, earlier Nanome builds for version-matched enterprise
-deployments, and the full release notes are on the
+Find Nanome Classic downloads, earlier Nanome builds for version-matched
+enterprise deployments, and the full release notes on the
 [Versions page](https://nanome.ai/versions).
 
 </Callout>
@@ -831,7 +834,7 @@ deployments, and the full release notes are on the
 
 <p class="chapter-kicker">Step 6 of 7 · Accounts and licenses</p>
 
-Each user signs in with their own Nanome account, even on a shared headset.
+Have each user sign in with their own Nanome account, even on a shared headset.
 Users work in the web app at app.nanome.ai, and admins manage licenses and
 organization membership at home.nanome.ai.
 
@@ -842,7 +845,7 @@ organization membership at home.nanome.ai.
 <Card title="app.nanome.ai" meta="The Nanome web app" href="https://app.nanome.ai/register" cta="Create an account">
 
 Where users create their Nanome account, with an email or a Google, Microsoft,
-Apple, or SSO sign-in. It's also where the work lives: projects and workspaces,
+Apple, or SSO sign-in. Also where the work lives: projects and workspaces,
 structures loaded by PDB ID or dragged in from a computer, and sharing by link,
 8-character code, or email invite.
 
@@ -868,23 +871,23 @@ authentication.
 
 <Accordion title="1. An account for each user" teaser="Created at app.nanome.ai, with a 14-day Full trial.">
 
-Each user creates a Nanome account at app.nanome.ai. Every new account starts
-with a 14-day Full license trial.
+Have each user create a Nanome account at app.nanome.ai. A 14-day Full license
+trial with every new account.
 
 </Accordion>
 
 <Accordion title="2. A seat that includes XR" teaser="Headset use takes a Collab or Full seat.">
 
-Working in a headset takes a Collab or Full seat. A free license covers the
-browser, with 1 owned project, 3 owned workspaces and 5 structures per
-workspace, and view-only access to workspaces and projects others share.
+In a headset: Collab or Full seats only. A free license covers the browser,
+with 1 owned project, 3 owned workspaces and 5 structures per workspace, and
+view-only access to workspaces and projects others share.
 
 </Accordion>
 
 <Accordion title="3. Licenses once the trial ends" teaser="Seats and pricing, or a quote from the Nanome team.">
 
-After the trial, headset access continues on a paid seat. The pricing page
-lists what each seat includes, and the Nanome team quotes volume and academic
+After the trial, keep headset access with a paid seat. See what each seat
+includes on the pricing page, and ask the Nanome team for volume and academic
 pricing.
 
 [Compare the seats](/home.nanome.ai/accounttiers)
@@ -895,7 +898,7 @@ pricing.
 
 <Accordion title="4. Licenses assigned by an admin" teaser="Assigned at home.nanome.ai by account email.">
 
-An admin assigns licenses in home.nanome.ai under **Licenses** >
+As an admin, assign licenses in home.nanome.ai under **Licenses** >
 **Assign Users**, using each user's account email. The license activates once
 that user confirms the email Nanome sends.
 
@@ -909,9 +912,9 @@ that user confirms the email Nanome sends.
 
 <Callout type="note" title="Enterprise rollouts">
 
-Enterprise rollouts start with a dedicated license-admin account (for example,
-CompanyName-admin) registered at home.nanome.ai and shared with the Nanome
-team, who add the organization's licenses to it.
+For an enterprise rollout, start with a dedicated license-admin account (for
+example, CompanyName-admin): register it at home.nanome.ai and share it with
+the Nanome team, who add the organization's licenses to it.
 
 </Callout>
 
@@ -919,9 +922,9 @@ team, who add the organization's licenses to it.
 
 <p class="chapter-kicker">Step 7 of 7 · Signing in on a headset</p>
 
-The headset login screen has 2 tabs: <Btn icon="password">Password</Btn>, for a
-username and password typed in the headset, and <Btn icon="key">Code</Btn>, for
-a short code confirmed from a phone or laptop. The Apple Vision Pro beta has
+On the headset login screen, choose from 2 tabs: <Btn icon="password">Password</Btn>,
+for a username and password typed in the headset, or <Btn icon="key">Code</Btn>,
+for a short code confirmed from a phone or laptop. The Apple Vision Pro beta has
 only username and password, so SSO, Google, Microsoft, Apple and two-factor
 accounts can't sign in there yet ([Vision Pro login](/nanome_v2/visionpro#log-in)).
 
@@ -933,18 +936,18 @@ accounts can't sign in there yet ([Vision Pro login](/nanome_v2/visionpro#log-in
 
 <Steps>
 
-1. On the headset's login screen, open the <Btn icon="key">Code</Btn> tab.
-   Nanome shows a short code.
+1. On the headset's login screen, open the <Btn icon="key">Code</Btn> tab
+   to see a short code.
 2. On a phone or computer, visit nanome.ai/activate, or sign in at
    app.nanome.ai and choose <Btn icon="lock-cog">Login via Device Code</Btn>.
-3. Enter the code. The headset signs in to that account.
+3. Enter the code to sign the headset in to that account.
 
 </Steps>
 
-Each code signs in one user's account, and a new code appears every 5 minutes.
-Accounts that use single sign-on (SSO), accounts created with Google,
-Microsoft or Apple, and accounts with two-factor authentication sign in to
-headsets this way.
+One user's account per code, with a new code every 5 minutes. For accounts
+that use single sign-on (SSO), accounts created with Google, Microsoft or
+Apple, and accounts with two-factor authentication, sign in to headsets this
+way.
 
 </Accordion>
 
@@ -954,12 +957,12 @@ headsets this way.
 
 1. On the <Btn icon="password">Password</Btn> tab, enter the Nanome username
    and password, then choose <Btn icon="login-2">Log in</Btn>.
-2. <Btn icon="user-plus">Create Account</Btn> on the same screen starts a new
-   account with a 14-day free trial.
+2. To start a new account with a 14-day free trial, choose
+   <Btn icon="user-plus">Create Account</Btn> on the same screen.
 
 </Steps>
 
-Forgotten passwords are reset at home.nanome.ai.
+Reset a forgotten password at home.nanome.ai.
 
 [Login screen guide →](/nanome_v2/login)
 
@@ -969,16 +972,16 @@ Forgotten passwords are reset at home.nanome.ai.
 
 <Callout type="note" title="Shared headsets">
 
-On shared headsets, <Btn icon="outbound">Log Out</Btn> sits at the bottom of the
-Settings tab, so the next user starts with their own account.
+On shared headsets, choose <Btn icon="outbound">Log Out</Btn> at the bottom of
+the Settings tab, so the next user starts with their own account.
 
 </Callout>
 
 ### Next
 
-Headsets are set up and everyone can sign in. The
-[Session Guide](/session-guide#plan) picks up from there: planning a session,
-building a workspace, and running it with a group.
+With headsets set up and everyone able to sign in, continue with the
+[Session Guide](/session-guide#plan): planning a session, building a
+workspace, and running it with a group.
 
 <style scoped>
 .lineup {
