@@ -56,46 +56,46 @@ const MODES = {
  * step through, and `stick` is what the thumbstick does then.
  */
 const TOOLS = [
-  { key: 'pointer', name: 'Pointer', icon: 'droplet', none: 'No modes', stick: 'The Pointer has no modes, so left and right change nothing.' },
+  { key: 'pointer', name: 'Pointer', icon: 'droplet', none: 'No modes', stick: 'No effect, as the Pointer has no modes.' },
   { key: 'selection', name: 'Selection Tool', icon: 'lasso', modes: ['atom', 'residue', 'chain'] },
   { key: 'measurement', name: 'Measurement Tool', icon: 'ruler-2', modes: ['distance', 'angle', 'dihedral', 'delete'] },
   { key: 'comments', name: 'Comments', icon: 'message', modes: ['text', 'sound', 'delete'] },
-  { key: 'interactions', name: 'Interactions Tool', icon: 'link', none: 'No modes', stick: 'The Interactions Tool has no modes, so left and right change nothing.' },
-  { key: 'builder', name: 'Builder Tool', icon: 'hexagon-plus-2', modes: ['build', 'replace', 'bond', 'delete'], stick: 'No ligand is open, so there are no modes to step through yet.' },
-  { key: 'torsion', name: 'Torsion Tool', icon: 'rotate-360', none: 'One mode, so no hint', stick: 'The Torsion Tool has one mode, so left and right change nothing.' },
+  { key: 'interactions', name: 'Interactions Tool', icon: 'link', none: 'No modes', stick: 'No effect, as the Interactions Tool has no modes.' },
+  { key: 'builder', name: 'Builder Tool', icon: 'hexagon-plus-2', modes: ['build', 'replace', 'bond', 'delete'], stick: 'No modes to step through until a ligand is open.' },
+  { key: 'torsion', name: 'Torsion Tool', icon: 'rotate-360', none: 'One mode, so no hint', stick: 'No effect, as the Torsion Tool has one mode.' },
   { key: 'residue-editor', name: 'Residue Editor', icon: 'arrow-rotary-first-left', none: 'One mode, so no hint' },
-  { key: 'mara-tools', name: 'MARA Tools', icon: 'tool', none: 'No modes', stick: 'MARA Tools has no modes, so left and right change nothing.' },
+  { key: 'mara-tools', name: 'MARA Tools', icon: 'tool', none: 'No modes', stick: 'No effect, as MARA Tools has no modes.' },
 ]
 const BY_KEY = Object.fromEntries(TOOLS.map((t) => [t.key, t]))
 
 const HINT = (m) => `${MODES[m].label} shows above the thumbstick.`
 // For the mode a tool starts in: what the hint does after a change.
-const FIRST = (m) => `Above the thumbstick, the ${MODES[m].label} icon stays and its name shows for 1 second after a change.`
+const FIRST = (m) => `Above the thumbstick, the ${MODES[m].label} icon stays, and its name shows for 1 second after a change.`
 
 /** What the trigger does and what the controller shows, per state. */
 const TEXT = {
-  pointer: 'The trigger selects or deselects the residue under the pointer. The Pointer has no badge, no tip sphere and no modes.',
-  'selection-atom': `The trigger selects or deselects the atom at the tip. The badge shows a lasso. ${FIRST('atom')}`,
-  'selection-residue': `The trigger selects or deselects the whole residue at the tip, and ${HINT('residue')}`,
-  'selection-chain': `The trigger selects or deselects the whole chain at the tip, and ${HINT('chain')}`,
-  'measurement-distance': `Picking 2 atoms measures their distance. The badge shows a ruler. ${FIRST('distance')}`,
-  'measurement-angle': `Picking 3 atoms measures the angle at the second one, and ${HINT('angle')}`,
-  'measurement-dihedral': `Picking 4 atoms measures the dihedral around the axis from atom 2 to atom 3, and ${HINT('dihedral')}`,
-  'measurement-delete': `Pulling the trigger on a measurement removes it. The badge and the tip sphere turn red, and ${HINT('delete')}`,
-  'comments-text': `Pulling the trigger on an atom starts a text note there. The badge shows a speech bubble. ${FIRST('text')}`,
-  'comments-sound': `Pulling the trigger on an atom starts a sound note there, and ${HINT('sound')}`,
+  pointer: 'Pull the trigger to select or deselect the residue under the pointer. No badge, no tip sphere and no modes.',
+  'selection-atom': `Pull the trigger to select or deselect the atom at the tip. The badge shows a lasso. ${FIRST('atom')}`,
+  'selection-residue': `Pull the trigger to select or deselect the whole residue at the tip. ${HINT('residue')}`,
+  'selection-chain': `Pull the trigger to select or deselect the whole chain at the tip. ${HINT('chain')}`,
+  'measurement-distance': `Pick 2 atoms to measure their distance. The badge shows a ruler. ${FIRST('distance')}`,
+  'measurement-angle': `Pick 3 atoms to measure the angle at the second one. ${HINT('angle')}`,
+  'measurement-dihedral': `Pick 4 atoms to measure the dihedral around the axis from atom 2 to atom 3. ${HINT('dihedral')}`,
+  'measurement-delete': `Pull the trigger on a measurement to remove it. The badge and tip sphere turn red. ${HINT('delete')}`,
+  'comments-text': `Pull the trigger on an atom to start a text note there. The badge shows a speech bubble. ${FIRST('text')}`,
+  'comments-sound': `Pull the trigger on an atom to start a sound note there. ${HINT('sound')}`,
   // Delete aims only at text notes (StructureInteractor); a sound note is
   // deleted from its row's menu in the panel (CommentsMenu).
-  'comments-delete': `Pulling the trigger on a text note deletes it. Sound notes are deleted from their row in the panel. The badge and the tip sphere turn red, and ${HINT('delete')}`,
-  interactions: 'The trigger pins the interaction at the tip, or unpins a pinned one. The badge shows a pin where the rail shows a link, and an unpin icon over a pinned interaction.',
-  'builder-start': 'No ligand is open, so there are no modes. Picking a ligand in 3D or in the panel’s list opens it in Build, as picking A:B96_391 does here.',
-  'builder-build': `Adds atoms and groups. The fragment to add replaces the tip sphere. ${FIRST('build')}`,
-  'builder-replace': `Swaps an atom or group for another. The fragment preview stays at the tip, and ${HINT('replace')}`,
-  'builder-bond': `Pulling the trigger on 2 atoms bonds them, and on a bond changes its order. The white tip sphere is back, and ${HINT('bond')}`,
-  'builder-delete': `Pulling the trigger on atoms or bonds deletes them. The badge and the tip sphere turn red, and ${HINT('delete')}`,
-  torsion: 'With a structure picked, holding the trigger on a bond rotates the atoms on one side of it. The tool has one mode, so nothing shows above the thumbstick.',
-  'residue-editor': 'The trigger selects or deselects the residue at the tip, and the editor works on the selection. One mode, so nothing shows above the thumbstick, which steps through rotamers instead.',
-  'mara-tools': 'Tools are picked and run in the MARA Tools panel. The badge shows a wrench, with no tip sphere and no modes.',
+  'comments-delete': `Pull the trigger on a text note to delete it. Delete sound notes from their row in the panel. The badge and tip sphere turn red. ${HINT('delete')}`,
+  interactions: 'Pull the trigger to pin the interaction at the tip, or unpin a pinned one. On the badge, a pin where the rail shows a link, and an unpin icon over a pinned interaction.',
+  'builder-start': 'No modes until a ligand is open. Pick a ligand in 3D or in the panel’s list to open it in Build, as with A:B96_391 here.',
+  'builder-build': `Add atoms and groups. The fragment to add replaces the tip sphere. ${FIRST('build')}`,
+  'builder-replace': `Swap an atom or group for another. The fragment preview stays at the tip. ${HINT('replace')}`,
+  'builder-bond': `Pull the trigger on 2 atoms to bond them, or on a bond to change its order. The white tip sphere is back. ${HINT('bond')}`,
+  'builder-delete': `Pull the trigger on atoms or bonds to delete them. The badge and tip sphere turn red. ${HINT('delete')}`,
+  torsion: 'With a structure picked, hold the trigger on a bond to rotate the atoms on one side of it. One mode, so no hint above the thumbstick.',
+  'residue-editor': 'Pull the trigger to select or deselect the residue at the tip; the editor works on the selection. One mode, so no hint above the thumbstick, which steps through rotamers instead.',
+  'mara-tools': 'Pick and run tools in the MARA Tools panel. The badge shows a wrench, with no tip sphere and no modes.',
 }
 
 /** Every state, in the rail's order: the tour, and the name of its render. */
@@ -180,8 +180,8 @@ function step(dir) {
     sync()
     const wrap = (dir > 0 && i === list.length - 1) || (dir < 0 && i === 0)
     const moved = wrap
-      ? dir > 0 ? 'Steps past the last mode, back to the first.' : 'Steps back past the first mode, to the last.'
-      : `Steps to the ${dir < 0 ? 'previous' : 'next'} mode.`
+      ? dir > 0 ? 'Step past the last mode, back to the first.' : 'Step back past the first mode, to the last.'
+      : `Step to the ${dir < 0 ? 'previous' : 'next'} mode.`
     note.value = {
       title: `Thumbstick ${side} · ${MODES[to].label}`,
       text: `${moved} ${MODES[to].label}’s name shows beside its icon for 1 second.`,
@@ -189,7 +189,7 @@ function step(dir) {
     return
   }
   note.value = tool.value === 'residue-editor'
-    ? { title: `Thumbstick ${side}`, text: `Previews the ${dir < 0 ? 'previous' : 'next'} rotamer of the picked residue, scored for clashes and hydrogen bonds. The render keeps the residue as it was.` }
+    ? { title: `Thumbstick ${side}`, text: `Preview the ${dir < 0 ? 'previous' : 'next'} rotamer of the picked residue, scored for clashes and hydrogen bonds. No change to the residue in the render.` }
     : { title: `Thumbstick ${side}`, text: current.value.stick }
 }
 

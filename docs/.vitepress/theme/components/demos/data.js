@@ -39,8 +39,8 @@ const O = 'nanome-v2/v2-7/options/'
 export const ATOMISTIC = [
   { key: 'bs', icon: 'line', xr: 'Ball & Stick', web: 'Ball and Stick', file: 'ball-and-stick', desc: 'Atoms as spheres at a quarter of their van der Waals radius, joined by cylinders. Here on the ligand, with the pocket around it as Wire.' },
   { key: 'stick', icon: 'slash', xr: 'Stick', web: 'Stick', file: 'stick', desc: 'Bonds as cylinders, with no atom spheres. Here on the ligand, with the pocket around it as Wire.' },
-  { key: 'wire', icon: 'hexagon', xr: 'Wire', web: 'Wire', file: 'wire', desc: 'Bonds as thin lines. The lightest style for a large structure. Here the ligand and the pocket around it are both Wire.' },
-  { key: 'vdw', icon: 'color-filter', xr: 'Van der Waals', web: 'Van der Waals', file: 'vdw', desc: "Space-filling spheres at each atom's full van der Waals radius. Main-group radii come from Mantina et al. (2009), for example 1.70 Å for carbon." },
+  { key: 'wire', icon: 'hexagon', xr: 'Wire', web: 'Wire', file: 'wire', desc: 'Bonds as thin lines. The lightest style for a large structure. Here on the ligand, with the pocket around it as Wire too.' },
+  { key: 'vdw', icon: 'color-filter', xr: 'Van der Waals', web: 'Van der Waals', file: 'vdw', desc: "Space-filling spheres at each atom's full van der Waals radius. Main-group radii from Mantina et al. (2009), for example 1.70 Å for carbon." },
 ]
 
 export const HYDROGENS = [
@@ -55,9 +55,9 @@ export const HYDROGENS = [
  * pocket.
  */
 export const HYDROGEN_DESC = {
-  none: 'Hides every hydrogen.',
-  polar: 'Shows every hydrogen except those bonded to carbon: here the ligand’s 2 urea N-H and 29 on the pocket, most of them backbone N-H.',
-  all: 'Shows every hydrogen: here 37 on the ligand and 171 on the pocket.',
+  none: 'Hide every hydrogen.',
+  polar: 'Show every hydrogen except those bonded to carbon: here the ligand’s 2 urea N-H and 29 on the pocket, most of them backbone N-H.',
+  all: 'Show every hydrogen: here 37 on the ligand and 171 on the pocket.',
 }
 
 /** 1KV2's file has none, so the renders say where theirs came from. */
@@ -80,10 +80,10 @@ export const SURFACES = [
   { key: 'opaque', icon: 'circle-filled', name: 'Opaque', desc: 'A solid surface.', after: 'From this side it hides most of the ligand.' },
 ]
 
-export const SURFACE_DESC = "The solvent-excluded molecular surface, computed with a 1.4 Å probe. Here it's the pocket's surface, around the ligand as Stick."
+export const SURFACE_DESC = "The solvent-excluded molecular surface, computed with a 1.4 Å probe. Here the pocket's surface, around the ligand as Stick."
 
 /** The surface is built from all the pocket's atoms, hydrogens included, whatever the setting. */
-export const SURFACE_H = 'The surface includes the hydrogens whatever the setting, so only the sticks and wires change.'
+export const SURFACE_H = 'Hydrogens included in the surface whatever the setting, so only the sticks and wires change.'
 
 export function surfaceFrame(app, key, h) {
   return `${O}surface-${app}-${key}-h-${h}.webp`
@@ -117,7 +117,7 @@ export function interactionFrame(app, on, h) {
 }
 
 /** What the hydrogen bond lines do with None (No H in Nanome Web). */
-export const HB_HIDDEN = (none) => `With ${none} the hydrogen bond lines hide too, as each one here starts at a hydrogen.`
+export const HB_HIDDEN = (none) => `With ${none}, no hydrogen bond lines, as each one here starts at a hydrogen.`
 
 /**
  * The schemes for an atom style, in the app's order. Electrostatic is left
@@ -131,8 +131,8 @@ export const SCHEMES = [
   { key: 'residue-type', name: 'Residue Type', carbons: true, desc: 'By amino acid or nucleotide, so each residue type in the pocket has its own color. The ligand, B96, is magenta.' },
   { key: 'chain-name', name: 'Chain Name', carbons: true, desc: 'One color per chain name, the same in every entry. 1KV2 has a single chain, so one orange covers the site.' },
   { key: 'secondary-structure', name: 'Secondary Structure', carbons: true, desc: 'By secondary structure: helix pink, strand yellow and loop white.' },
-  { key: 'potential-interactions', name: 'Potential Interactions', desc: 'By what each atom can do in an interaction. Hydrogen-bond donors show red and acceptors blue, and an atom that can be both shows red. Other atoms of Ala, Cys, Ile, Leu, Met, Phe and Val are green, other aromatic atoms white, and the rest gray. Most of the ligand here is white or gray.' },
-  { key: 'bfactor', name: 'BFactor', carbons: true, desc: 'By the B-factor (atomic displacement parameter) recorded in the file. Low values are blue, middle ones white and high ones red. Most atoms here are blue; the most mobile, such as the Arg67 side chain, are paler and pinker.' },
+  { key: 'potential-interactions', name: 'Potential Interactions', desc: 'By what each atom can do in an interaction. Hydrogen-bond donors red and acceptors blue, and red for an atom that can be both. Other atoms of Ala, Cys, Ile, Leu, Met, Phe and Val green, other aromatic atoms white, and the rest gray. Most of the ligand here is white or gray.' },
+  { key: 'bfactor', name: 'BFactor', carbons: true, desc: 'By the B-factor (atomic displacement parameter) recorded in the file. Low values blue, middle ones white and high ones red. Most atoms here are blue; the most mobile, such as the Arg67 side chain, are paler and pinker.' },
   { key: 'occupancy', name: 'Occupancy', carbons: true, desc: 'By the occupancy recorded in the file. Every atom here has occupancy 1.00, so the scheme gives them all the same red.' },
   { key: 'uniform', name: 'Uniform', carbons: true },
   { key: 'chain-instance', name: 'Chain Instance', carbons: true, desc: 'One color per chain in each entry, so chain A in 2 entries gets 2 colors. 1KV2 has 1 chain, so the site takes a single lavender.' },
@@ -157,7 +157,7 @@ export function schemeFrame(app, key, carbons, hex = 'ffffff') {
   return `${O}col-${app}-${name}${carbons && s?.carbons ? '-carbons' : ''}.webp`
 }
 
-export const CARBONS_DESC = 'Carbons only applies the scheme to carbon atoms and keeps element colors on the other atoms.'
+export const CARBONS_DESC = 'Carbons only: the scheme on carbon atoms, and element colors on the other atoms.'
 
 /** The distance popup's stops, in Å. */
 export const DIST_STEPS = [2, 4, 6, 8, 10]

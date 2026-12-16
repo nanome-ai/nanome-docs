@@ -153,7 +153,7 @@ function pickHydrogen(key) {
   hydrogen.value = key
   // What else the setting does to the render on show.
   const more = showList.value
-    ? ints.hb && (key === 'none' ? hbHidden() : 'All 5 hydrogen bonds show, as each starts at a polar hydrogen.')
+    ? ints.hb && (key === 'none' ? hbHidden() : 'All 5 hydrogen bonds drawn, as each starts at a polar hydrogen.')
     : extra.value === 'surface' && SURFACE_H
   const text = [HYDROGEN_DESC[key], key !== 'none' && HYDROGEN_ADDED, more].filter(Boolean).join(' ')
   note.value = { title: `Hydrogens · ${label(HYDROGENS.find((h) => h.key === key))}`, text }
@@ -178,7 +178,7 @@ function toggleType(t, e) {
   auto.stop()
   ints[t.key] = !ints[t.key]
   sync(e, ints[t.key])
-  const absent = t.here ? '' : ' 1KV2’s binding site has none.'
+  const absent = t.here ? '' : ' None in 1KV2’s binding site.'
   const hidden = t.needsH && ints[t.key] && hydrogen.value === 'none' ? ` ${hbHidden()}` : ''
   note.value = { title: `${t.name} ${ints[t.key] ? 'on' : 'off'}`, text: `${t.desc}${absent}${hidden}` }
 }
@@ -200,10 +200,10 @@ const base = computed(() => {
       text: list
         ? `Dashed lines between the atoms that interact. In this binding site: ${list}.${salt}${hidden}`
         : hidden
-          ? `No lines show.${hidden}`
+          ? `The render shows no lines.${hidden}`
           : count.value
-            ? '1KV2’s binding site has none of the types that are on, so no lines show.'
-            : 'Every type is off, so no lines show.',
+            ? 'No lines, as 1KV2’s binding site has none of the types that are on.'
+            : 'No lines, with every type off.',
     }
   }
   if (extra.value === 'surface') {

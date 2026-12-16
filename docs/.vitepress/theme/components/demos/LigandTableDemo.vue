@@ -215,9 +215,9 @@ function addFilter() {
   // and back to the property on Nanome Web.
   keepFocus(filterPop, (pop) => pop.querySelector(xr.value ? 'input[aria-label="Value"]' : PROPERTY))
   const sym = xr.value && OPERATORS[f.op].xr !== OPERATORS[f.op].web ? `${OPERATORS[f.op].xr} is ${OPERATORS[f.op].name}. ` : ''
-  let text = `${sym}Compared as text, without regard to case. A ligand is listed only when it passes every filter.`
+  let text = `${sym}Compared as text, without regard to case. In the table, only ligands that pass every filter.`
   if (f.key === RATING) text = 'No sample ligand has a rating, and a ligand without the property fails, so none passes.'
-  else if (isNumericKey(f.key)) text = `Compared as numbers. A ligand is listed only when it passes every filter.`
+  else if (isNumericKey(f.key)) text = `Compared as numbers. In the table, only ligands that pass every filter.`
   note.value = { title: describe(f), text, count: true }
 }
 
@@ -231,7 +231,7 @@ function removeFilter(i) {
   })
   note.value = {
     title: `${describe(f)} · removed`,
-    text: filters.value.length ? 'The other filters still apply.' : 'No filters are left.',
+    text: filters.value.length ? 'The other filters still apply.' : 'No filters left.',
     count: true,
   }
 }
@@ -240,12 +240,12 @@ function removeFilter(i) {
 // which holds hidden entries too (WorkspaceLigandsTable, BuildEntriesState).
 const VISIBLE_TEXT = {
   xr: {
-    on: 'Lists only ligands drawn in the 3D view. In this copy 1BL6 and 1BL7 stand in for hidden entries.',
-    off: 'Ligands of hidden entries are listed again.',
+    on: 'List only ligands drawn in the 3D view. In this copy 1BL6 and 1BL7 stand in for hidden entries.',
+    off: 'Ligands of hidden entries are back in the list.',
   },
   web: {
-    on: 'Lists only ligands of entries loaded in the 3D view. In this copy 1BL6 and 1BL7 stand in for entries it hasn’t loaded.',
-    off: 'Ligands of every entry are listed again.',
+    on: 'List only ligands of entries loaded in the 3D view. In this copy 1BL6 and 1BL7 stand in for entries it hasn’t loaded.',
+    off: 'Ligands of every entry are back in the list.',
   },
 }
 
@@ -260,7 +260,7 @@ function setVisible(on) {
 
 const FILTER_NOTE = {
   title: 'Filter ligands',
-  text: 'A ligand is listed when it passes every filter, the visible switch and the search. The button counts the ligands listed out of all of them.',
+  text: 'In the table: the ligands that pass every filter, the visible switch and the search. On the button: how many are listed, out of all of them.',
 }
 
 /* --- View presets ----------------------------------------------------------- */
@@ -290,8 +290,8 @@ function applyPreset(p) {
   const out = LIGANDS.filter((l) => !p.filters.every((f) => passes(l, f))).map((l) => l.ccd)
   const one = p.filters.length === 1
   const leftOut = out.length ? `, which ${one ? 'leaves' : 'leave'} out ${out.length > 1 ? `${out.slice(0, -1).join(', ')} and ${out[out.length - 1]}` : out[0]}` : ''
-  const set = p.filters.length ? ` ${one ? 'The filter is' : 'The filters are'} ${p.filters.map(describe).join(' and ')}${leftOut}.` : ' It has no filters.'
-  note.value = { title: p.name, text: `The columns are ${headList(selected.value)}.${set}`, count: true }
+  const set = p.filters.length ? ` ${one ? 'Filter' : 'Filters'}: ${p.filters.map(describe).join(' and ')}${leftOut}.` : ' No filters.'
+  note.value = { title: p.name, text: `Columns: ${headList(selected.value)}.${set}`, count: true }
 }
 
 function savePreset() {
@@ -302,7 +302,7 @@ function savePreset() {
     replacing.value = twin
     note.value = {
       title: 'Preset already exists',
-      text: `Replace saves the current columns and filters as ${twin.name}. Cancel keeps it as it is.`,
+      text: `Select Replace to save the current columns and filters as ${twin.name}, or Cancel to keep it as it is.`,
     }
     return
   }
@@ -312,8 +312,8 @@ function savePreset() {
   note.value = {
     title: `${name} · saved`,
     text: twin
-      ? 'Nanome Web saves it beside the one of the same name, so the project now has both. This copy keeps it until the page closes.'
-      : 'The current columns and filters, saved to the project for everyone in it. This copy keeps it until the page closes.',
+      ? 'Nanome Web saves it beside the one of the same name, so the project now has both. Kept in this copy until the page closes.'
+      : 'The current columns and filters, saved to the project for everyone in it. Kept in this copy until the page closes.',
   }
 }
 
@@ -324,13 +324,13 @@ function replacePreset() {
   replacing.value = null
   presetName.value = ''
   keepFocus(presetsPop, (pop) => pop.querySelector(PRESET_NAME))
-  note.value = { title: `${p.name} · replaced`, text: 'It now holds the current columns and filters.' }
+  note.value = { title: `${p.name} · replaced`, text: 'Now with the current columns and filters.' }
 }
 
 function cancelReplace() {
   replacing.value = null
   keepFocus(presetsPop, (pop) => pop.querySelector(PRESET_NAME))
-  note.value = { title: 'Cancel', text: 'The preset stays as it was, and the name stays in the field.' }
+  note.value = { title: 'Cancel', text: 'Keep the preset as it was, and the name in the field.' }
 }
 
 const confirmLabel = computed(() => (xr.value ? 'Confirm delete' : 'Confirm delete preset'))
@@ -339,7 +339,7 @@ function deletePreset(p) {
   clearTimeout(confirmTimer)
   if (confirming.value !== p.id) {
     confirming.value = p.id
-    note.value = { title: confirmLabel.value, text: `The trash button turns into a check. A second click within 3 seconds deletes ${p.name}.` }
+    note.value = { title: confirmLabel.value, text: `The trash button turns into a check. Click it again within 3 seconds to delete ${p.name}.` }
     // Read back, so it's the same reactive copy note holds.
     const pending = note.value
     // When the 3 seconds run out with nothing else said, the caption says so.
@@ -357,14 +357,14 @@ function deletePreset(p) {
     const left = pop.querySelectorAll('.n-ltab__papply')
     return left.length ? left[Math.min(at, left.length - 1)] : pop.querySelector(PRESET_NAME)
   })
-  note.value = { title: `${p.name} · deleted`, text: 'Gone from the project for everyone. The table keeps its columns and filters.' }
+  note.value = { title: `${p.name} · deleted`, text: 'Gone from the project for everyone. No change to the table’s columns and filters.' }
 }
 
 const PRESETS_NOTE = computed(() => ({
   title: 'View presets',
   text: xr.value
-    ? 'Saved sets of columns and filters, kept in the project. Picking one sets the table to match; the visible switch and the search stay as they are.'
-    : 'Saved sets of columns and filters, kept in the project, so the button shows only for a workspace in a project. Picking one sets the table to match.',
+    ? 'Saved sets of columns and filters, kept in the project. Pick one to set the table to match; the visible switch and the search stay as they are.'
+    : 'Saved sets of columns and filters, kept in the project, so the button shows only for a workspace in a project. Pick one to set the table to match.',
 }))
 
 const rows = computed(() => {
@@ -488,7 +488,7 @@ function togglePicker(e) {
     const after = xr.value ? ', after the ones already shown' : ''
     note.value = {
       title: 'Select property columns',
-      text: `A checked property gets a column${after}. Its number is its place among the property columns.`,
+      text: `Check a property to give it a column${after}. The number before it gives its place among the property columns.`,
     }
     // Opened from the keyboard (a click with no pointer), focus goes to the search field.
     if (e?.detail === 0) nextTick(() => pickField.value?.focus())
@@ -523,9 +523,9 @@ function toggleAll() {
     : selected.value.filter((k) => !keys.includes(k))
   if (!on && keys.includes(sort.value.key)) sort.value = { key: null, dir: 1 }
   const count = `${keys.length} ${keys.length === 1 ? 'property' : 'properties'}`
-  let text = 'Every property in the list gets a column.'
-  if (!on && !selected.value.length) text = 'Only Entry, Name and Tag stay, beside the drawing.'
-  else if (!on) text = keys.length === 1 ? 'Its column is gone.' : 'Their columns are gone.'
+  let text = 'A column for every property in the list.'
+  if (!on && !selected.value.length) text = 'Only Entry, Name and Tag left, beside the drawing.'
+  else if (!on) text = keys.length === 1 ? 'Column removed.' : 'Columns removed.'
   note.value = { title: `${count} ${on ? 'on' : 'off'}`, text }
 }
 
@@ -611,9 +611,9 @@ function onMenuKey(e) {
 function act(kind) {
   const l = menuRow.value
   closeAndRefocus()
-  if (kind === 'sdf') note.value = { title: 'Download SDF', text: `Downloads ${l.name} as an SDF file.` }
-  if (kind === 'sketch') note.value = { title: 'Sketch variant', text: `Opens ${l.name} in the 2D sketcher, to draw a variant of it.` }
-  if (kind === 'new') note.value = { title: 'New tag…', text: 'Adds a custom tag to the workspace’s list.' }
+  if (kind === 'sdf') note.value = { title: 'Download SDF', text: `Download ${l.name} as an SDF file.` }
+  if (kind === 'sketch') note.value = { title: 'Sketch variant', text: `Open ${l.name} in the 2D sketcher, to draw a variant of it.` }
+  if (kind === 'new') note.value = { title: 'New tag…', text: 'Add a custom tag to the workspace’s list.' }
   if (kind === 'props') {
     // Nanome Web's popover lists the raw property names under Computed Properties.
     const list = COLUMNS.map((c) => `${xr.value ? c.label : c.key} ${formatValue(l.props[c.key])}`).join(', ')
@@ -626,8 +626,8 @@ function setTag(t) {
   closeAndRefocus()
   tags.value = { ...tags.value, [l.ccd]: t }
   note.value = t
-    ? { title: `${l.name} · ${t}`, text: 'A ligand has 1 tag at most, so a new one replaces the old. Everyone in the workspace sees it.' }
-    : { title: `${l.name} · Remove tag`, text: 'The ligand has no tag now, and its Tag cell shows a dash.' }
+    ? { title: `${l.name} · ${t}`, text: '1 tag at most per ligand, so a new one replaces the old. Visible to everyone in the workspace.' }
+    : { title: `${l.name} · Remove tag`, text: 'No tag now, and a dash in its Tag cell.' }
 }
 
 function measureMore() {
@@ -676,13 +676,13 @@ const caption = computed(() => {
     const q = query.value.trim()
     return {
       title: q ? `Search · ${rows.value.length} of ${LIGANDS.length}` : 'Search',
-      text: 'Matches the name, the tag or any property value.',
+      text: 'Search by name, tag or any property value.',
     }
   }
   if (n?.count) return { title: `${n.title} · ${rows.value.length} of ${LIGANDS.length}`, text: n.text }
   return n || {
     title: `${LIGANDS.length} p38α MAP kinase inhibitors`,
-    text: 'Each comes from its own PDB entry. Atoms and MW show to start, and the column picker has the other properties.',
+    text: 'Each from its own PDB entry. Atoms and MW to start, and the other properties in the column picker.',
   }
 })
 </script>
