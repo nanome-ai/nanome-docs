@@ -11,13 +11,13 @@ How to grab, move and scale structures, open the Main Panel, point, select and m
 <IconCard icon="hand-grab" title="Grab, move and scale" href="#grab-move-and-scale">The same on every headset.</IconCard>
 <IconCard icon="headset" title="Quest controllers" href="#meta-quest-controllers">Every button, hand by hand.</IconCard>
 <IconCard icon="hand-stop" title="Left-handed mode" href="#left-handed-mode">Swaps which hand does what.</IconCard>
-<IconCard icon="hand-finger" title="Hand tracking" href="#hand-tracking">Pinch and touch, on Quest and Galaxy XR.</IconCard>
+<IconCard icon="hand-finger" title="Hand tracking" href="#hand-tracking">Coming in v2.8, for Quest and Galaxy XR.</IconCard>
 <IconCard icon="device-vision-pro" title="Apple Vision Pro" href="#apple-vision-pro">Look and pinch.</IconCard>
 </IconGrid>
 
 ## <AppIcon name="hand-grab" /> Grab, move and scale {#grab-move-and-scale}
 
-A grab is the grip button on a controller, or a pinch with hand tracking and on Vision Pro.
+A grab is the grip button on a controller, or a pinch on Vision Pro. Pinch to grab on Quest and Galaxy XR is coming in v2.8, with hand tracking.
 
 <UiList label="Grabbing">
 <UiItem icon="hand-grab" name="Grab">Moves and turns the whole workspace with your hand: all the structures together.</UiItem>
@@ -81,26 +81,20 @@ The Menu shortcut follows the off hand. In left-handed mode that's the right con
 
 </Callout>
 
-## <AppIcon name="hand-finger" /> Hand tracking {#hand-tracking}
+## <AppIcon name="hand-finger" /> Hand tracking <Badge type="info" text="Coming in v2.8" /> {#hand-tracking}
 
-Nanome reads hands the same way on Quest and Galaxy XR.
+Hand tracking on Quest and Galaxy XR is coming in v2.8. Until then, Nanome on these headsets uses controllers. These are the gestures planned for v2.8, the same on both headsets.
 
-<UiList label="Hand gestures">
+<UiList label="Hand gestures, coming in v2.8">
 <UiItem icon="hand-grab" name="Pinch" href="#grab-move-and-scale">Thumb and index finger together. Grabs, like the grip. With the hand's ray on a panel, presses the button.</UiItem>
 <UiItem icon="arrows-maximize" name="Pinch with both hands" href="#grab-move-and-scale">Scales and rotates, like grabbing with both controllers.</UiItem>
 <UiItem icon="hand-finger" name="Point">Index finger out, the other fingers curled. Hides the hand's ray. A fingertip also presses panel buttons by touching them.</UiItem>
 <UiItem icon="menu-2" name="Wrist Menu" href="/nanome_v2/wristmenu">On the off-hand wrist. A touch from the other hand opens the Main Panel or MARA, or mutes your mic.</UiItem>
 </UiList>
 
-<Callout type="note" title="Tools follow the controller trigger">
-
-Selecting with the Pointer and the tools in the [Tools Panel](/nanome_v2/toolspanel) respond to the controller trigger, and the Menu, X and Y shortcuts to controller buttons.
-
-</Callout>
-
 ### <AppIcon name="brand-android" /> Galaxy XR {#galaxy-xr}
 
-Hand tracking on Galaxy XR needs the headset's hand-tracking permission for Nanome. Nanome checks it when it starts, so a permission allowed later takes effect the next time Nanome opens.
+Coming in v2.8. Hand tracking on Galaxy XR will need the headset's hand-tracking permission for Nanome.
 
 ## <AppIcon name="device-vision-pro" /> Apple Vision Pro {#apple-vision-pro}
 
