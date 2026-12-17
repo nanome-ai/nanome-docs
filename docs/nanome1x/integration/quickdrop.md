@@ -4,11 +4,11 @@ title: Quick Drop
 
 # Quick Drop
 
-Quick Drop loads files into Nanome. Files you drag onto home.nanome.ai, up to 100 MB in all, load the next time you open Nanome on your headset or computer. home.nanome.ai keeps them for up to 24 hours and deletes them once they load. Other applications can use Quick Drop through Nanome's API to open files in Nanome.
+Load files into Nanome with Quick Drop. Drag files onto home.nanome.ai, up to 100 MB in all, to load them the next time you open Nanome on your headset or computer. The files stay on home.nanome.ai for up to 24 hours and are deleted once they load. To open files in Nanome from other applications, use Quick Drop through Nanome's API.
 
 ## Third-Party Integration
 
-By default, Quick Drop is only available on the home.nanome.ai webpage. However, third-party applications can integrate Quick Drop into their own applications by using Nanome's API. The following sections describe how to integrate Quick Drop into your application.
+By default, Quick Drop is only available on the home.nanome.ai webpage. To integrate Quick Drop into a third-party application, use Nanome's API, as described in the following sections.
 
 Nanome made a [PyMOL plugin that uses Quick Drop](https://github.com/nanome-ai/Pymol-plugin-Nanome-Quickdrop).
 
@@ -16,13 +16,13 @@ As of Nanome 1.24.4, Quick Drop has both a Nanome-hosted and a self-hosted versi
 
 ### Nanome-hosted Quick Drop
 
-The basic flow for uploading files to Nanome-hosted Quick Drop is as follows:
+The basic flow for uploading files to Nanome-hosted Quick Drop:
 - Get user login token
 - Send filenames to Nanome API to get S3 upload URLs
 - Upload files to S3
 - Notify Nanome that files are uploaded
 
-The following code snippet demonstrates this flow:
+A code snippet that demonstrates this flow:
 ```js
 const NANOME_API = 'https://api.nanome.ai'
 
@@ -76,14 +76,14 @@ for (const file of files) {
 
 ### Self-hosted Quick Drop
 
-Self-hosted Quick Drop is slightly simplified compared to Nanome-hosted Quick Drop. Instead of uploading files to S3, the files are uploaded directly to the Quick Drop server.
+Slightly simplified compared to Nanome-hosted Quick Drop. Upload files directly to the Quick Drop server instead of to S3.
 
-The basic flow for uploading files to self-hosted Quick Drop is as follows:
+The basic flow for uploading files to self-hosted Quick Drop:
 - Get user unique ID from Nanome API
 - Upload files to Quick Drop server
 - Notify Quick Drop server that files are uploaded
 
-The following code snippet demonstrates this flow:
+A code snippet that demonstrates this flow:
 ```js
 const NANOME_API = 'https://api.nanome.ai'
 const QUICKDROP_API = 'https://quickdrop.example.com'

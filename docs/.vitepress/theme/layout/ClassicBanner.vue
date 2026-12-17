@@ -24,7 +24,7 @@ const show = computed(() => {
   <aside v-if="show" class="n-classic" aria-label="Nanome Classic notice">
     <p class="n-classic__text">
       <strong>This page is for Nanome Classic (v1.24).</strong>
-      The current release, Nanome v2, is covered under
+      For the current release, Nanome v2, see
       <a :href="withBase('/nanome_v2/overview')">Nanome XR</a> and
       <a :href="withBase('/nanome_web/overview')">Nanome Web</a>
       (<a href="https://app.nanome.ai" target="_blank" rel="noopener">app.nanome.ai</a>).

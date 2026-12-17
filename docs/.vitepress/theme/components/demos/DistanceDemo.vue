@@ -71,10 +71,10 @@ const caption = computed(() => {
   const text = []
   if (d === 2) {
     if (s.ignoreSelf) {
-      text.push(`Nothing in 1RX2 sits within 2 Å of folate${s.allEntries ? '.' : ', so the component comes out empty.'}`)
+      text.push(`Nothing in 1RX2 within 2 Å of folate${s.allEntries ? '.' : ', so the component comes out empty.'}`)
     } else {
       text.push(
-        `Nothing else in 1RX2 sits within 2 Å of folate, so only folate itself ${s.allEntries ? 'joins from 1RX2' : 'is in it'}, as Ball & Stick over its green Wire.`
+        `Nothing else in 1RX2 within 2 Å of folate, so only folate itself ${s.allEntries ? 'joins from 1RX2' : 'is in it'}, as Ball & Stick over its green Wire.`
       )
     }
     if (s.includeLigands) text.push('NADP+ stays out even so: its nearest atom is 3.1 Å from folate.')

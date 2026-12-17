@@ -5,7 +5,7 @@ title: Entries Tab
 
 # Entries Tab
 
-The **Entries** tab lists every structure in the workspace and the components that control how each one is drawn. It works the same way as the **Components** tab in Nanome XR, and changes made in one show up in the other.
+The **Entries** tab: every structure in the workspace, and the components that control how each one is drawn. It works the same way as the **Components** tab in Nanome XR, and changes made in one show up in the other.
 
 <ScreenMap src="nanome-web/entries-tab.webp" alt="The Entries tab for 4ceo" crop="0,18.5,100,78.3" label="Entries tab">
 <MapCard icon="stack-2" title="Entries and components" href="#entries-and-components" side="left" area="3.9,34.6,90.2,61.8">Each structure, its parts, and the buttons on each row.</MapCard>
@@ -18,7 +18,7 @@ The **Entries** tab lists every structure in the workspace and the components th
 
 ## <AppIcon name="stack-2" /> Entries and components {#entries-and-components}
 
-An **entry** is one loaded structure, such as a PDB file. Each entry holds **components**: named parts of the structure with their own representations. A structure with a bound ligand loads with a default breakdown, for example:
+An **entry**: one loaded structure, such as a PDB file. Each entry holds **components**: named parts of the structure with their own representations. The default breakdown when a structure with a bound ligand loads, for example:
 
 - **Protein**, drawn as Cartoon
 - **Water** and **Ion**, when the file has them, drawn as Stick and hidden by default
@@ -33,63 +33,63 @@ The names come from the chain, the 3-character ligand code and the residue numbe
 
 </Accordion>
 
-Each row has these controls:
+Controls on each row:
 
 <UiList label="Entry and component rows">
-<UiItem icon="eye" name="Show / Hide">Shows or hides the entry or component. Hidden rows are grayed out. On an entry with no components, its tooltip reads Add default representations, and clicking it adds the default components.</UiItem>
-<UiItem name="Cartoon" href="#representations">The representation chip (for example, Cartoon or 2 representations): opens the representation panel.</UiItem>
+<UiItem icon="eye" name="Show / Hide">Show or hide the entry or component. Hidden rows are grayed out. On an entry with no components, its tooltip reads Add default representations. Click it to add the default components.</UiItem>
+<UiItem name="Cartoon" href="#representations">The representation chip (for example, Cartoon or 2 representations): open the representation panel.</UiItem>
 <UiItem icon="layout-list" name="Structure actions" href="#structure-actions">On entry rows.</UiItem>
-<UiItem icon="search" name="Zoom">Zooms the view to the entry or component.</UiItem>
+<UiItem icon="search" name="Zoom">Zoom the view to the entry or component.</UiItem>
 <UiItem icon="dots" name="More options" href="#more-options">Rename, Export file, Delete and more.</UiItem>
 </UiList>
 
-**Structure actions** and **More options** show only for Editors. Viewers can't use **Show / Hide** or the representation chip, but **Zoom** works for everyone.
+**Structure actions** and **More options**: Editors only. Viewers can't use **Show / Hide** or the representation chip, but **Zoom** works for everyone.
 
-An entry with a trajectory or several models also has [playback buttons](/nanome_web/mdplayback#playing-it-back) on its row.
+To play back an entry with a trajectory or several models, use the [playback buttons](/nanome_web/mdplayback#playing-it-back) on its row.
 
 ## <AppIcon name="scribble" /> Representations {#representations}
 
-The representation chip on a component opens the representation panel. Each representation has its own switch and a palette button for its [colors](#colors).
+Open the representation panel with the representation chip on a component. Each representation has its own switch and a palette button for its [colors](#colors).
 
-The copy of the panel below works like the app's: each switch shows 1KV2's binding site drawn that way, rendered in Nanome. The panel ends with an **Interactions** row: the number of interaction types switched on, and **Show** to list them.
+The copy of the panel below works like the app's: turn on a switch to see 1KV2's binding site drawn that way, rendered in Nanome. At the end of the panel, an **Interactions** row: the number of interaction types switched on, and **Show** to list them.
 
 <RepresentationDemo app="web" />
 
 <Accordion title="How the styles are drawn" teaser="Radii, hydrogens and the surface probe.">
 
-- **Ball and Stick** draws atoms at a quarter of their van der Waals radius.
-- **Van der Waals** draws atoms at their full van der Waals radii. Main-group radii come from Mantina et al. (2009), for example 1.70 Å for carbon and 1.52 Å for oxygen.
-- **Polar H** is every hydrogen except those bonded to carbon.
-- **Surface** is the solvent-excluded molecular surface, computed with a 1.4 Å probe. **Wire** draws the same surface as a mesh, **Sheer** at 15% opacity and **Semi** at 50%.
+- **Ball and Stick**: atoms at a quarter of their van der Waals radius.
+- **Van der Waals**: atoms at their full van der Waals radii. Main-group radii come from Mantina et al. (2009), for example 1.70 Å for carbon and 1.52 Å for oxygen.
+- **Polar H**: every hydrogen except those bonded to carbon.
+- **Surface**: the solvent-excluded molecular surface, computed with a 1.4 Å probe. **Wire**: the same surface as a mesh. **Sheer**: the same surface at 15% opacity, and **Semi** at 50%.
 
 </Accordion>
 
 ### <AppIcon name="palette" /> Colors {#colors}
 
-The palette button beside a representation opens its color schemes. The copy below colors 1KV2's binding site, drawn as Stick, in each scheme. A DX map attached with **Load DX map** can also color a **Surface**, as described under **Electrostatic coloring** after the copy.
+Open a representation's color schemes with the palette button beside it. Pick a scheme in the copy below to color 1KV2's binding site, drawn as Stick, in that scheme. To color a **Surface** by a DX map, attach one with **Load DX map**, as described under **Electrostatic coloring** after the copy.
 
 <ColorSchemeDemo app="web" />
 
-Nanome Web has no **Model Instance** scheme, which [Nanome XR](/nanome_v2/mainpanel#color-schemes) offers. As in Nanome XR, **Carbons only** is hidden while **Element Type** is picked. **Uniform** shows a color square and hue bar under the list, and it starts white.
+Nanome Web has no **Model Instance** scheme, which [Nanome XR](/nanome_v2/mainpanel#color-schemes) offers. As in Nanome XR, **Carbons only** is hidden while **Element Type** is picked. **Uniform**: a color square and hue bar under the list, with white as the starting color.
 
 <Accordion title="Electrostatic coloring" teaser="What a DX map loaded on the entry is used for.">
 
-A map attached with [Load DX map](#more-options) can color a **Surface** by the map's value, sampled 1.4 Å out along each surface normal: red at the minimum, white in the middle and blue at the maximum. Only surfaces take this coloring. The default range is −5 to +5, in the map's own units (APBS maps use kT/e). Nanome doesn't compute the electrostatic potential itself.
+A map attached with [Load DX map](#more-options) can color a **Surface** by the map's value, sampled 1.4 Å out along each surface normal: red at the minimum, white in the middle and blue at the maximum. Surfaces only, with a default range of −5 to +5 in the map's own units (APBS maps use kT/e). Nanome doesn't compute the electrostatic potential itself.
 
-In Nanome Web, **Electrostatic** is in the color list of every **Surface**. Picking it opens **ESP Color Scale**, where **Min** and **Max** set the range before **Apply**. Nanome XR lists **Electrostatic** in a surface's [color list](/nanome_v2/mainpanel#color-schemes) once the entry has a DX map.
+In Nanome Web, **Electrostatic** is in the color list of every **Surface**. Pick it to open **ESP Color Scale**, and set the range with **Min** and **Max** before you select **Apply**. Nanome XR lists **Electrostatic** in a surface's [color list](/nanome_v2/mainpanel#color-schemes) once the entry has a DX map.
 
 </Accordion>
 
 ### <AppIcon name="mist" /> Interactions {#interactions}
 
-The representation panel ends with an **Interactions** row. Its count is the number of interaction types switched on, so **Protein**, with none on, shows 0. **Show** lists each type with its legend color and a switch, here for **Pocket + Ligand**:
+At the end of the representation panel, an **Interactions** row. Its count is the number of interaction types switched on, so **Protein**, with none on, shows 0. Select **Show** to list each type with its legend color and a switch, here for **Pocket + Ligand**:
 
 <ShotRow src="nanome-web/interactions-list.webp" alt="The Interactions list for a component">
 
 <UiList label="Interactions header">
 <UiItem icon="mist" name="Interactions" area="1.9,1.9,37.1,9.1">The count of interaction types switched on.</UiItem>
-<UiItem icon="filter" name="Filter" area="52.3,1.9,21.1,9.1">Shows only interactions between ligand atoms and non-ligand atoms.</UiItem>
-<UiItem name="Hide" area="75.1,1.9,18.3,9.1">Closes the list. It reads Show while the list is closed.</UiItem>
+<UiItem icon="filter" name="Filter" area="52.3,1.9,21.1,9.1">Show only interactions between ligand atoms and non-ligand atoms.</UiItem>
+<UiItem name="Hide" area="75.1,1.9,18.3,9.1">Close the list. It reads Show while the list is closed.</UiItem>
 </UiList>
 
 <UiList label="Interaction types">
@@ -106,7 +106,7 @@ The representation panel ends with an **Interactions** row. Its count is the num
 
 </ShotRow>
 
-**Export analysis** in the [workspace menu](/nanome_web/home#workspaces) downloads the current scene's interactions, measurements and minimization history as a ZIP of CSV files.
+To download the current scene's interactions, measurements and minimization history as a ZIP of CSV files, use **Export analysis** in the [workspace menu](/nanome_web/home#workspaces).
 
 <AccordionGroup label="Interaction details">
 
@@ -139,7 +139,7 @@ Clashes are only computed between entries. Any overlap counts and hydrogens are 
 - **Hydrophobic**: contacts within 4 Å between carbons bonded only to carbon or hydrogen.
 - **Metal coordination**: donor atoms within 3.0 Å of a metal.
 
-Anion-π, CH-π and water-bridged interactions aren't detected.
+Not detected: anion-π, CH-π and water-bridged interactions.
 
 </Accordion>
 
@@ -147,16 +147,16 @@ Anion-π, CH-π and water-bridged interactions aren't detected.
 
 ## <AppIcon name="layout-list" /> Structure actions {#structure-actions}
 
-The <AppIcon name="layout-list" /> **Structure actions** button on an entry row opens:
+In the <AppIcon name="layout-list" /> **Structure actions** menu on an entry row:
 
 <ShotRow src="nanome-web/entry-structure-actions.webp" alt="The Structure actions menu for an entry" crop="9.8,2.9,71.7,86.9">
 
 <UiList label="Structure actions">
-<UiItem icon="arrow-left-to-arc" name="Align proteins to this" area="17.6,22.1,59.7,10.9">Opens a list of the other protein entries, each with a checkbox. A checked entry with several chains also gets chips for All or single chains. Align superposes the checked entries onto this one, and Close leaves. The item is grayed out unless this entry and at least one other entry hold a protein, and while an alignment runs.</UiItem>
-<UiItem icon="polygon" name="Create interaction components" href="#interaction-components" area="17.6,35.4,59.7,10.9">Computes interactions and adds components that show them. Grayed out unless the entry holds a polymer.</UiItem>
-<UiItem icon="square-x" name="Remove interaction components" area="17.6,48.6,59.7,10.9">Removes the interaction components from the entry.</UiItem>
-<UiItem icon="refresh" name="Reset components" area="17.6,61.9,59.7,10.9">Restores the entry's default components.</UiItem>
-<UiItem icon="eraser" name="Remove components" area="17.6,75.2,59.7,10.9">Removes the entry's components.</UiItem>
+<UiItem icon="arrow-left-to-arc" name="Align proteins to this" area="17.6,22.1,59.7,10.9">Open a list of the other protein entries, each with a checkbox. A checked entry with several chains also gets chips for All or single chains. Select Align to superpose the checked entries onto this one, or Close to leave. The item is grayed out unless this entry and at least one other entry hold a protein, and while an alignment runs.</UiItem>
+<UiItem icon="polygon" name="Create interaction components" href="#interaction-components" area="17.6,35.4,59.7,10.9">Compute interactions and add components that show them. Grayed out unless the entry holds a polymer.</UiItem>
+<UiItem icon="square-x" name="Remove interaction components" area="17.6,48.6,59.7,10.9">Remove the interaction components from the entry.</UiItem>
+<UiItem icon="refresh" name="Reset components" area="17.6,61.9,59.7,10.9">Restore the entry's default components.</UiItem>
+<UiItem icon="eraser" name="Remove components" area="17.6,75.2,59.7,10.9">Remove the entry's components.</UiItem>
 </UiList>
 
 </ShotRow>
@@ -165,8 +165,8 @@ Nanome runs the alignment on its server with CE-Align. TM-Align is available in 
 
 <Accordion title="Alignment results" teaser="RMSD, length and the Cα minimum.">
 
-- After a run, each aligned entry shows its RMSD, the Cα RMSD over the aligned residues in Å, and its length, the number of aligned residues, beside its name in the **Align proteins to this** list.
-- At least 8 Cα atoms are needed.
+- After a run, beside each aligned entry's name in the **Align proteins to this** list: its RMSD, the Cα RMSD over the aligned residues in Å, and its length, the number of aligned residues.
+- At least 8 Cα atoms required.
 - Switching scenes while an alignment runs cancels it.
 
 </Accordion>
@@ -175,13 +175,13 @@ Nanome runs the alignment on its server with CE-Align. TM-Align is available in 
 
 <ShotRow src="nanome-web/create-interactions.webp" alt="Create interaction components, on the Polymer-Polymer tab">
 
-**Create interaction components** opens a dialog with 2 modes:
+The **Create interaction components** dialog, with 2 modes:
 
 <UiList label="Create interaction components">
 <UiItem name="Polymer-Ligand" area="11.4,13.6,38.1,15.8">Interactions between this entry's polymer, such as a protein, and a ligand in another entry.</UiItem>
 <UiItem name="Polymer-Polymer" area="49.9,13.6,36.7,15.8">Interactions Between Chains of one entry, with 2 chain checkboxes checked, or Between Molecules in different entries. Checking a third chain clears the earliest.</UiItem>
-<UiItem name="Create" area="61.5,75.6,26.2,11.8">Adds the components. Grayed out until something is checked.</UiItem>
-<UiItem name="Close" area="36.1,75.6,23.9,11.8">Leaves without changes.</UiItem>
+<UiItem name="Create" area="61.5,75.6,26.2,11.8">Add the components. Grayed out until something is checked.</UiItem>
+<UiItem name="Close" area="36.1,75.6,23.9,11.8">Leave without changes.</UiItem>
 </UiList>
 
 </ShotRow>
@@ -207,11 +207,11 @@ Only polymer atoms count toward the interface.
 <ShotRow src="nanome-web/entry-more-options.webp" alt="An entry's More options menu" crop="55.2,8.4,41.8,81.4">
 
 <UiList label="Entry More options">
-<UiItem icon="pencil" name="Rename" area="57.5,22.1,33.7,10.9">Renames the entry.</UiItem>
-<UiItem icon="download" name="Export file" area="57.5,35.4,33.7,10.9">Opens Export as PDB and Export as SDF, with a Use scene coordinates switch. With it on, the file has the atoms where they sit in the current scene, for example after Align proteins to this.</UiItem>
-<UiItem icon="upload" name="Load DX map" href="#colors" area="57.5,48.6,33.7,10.9">Attaches an electrostatic potential map in .dx format to the entry, for coloring its surface.</UiItem>
-<UiItem icon="upload" name="Load trajectory" href="/nanome_web/mdplayback" area="57.5,61.9,33.7,10.9">Attaches a trajectory to the entry.</UiItem>
-<UiItem icon="trash" name="Delete" area="57.5,75.2,33.7,10.9">Removes the entry from the workspace. The first click turns it into Confirm delete, and a second click within 3 seconds deletes it.</UiItem>
+<UiItem icon="pencil" name="Rename" area="57.5,22.1,33.7,10.9">Rename the entry.</UiItem>
+<UiItem icon="download" name="Export file" area="57.5,35.4,33.7,10.9">Open Export as PDB and Export as SDF, with a Use scene coordinates switch. With it on, the file has the atoms where they sit in the current scene, for example after Align proteins to this.</UiItem>
+<UiItem icon="upload" name="Load DX map" href="#colors" area="57.5,48.6,33.7,10.9">Attach an electrostatic potential map in .dx format to the entry, for coloring its surface.</UiItem>
+<UiItem icon="upload" name="Load trajectory" href="/nanome_web/mdplayback" area="57.5,61.9,33.7,10.9">Attach a trajectory to the entry.</UiItem>
+<UiItem icon="trash" name="Delete" area="57.5,75.2,33.7,10.9">Remove the entry from the workspace. The first click turns it into Confirm delete; click again within 3 seconds to delete it.</UiItem>
 </UiList>
 
 </ShotRow>
@@ -222,17 +222,17 @@ Only polymer atoms count toward the interface.
 <ShotRow src="nanome-web/component-more-options.webp" alt="A component's More options menu" crop="55.2,19.6,41.8,67.9">
 
 <UiList label="Component More options">
-<UiItem icon="pencil" name="Rename" area="57.5,24.3,33.7,12.7">Renames the component.</UiItem>
-<UiItem icon="download" name="Export file" area="57.5,39.8,33.7,12.7">Opens Export as PDB and Export as SDF for the component's atoms, with a Use scene coordinates switch. With it on, the file has the atoms where they sit in the current scene.</UiItem>
-<UiItem icon="mist" name="Edit selection" area="57.5,55.2,33.7,12.7">Changes which atoms the component contains.</UiItem>
-<UiItem icon="trash" name="Delete" area="57.5,70.5,33.7,12.7">Removes the component. The first click turns it into Confirm delete, and a second click within 3 seconds deletes it.</UiItem>
+<UiItem icon="pencil" name="Rename" area="57.5,24.3,33.7,12.7">Rename the component.</UiItem>
+<UiItem icon="download" name="Export file" area="57.5,39.8,33.7,12.7">Open Export as PDB and Export as SDF for the component's atoms, with a Use scene coordinates switch. With it on, the file has the atoms where they sit in the current scene.</UiItem>
+<UiItem icon="mist" name="Edit selection" area="57.5,55.2,33.7,12.7">Change which atoms the component contains.</UiItem>
+<UiItem icon="trash" name="Delete" area="57.5,70.5,33.7,12.7">Remove the component. The first click turns it into Confirm delete; click again within 3 seconds to delete it.</UiItem>
 </UiList>
 
 </ShotRow>
 
-The [component menu in Nanome XR](/nanome_v2/mainpanel#component-menu) has more items, such as **Duplicate to Entry** and **Create Distance Component**.
+More items in the [component menu in Nanome XR](/nanome_v2/mainpanel#component-menu), such as **Duplicate to Entry** and **Create Distance Component**.
 
 </Tab>
 </Tabs>
 
-File types for **Export file** and the trajectory and map formats are listed on [Supported File Formats](/nanome_web/fileformats).
+For the file types **Export file** offers, and the trajectory and map formats, see [Supported File Formats](/nanome_web/fileformats).

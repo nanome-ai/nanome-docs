@@ -428,7 +428,7 @@ async function pick(n) {
           </div>
           <p v-if="strip || pan" class="n-shotrow__hint" aria-hidden="true">
             <svg viewBox="0 0 24 24" width="14" height="14"><path d="M7 8l-4 4 4 4M17 8l4 4-4 4M3 12h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
-            Scrolls sideways
+            Scroll sideways
           </p>
         </div>
         <div ref="legend" class="n-shotrow__legend"><slot /></div>

@@ -98,7 +98,7 @@ const caption = computed(() => {
   if (changed.value === 'carbons') {
     const effect =
       s.key === 'potential-interactions'
-        ? 'With Potential Interactions it makes no difference.'
+        ? 'No effect with Potential Interactions.'
         : on
           ? 'Here nitrogen, oxygen and sulfur go back to their element colors.'
           : 'Here every atom takes the scheme’s color.'
@@ -107,16 +107,16 @@ const caption = computed(() => {
   if (s.key === 'chain-instance' && on) {
     return {
       title: `${name} · Carbons only`,
-      text: 'The default for atom styles: carbons take each chain’s color and the other atoms keep their element colors. 1KV2 has 1 chain, so every carbon here is the same lavender.',
+      text: 'The default for atom styles: each chain’s color on its carbons, and element colors on the other atoms. 1KV2 has 1 chain, so every carbon here is the same lavender.',
     }
   }
   let text = s.key === 'uniform' ? UNIFORM_DESC[props.app] : s.desc
   if (on) {
     text += s.carbons
-      ? ' Carbons only is on, so nitrogen, oxygen and sulfur keep their element colors.'
-      : ' Carbons only makes no difference with this scheme.'
+      ? ' With Carbons only on, nitrogen, oxygen and sulfur keep their element colors.'
+      : ' No effect from Carbons only with this scheme.'
   }
-  if (changed.value === 'swatch-carbons') text += ' Picking a color in Nanome Web turns Carbons only off.'
+  if (changed.value === 'swatch-carbons') text += ' Carbons only goes off when you pick a color in Nanome Web.'
   return { title: on ? `${name} · Carbons only` : name, text }
 })
 

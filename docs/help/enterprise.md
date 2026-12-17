@@ -6,7 +6,7 @@ title: Enterprise
 
 <Callout type="warning" title="Nanome Classic (v1.24) only">
 
-This page is for Nanome Classic (v1.24) only. For Nanome XR and Nanome Web on a private VM, the network requirements are in [Getting Started](/getting-started#on-prem) and installation is in Nanome's [v2 deployment guide](https://nanome.ai/deploy). For help with a deployment, contact your enterprise account manager.
+Deployment for Nanome Classic (v1.24) only. For Nanome XR and Nanome Web on a private VM, see [Getting Started](/getting-started#on-prem) for the network requirements and Nanome's [v2 deployment guide](https://nanome.ai/deploy) for installation. For help with a deployment, contact your enterprise account manager.
 
 </Callout>
 
@@ -63,7 +63,7 @@ For external training sessions with Nanome:
 
 ## <AppIcon name="terminal-2" /> Plugin deployment {#plugin-deployment}
 
-The [Nanome Plugin Deployer README](https://github.com/nanome-ai/nanome-plugin-deployer) has more detail on each step.
+For more detail on each step, see the [Nanome Plugin Deployer README](https://github.com/nanome-ai/nanome-plugin-deployer).
 
 <Steps>
 
@@ -77,7 +77,7 @@ The [Nanome Plugin Deployer README](https://github.com/nanome-ai/nanome-plugin-d
 
 ### Plugins that need DNS entries {#plugins-that-require-dns-entries}
 
-The Data Table, Vault and Quick Drop plugins are hosted differently from other plugins, as DNS entries under your domain.
+Host the Data Table, Vault and Quick Drop plugins differently from other plugins, as DNS entries under your domain.
 
 ```
 NTS_IP=<NTS_IP>
@@ -90,4 +90,4 @@ NTS_IP=<NTS_IP>
 
 ### HTTPS for web plugins and services {#https-for-web-plugins-and-services}
 
-By default, the self-signed certs in the nginx/certs folder are used. To use your own certs, replace *default.crt* and *default.key* with them.
+Default: the self-signed certs in the nginx/certs folder. To use your own certs, replace *default.crt* and *default.key* with them.

@@ -10,7 +10,7 @@ Videos and articles to help you get started with MARA.
 
 <IconGrid label="Tutorials">
 <IconCard icon="play" title="Nanome and MARA walkthrough" href="https://youtu.be/fq8NFAvlavA">The video behind Learn the Basics on the Conversations page.</IconCard>
-<IconCard icon="player-play" title="Welcome to MARA" href="https://youtu.be/7ZVdwAtM_Gg">Onboarding tutorial video. Tutorial on the Tools page opens it at tool creation.</IconCard>
+<IconCard icon="player-play" title="Welcome to MARA" href="https://youtu.be/7ZVdwAtM_Gg">Onboarding tutorial video. For its tool-creation part, click Tutorial on the Tools page.</IconCard>
 <IconCard icon="player-play" title="CDD Vault + MARA" href="https://youtu.be/T1mjK3Z8qfQ">An example workflow, on video.</IconCard>
 <IconCard icon="player-play" title="Integrating Nanome and MARA" href="https://youtu.be/hXa2LUorsVM">MARA onboarding video.</IconCard>
 </IconGrid>
@@ -36,4 +36,4 @@ The vision for MARA as a scientific co-pilot.
 
 ## <AppIcon name="bulb" /> Update announcements {#latest-update}
 
-[Web App 1.0 ships today, and MARA's beta tag comes off with it](https://nanome.ai/blog/web-app-1.0-ships-today-and-mara%27s-beta-tag-comes-off-with-it.) covers the rewrite of how MARA plans, calls tools and runs workflows. An earlier post covers [MARA v0.12.10](https://nanome.ai/blog/mara-update:-v0.12.10).
+For the rewrite of how MARA plans, calls tools and runs workflows, read [Web App 1.0 ships today, and MARA's beta tag comes off with it](https://nanome.ai/blog/web-app-1.0-ships-today-and-mara%27s-beta-tag-comes-off-with-it.). For an earlier update, read [MARA v0.12.10](https://nanome.ai/blog/mara-update:-v0.12.10).

@@ -89,12 +89,12 @@ function resetOrientation() {
   const p = PEOPLE[leader.value]
   note.value = {
     title: `Following ${p.name} · Reset orientation`,
-    text: `Resets your orientation, so ${p.name}’s view lines up again with the way you face now. You still see what ${p.she} sees.`,
+    text: `Reset your orientation, so ${p.name}’s view lines up again with the way you face now. You still see what ${p.she} sees.`,
   }
 }
 function share() {
   auto.stop()
-  note.value = { title: 'Share', text: 'Opens the Share dialog, where you invite people and set their access. Your view stays as it is.' }
+  note.value = { title: 'Share', text: 'Open the Share dialog, where you invite people and set their access. No change to your view.' }
 }
 
 const chips = computed(() =>
@@ -124,19 +124,19 @@ const caption = computed(() => {
   if (mode.value === 'spot') {
     return {
       title: 'Spotlighting 2/2',
-      text: 'Ana and Ben now follow you, so the bar counts 2 of the 2 others. In a headset, they first see a prompt with Not now and follow after 6 seconds. Nanome Web follows straight away.',
+      text: 'Ana and Ben now follow you, so the bar counts 2 of the 2 others. In a headset, they first see a prompt with Not now and follow after 6 seconds; in Nanome Web, straight away.',
     }
   }
   if (mode.value === 'follow') {
     const p = PEOPLE[leader.value]
     return {
       title: `Following ${p.name}`,
-      text: `You see the structures as ${p.name} sees them, and ${p.her} tool, hovers, selections and edits as ${p.she} makes them. Stop, or holding the grip, ends it. Resume Following stays on offer for 3 seconds.`,
+      text: `You see the structures as ${p.name} sees them, and ${p.her} tool, hovers, selections and edits as ${p.she} makes them. End it with Stop, or hold the grip. Resume Following stays on offer for 3 seconds.`,
     }
   }
   return {
     title: 'Your view',
-    text: 'Everyone sees the same structures from where they stand. With Show other user Avatars on, you see the others around them.',
+    text: 'The same structures for everyone, each from where they stand. With Show other user Avatars on, you see the others around them.',
   }
 })
 

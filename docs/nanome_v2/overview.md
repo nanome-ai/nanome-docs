@@ -4,11 +4,11 @@ title: Overview
 
 # Nanome XR
 
-Nanome XR is Nanome in a headset. It opens the same projects, workspaces and scenes as [Nanome Web](/nanome_web/overview), so people in headsets and in browsers can work in one workspace at the same time.
+Nanome in a headset, with the same projects, workspaces and scenes as [Nanome Web](/nanome_web/overview), so people in headsets and in browsers can work in one workspace at the same time.
 
 <Callout type="note" title="Looking for Nanome Classic?">
 
-These pages cover Nanome XR, version 2. Nanome Classic (v1.24), the earlier headset app, has its own [Nanome Classic docs](/nanome1x/overview). In the Meta Horizon Store, Nanome XR has the purple icon and Classic the blue one.
+Docs for Nanome XR, version 2. For Nanome Classic (v1.24), the earlier headset app, see the [Nanome Classic docs](/nanome1x/overview). Icons in the Meta Horizon Store: purple for Nanome XR, blue for Classic.
 
 </Callout>
 
@@ -17,7 +17,7 @@ These pages cover Nanome XR, version 2. Nanome Classic (v1.24), the earlier head
 <IconGrid label="Start here">
 <IconCard icon="headset" title="Set up a headset" href="/getting-started">Hardware, install and first login.</IconCard>
 <IconCard icon="login-2" title="Log in" href="/nanome_v2/login">With your password, or a code from another device.</IconCard>
-<IconCard icon="hand-grab" title="Controls" href="/nanome_v2/controls">Grab, scale, point and select, with controllers or hands.</IconCard>
+<IconCard icon="hand-grab" title="Controls" href="/nanome_v2/controls">Grab, scale, point and select. Hand tracking coming in v2.8.</IconCard>
 <IconCard icon="sparkles" title="What's new in 2.7" href="/nanome_v2/whatsnew">Comments, pocket minimization and more.</IconCard>
 </IconGrid>
 
@@ -29,7 +29,7 @@ These pages cover Nanome XR, version 2. Nanome Classic (v1.24), the earlier head
 <MapCard icon="box" title="Scenes Panel" href="/nanome_v2/scenespanel" side="left" area="32.7,33.0,8.9,33.2">Saved views, playback and Spotlight.</MapCard>
 <MapCard icon="menu-2" title="Wrist Menu" href="/nanome_v2/wristmenu" side="left" area="16.2,57.0,12.2,17.4">On your off-hand controller: the Main Panel, MARA and your mic.</MapCard>
 <MapCard icon="droplet" title="Tools Panel" href="/nanome_v2/toolspanel" side="right" area="60.6,33.0,2.2,33.0">Pointer, measuring, building, comments and the other tools.</MapCard>
-<MapCard icon="mist" title="Sequence Panel" href="/nanome_v2/sequencepanel" side="right" area="55.8,63.2,4.2,2.4">Opens from Sequences: every chain's sequence, for selecting residues.</MapCard>
+<MapCard icon="mist" title="Sequence Panel" href="/nanome_v2/sequencepanel" side="right" area="55.8,63.2,4.2,2.4">Every chain's sequence, for selecting residues. Open it from Sequences.</MapCard>
 </ScreenMap>
 
 ## Working together

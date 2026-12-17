@@ -90,8 +90,8 @@ function step(by) {
   note.value = {
     title: by > 0 ? 'Next model' : 'Previous model',
     text: playing.value
-      ? `Steps ${by > 0 ? 'forward' : 'back'} 1 model, wrapping around at either end. Playback carries on from there.`
-      : `Steps to model ${model.value}/10, wrapping around at either end.`,
+      ? `Step ${by > 0 ? 'forward' : 'back'} 1 model, wrapping around at either end. Playback carries on from there.`
+      : `Step to model ${model.value}/10, wrapping around at either end.`,
   }
 }
 function rowPlay() {
@@ -101,7 +101,7 @@ function rowPlay() {
   if (paused) playing.value = false
   note.value = {
     title: xr.value ? '(BETA) Autoplay' : 'Playback',
-    text: `${paused ? 'Pauses playback and opens' : 'Opens'} the playback controls, copied below.${xr.value ? ' It stays lit while the entry plays.' : ''}`,
+    text: `${paused ? 'Pause playback and open' : 'Open'} the playback controls, copied below.${xr.value ? ' The button stays lit while the entry plays.' : ''}`,
   }
 }
 function play(back) {
@@ -126,13 +126,13 @@ const caption = computed(() => {
   if (!playing.value) {
     return {
       title: `Paused · model ${model.value}/10`,
-      text: `At ×${s}, one pass through 1D3Z's 10 models takes ${seconds(s)} s, and a trajectory plays ${per('frame', 'frames')}.`,
+      text: `At ×${s}: ${seconds(s)} s for one pass through 1D3Z's 10 models, and ${per('frame', 'frames')} on a trajectory.`,
     }
   }
-  const slow = xr.value && s >= 5 ? ' Standalone headsets may play this slower.' : ''
+  const slow = xr.value && s >= 5 ? ' Possibly slower on standalone headsets.' : ''
   return {
     title: `×${s} · ${per('model', 'models')}${backward.value ? ', backwards' : ''}`,
-    text: `One pass through 1D3Z's 10 models takes ${seconds(s)} s. On a trajectory, ×${s} plays ${per('frame', 'frames')}.${slow}`,
+    text: `${seconds(s)} s for one pass through 1D3Z's 10 models. On a trajectory, ${per('frame', 'frames')} at ×${s}.${slow}`,
   }
 })
 const alt = computed(() => `1D3Z, model ${model.value} of 10, as Cartoon`)
@@ -200,7 +200,7 @@ const filled = (back) => !xr.value && playing.value && backward.value === back
       <DemoStage :src="src" :preload="preload" :alt="alt" :heading="caption.title" :play-button="false" cut @ready="(f) => ready.add(f)" />
       <figcaption class="n-demo__caption" aria-live="polite">
         <strong>{{ caption.title }}</strong> {{ caption.text }}
-        <span class="n-play__about">1D3Z is an NMR ensemble of ubiquitin: 10 models that each fit the data, so the order isn't a time series. The C-terminal tail moves most.</span>
+        <span class="n-play__about">1D3Z, an NMR ensemble of ubiquitin: 10 models that each fit the data, so the order isn't a time series. Most movement in the C-terminal tail.</span>
       </figcaption>
     </figure>
   </div>

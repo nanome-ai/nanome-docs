@@ -4,9 +4,9 @@ title: Antibody Representation
 
 # Antibody Representation
 
-The Antibody Representation plugin adds the IMGT color scheme, labels antibody regions on a selected protein, and highlights CDR loops.  A table of Antibody Regions allows independent selection of CDR loops for calculations or representational changes.  Importantly, only antibodies and fragments of antibodies are modified; the representation of antigens in the complex is unchanged.
+Add the IMGT color scheme, label antibody regions on a selected protein, and highlight CDR loops. Select CDR loops independently from a table of Antibody Regions, for calculations or representational changes. The plugin modifies only antibodies and fragments of antibodies, and leaves the representation of antigens in the complex unchanged.
 
-The plugin is accessible through the Stacks menu. Select the antibody structure in the Entry List, click Activate and then Run. The structure will update with heavy and light chains colored in grays and CDR loops colored according to the IMGT scheme.
+Find the plugin in the Stacks menu. Select the antibody structure in the Entry List, click Activate and then Run. The structure then updates, with heavy and light chains colored in grays and CDR loops colored according to the IMGT scheme.
 
 <vimg src="plugins-page/antibodies/image1.png" alt="The Stacks menu with Antibody Representation selected and its Activate button" />
 
@@ -19,16 +19,16 @@ The plugin is accessible through the Stacks menu. Select the antibody structure 
 </tbody>
 </table>
 
-*Output of run on PDB code 5GGS, PD-1 + pembrolizumab Fab and Regions Table. Note that only antibody portions are recolored and labeled; antigen protein remains as loaded*
+*Output of run on PDB code 5GGS, PD-1 + pembrolizumab Fab and Regions Table. Only the antibody portions recolored and labeled, with the antigen protein as loaded*
 
-Select CDR loops from the table by clicking on the labeled buttons.  The 3D structure will show selection highlights on the loops.
+Select CDR loops from the table by clicking the labeled buttons. The 3D structure then shows selection highlights on the loops.
 
 <vimg src="plugins-page/antibodies/image10.png" width="100%" alt="A close-up of PD-1 and the labeled CDR loops of 5GGS, with 2 loops selected in the 5GGS Regions table" />
 
 *5GGS close up of the interface of PD-1 with the CDR loops of the antibody fragment, with 2 loops selected in the table and on the structure*
 
 ## Application of CDR Selections
-Selection of CDR loops from the Regions table can be used in conjunction with other Nanome menus and plugins. Some examples of plugins are [Chemical Interactions](cheminteractions.md) and **High Quality Surfaces**.
+Use CDR loops selected in the Regions table with other Nanome menus and plugins, for example the [Chemical Interactions](cheminteractions.md) and **High Quality Surfaces** plugins.
 
 <table>
 <tbody>
@@ -50,7 +50,7 @@ Find interactions between the residues of the selected CDR loops and protein res
 3.  In the menu, confirm the selection of your protein, the selection of “Selected Atoms/Residues”, and make any adjustment to what interactions to show.
 4.  Click “Calculate”
 
-*The 5GGS close-up above shows the result: the dotted lines are the Chemical Interactions made by the residues of the 2 selected CDR loops.*
+*The result, in the 5GGS close-up above: the dotted lines are the Chemical Interactions made by the residues of the 2 selected CDR loops.*
 
 ### High Quality Surfaces on CDR loops
 
@@ -59,7 +59,7 @@ Add surfaces to any selection of CDR loops in 5 steps:
 1.  Make selections in the Regions table
 2.  Activate the High Quality Surfaces plugin from the Stacks menu to launch the plugin menu
 3.  In the menu, select the protein, and a chain that contains the selection or the entire protein.
-4.  In the right panel of the menu, set the Selection Only toggle to On. This will apply surfaces to the selected CDR loops in the Regions table, as well as any other selections made on the structure using the select tool, Entry List, or other menus.  
+4.  In the right panel of the menu, set the Selection Only toggle to On, to apply surfaces to the selected CDR loops in the Regions table, as well as any other selections made on the structure using the select tool, Entry List, or other menus.  
 5.  Click “Generate”, then adjust surface color and opacity.
 
 <vimg src="plugins-page/antibodies/image5.png" alt="The High Quality Surfaces menu with 5GGS as the entry and Selection Only on, beside the 5GGS Regions table with CDRH3 and CDRK3 selected" />

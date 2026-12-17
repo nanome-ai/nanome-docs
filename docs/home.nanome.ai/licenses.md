@@ -4,7 +4,7 @@ title: Manage Licenses
 
 # Manage Licenses
 
-You assign your licenses to people, and take them back, at [home.nanome.ai](https://home.nanome.ai).
+Assign your licenses to people, and take them back, at [home.nanome.ai](https://home.nanome.ai).
 
 <Steps>
 
@@ -31,7 +31,7 @@ You assign your licenses to people, and take them back, at [home.nanome.ai](http
 <ShotRow src="nanome-page/Licenses3.png" alt="An email address typed into a license row, with the check mark beside it">
 
 <UiList label="Assign a license">
-<UiItem icon="check" name="Check mark" area="53.2,31.7,2.5,35.0">Confirms the email typed in the row. Nanome emails that person, and the license is theirs once they confirm.</UiItem>
+<UiItem icon="check" name="Check mark" area="53.2,31.7,2.5,35.0">Confirm the email typed in the row. Nanome emails that person, and the license is theirs once they confirm.</UiItem>
 </UiList>
 
 </ShotRow>
@@ -41,7 +41,7 @@ You assign your licenses to people, and take them back, at [home.nanome.ai](http
 <ShotRow src="nanome-page/Licenses4.png" alt="The cross button on an assigned license">
 
 <UiList label="Unassign a license">
-<UiItem icon="x" name="Cross button" area="53.0,32.1,2.8,39.6">Takes the license back from that person.</UiItem>
+<UiItem icon="x" name="Cross button" area="53.0,32.1,2.8,39.6">Take the license back from that person.</UiItem>
 </UiList>
 
 </ShotRow>

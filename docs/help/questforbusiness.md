@@ -8,9 +8,9 @@ next: false
 
 # Quest for Business
 
-Quest for Business is now Meta Horizon managed services (HMS). On February 20, 2026, Meta stopped selling the business editions of Quest and made HMS licenses free. Organizations now buy the standard Quest 3 or 3S and enroll them in HMS, which Meta supports for those headsets through January 4, 2030.
+Quest for Business is now Meta Horizon managed services (HMS). On February 20, 2026, Meta stopped selling the business editions of Quest and made HMS licenses free. For an organization, buy the standard Quest 3 or 3S instead and enroll them in HMS, which Meta supports for those headsets through January 4, 2030.
 
-Getting Started covers managing Quest headsets for Nanome:
+To manage Quest headsets for Nanome, see Getting Started:
 
 <IconGrid label="Device management in Getting Started" :cols="3">
 <IconCard icon="devices" title="Choose an MDM" href="/getting-started#mdm">HMS, ArborXR or ManageXR, by headset and budget.</IconCard>

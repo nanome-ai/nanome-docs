@@ -60,7 +60,7 @@ export const FIXED = [
   { key: 'image', label: 'Image', desc: "The ligand's 2D drawing." },
   { key: 'entry', label: 'Entry', sortable: true, desc: 'The structure the ligand belongs to.' },
   { key: 'name', label: 'Name', sortable: true, desc: 'Chain, ligand code and residue number.' },
-  { key: 'tag', label: 'Tag', sortable: true, desc: "The ligand's tag. A dash means it has none." },
+  { key: 'tag', label: 'Tag', sortable: true, desc: "The ligand's tag, or a dash for none." },
 ]
 
 /**
@@ -84,7 +84,7 @@ export const COLUMNS = [
     web: 'HBA',
     tip: 'Hydrogen Bond Acceptors',
     rdkit: 'rdMolDescriptors.CalcNumHBA(mol)', // = Descriptors.NumHAcceptors
-    desc: "Hydrogen-bond acceptors, by RDKit's pattern-based definition. It differs from Lipinski's count of N plus O.",
+    desc: "Hydrogen-bond acceptors, by RDKit's pattern-based definition, which differs from Lipinski's count of N plus O.",
   },
   {
     key: 'HbondD',
@@ -92,7 +92,7 @@ export const COLUMNS = [
     web: 'HBD',
     tip: 'Hydrogen Bond Donors',
     rdkit: 'rdMolDescriptors.CalcNumHBD(mol)', // = Descriptors.NumHDonors
-    desc: "Hydrogen-bond donors, by RDKit's pattern-based definition. It differs from Lipinski's count of N-H plus O-H.",
+    desc: "Hydrogen-bond donors, by RDKit's pattern-based definition, which differs from Lipinski's count of N-H plus O-H.",
   },
   {
     // Nanome computes it with calcExactMW(mol, true) (RdkitCommandGenerateMetadata.cs
@@ -127,7 +127,7 @@ export const COLUMNS = [
     web: 'MW',
     tip: 'Molecular Weight',
     rdkit: 'Descriptors.ExactMolWt(mol)',
-    desc: "Monoisotopic (exact) mass in daltons, including hydrogens. It's usually a little lower than the average molecular weight that suppliers list.",
+    desc: "Monoisotopic (exact) mass in daltons, including hydrogens. Usually a little lower than the average molecular weight that suppliers list.",
   },
   {
     key: 'NumAliphaticRings',

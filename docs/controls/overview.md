@@ -33,7 +33,7 @@ title: Nanome Controls
 **Left controller**
 
 <UiList label="Left controller">
-<UiItem name="Left Top Button" area="26.9,19.9,7.2,9.5">Press to open and close the action menu, which allows quick access to tools.</UiItem>
+<UiItem name="Left Top Button" area="26.9,19.9,7.2,9.5">Press to open and close the action menu, for quick access to tools.</UiItem>
 <UiItem name="Left Joystick" area="15.0,23.3,8.6,11.6">Move left/right when using the Medchem tool to switch the Medchem tab. Move up/down when grabbing an object to push/pull the object.</UiItem>
 <UiItem name="Menu Button" area="19.5,37.4,4.7,6.1">Press to open the settings/help menu.</UiItem>
 </UiList>
@@ -47,10 +47,10 @@ title: Nanome Controls
 **Joystick**
 
 <UiList label="Joystick">
-<UiItem name="Left stick" area="35.9,35.7,4.7,9.9">Modifier: while clicked, rotate axes is MAX.</UiItem>
-<UiItem name="L3" area="37.0,38.2,2.4,5.0">Modifier: while clicked, move axes is MAX.</UiItem>
-<UiItem name="Right stick" area="49.6,46.7,4.9,10.1">Set move axes to low preset.</UiItem>
-<UiItem name="R3" area="50.8,49.2,2.5,5.1">Modifier: while clicked, rotate axes is MAX.</UiItem>
+<UiItem name="Left stick" area="35.9,35.7,4.7,9.9">Move left, right, forward and back.</UiItem>
+<UiItem name="L3" area="37.0,38.2,2.4,5.0">Press to jump to the highest move preset.</UiItem>
+<UiItem name="Right stick" area="49.6,46.7,4.9,10.1">Turn, and look up or down.</UiItem>
+<UiItem name="R3" area="50.8,49.2,2.5,5.1">Press to jump to the highest rotate preset.</UiItem>
 </UiList>
 
 **D-Pad**
@@ -88,7 +88,7 @@ title: Nanome Controls
 **Axes values preset**
 
 <UiList label="Axes values preset">
-<UiItem name="Presets">Low: Max = 1.5. Medium: Max = 3. High: Max = 5. Max: Max = 10.</UiItem>
+<UiItem name="Presets">Six speeds each for moving and rotating, from lowest to highest: 0.375, 0.75, 1.5, 2.5, 5 and 10.</UiItem>
 </UiList>
 
 </ShotRow>

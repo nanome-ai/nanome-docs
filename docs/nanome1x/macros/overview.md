@@ -4,7 +4,7 @@ title: Macros in Nanome
 
 # Macros in Nanome
 
-Macros are custom shortcuts you program yourself to speed up your work.
+Custom shortcuts you program yourself to speed up your work.
 
 <vimg src="macros-page/macros.gif" alt="Running the SiteView.All macro from the Macro menu, which changes how the protein is shown" />
 
@@ -18,14 +18,14 @@ Nanome macros provide functionality for all of the following:
 - Search and find (Locate, search or find molecular structures, residues, atoms etc. within the scene)
 - Menu manipulation (read, locate and move the UI menus available to the user)
 - User manipulation (read, locate and move the User that is using the macro)
-- Store manipulation (allow you to save/load states between macros)
+- Store manipulation (save/load states between macros)
 - System manipulation (The basic functions to read and write files locally)
 - Primitive types (The basic types used by the different API functions)
-- Network manipulation (For experts: lets you fine-tune everything that the user can see)
+- Network manipulation (For experts: fine-tune everything that the user can see)
 
 ## Using Macros
 
-You can open macros from the Macro submenu on your wrist or on the left side of the Entry List. Some preset macros are already there, and several of them focus on a protein's active sites.
+Open macros from the Macro submenu on your wrist or on the left side of the Entry List. Some preset macros are already there, and several of them focus on a protein's active sites.
 
 ## Building Your Own Macros
 
@@ -37,7 +37,7 @@ Click the folder named ‘Build’, then ‘BuildAssets’, then ‘Macros’. T
 
 <vimg src="macros-page/macros2.png" alt="File Explorer in Build, BuildAssets, Macros, with the SiteView.All, SiteView.Cycle and SiteView.Selection Lua files" />
 
-Each of these Lua files will appear in your Macro menu as a separate Macro.
+A separate Macro in your Macro menu for each of these Lua files.
 
 1. Create a new file: “MyNewMacro.lua” (or MyNewMacro.lua.txt) on your desktop
 2. Edit and save the macro file
@@ -45,7 +45,7 @@ Each of these Lua files will appear in your Macro menu as a separate Macro.
 
 ## Hello world!
 
-A macro can be just a few lines of code.
+A macro in just a few lines of code:
 
 ```lua
 --[[
@@ -57,20 +57,20 @@ function main ()
 end;
 ```
 
-The programming language used here is Lua.
+Programming language: Lua.
 See: [https://www.lua.org/start.html](https://www.lua.org/start.html)
 
 ## Available Commands
 
-A macro has access to all of Nanome’s capabilities through custom functions:
+Custom functions that give a macro access to all of Nanome’s capabilities:
 
 See: [https://github.com/nanome-ai/nanome-macros/blob/master/Documentation/API.md](https://github.com/nanome-ai/nanome-macros/blob/master/Documentation/API.md)
 
 ## Sharing Macros
 
-Macros can be shared by copy/pasting the “.lua” file on different machines.
+Share macros by copy/pasting the “.lua” file on different machines.
 
-You can store the macros in one of the following supported folders (configurable in the config-file):
+Store the macros in one of the following supported folders (configurable in the config-file):
 
 ```text
 C:\Users\<USERNAME>\Desktop\
@@ -80,4 +80,4 @@ C:\Users\<USERNAME>\Documents\Nanome\
 C:\Users\<USERNAME>\Documents\Nanome\Macros\
 ```
 
-Optionally, a macro can be hosted through an HTTP server (configurable in the config-file).
+Optionally, host a macro through an HTTP server (configurable in the config-file).

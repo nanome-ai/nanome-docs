@@ -43,11 +43,11 @@ Each Nanome account has 1 of 4 seats. The seat decides where you can work, in th
 
 </CardGrid>
 
-Every new account gets a 14-day Full license trial, with no credit card required.
+A 14-day Full license trial for every new account, with no credit card required.
 
 ## Compare the seats {#compare}
 
-✓ is included and — is not. Features marked *coming soon* are listed on the pricing page but not available yet.
+✓ for included, — for not included. Features marked *coming soon*: listed on the pricing page but not available yet.
 
 ### <AppIcon name="world" /> Web (app.nanome.ai) {#web}
 
@@ -85,7 +85,7 @@ Every new account gets a 14-day Full license trial, with no credit card required
 | External integrations and tools | Credits-based | Credits-based | Credits-based | Credits-based |
 | Scientific agents with autonomous tool use | Credits-based | Credits-based | Credits-based | Credits-based |
 
-Credits can be bought with any seat. They pay for tool calls, agentic use and MCP calls. More at [nanome.ai/integrations](https://nanome.ai/integrations) and [nanome.ai/agents](https://nanome.ai/agents).
+Credits for tool calls, agentic use and MCP calls, available to buy with any seat. More at [nanome.ai/integrations](https://nanome.ai/integrations) and [nanome.ai/agents](https://nanome.ai/agents).
 
 ### <AppIcon name="layout-grid" /> Workspace and organization {#workspace}
 
@@ -120,14 +120,14 @@ As listed on [nanome.ai/pricing](https://nanome.ai/pricing) in October 2026, bil
 | Commercial: Cloud or Enterprise | Full Web Seat, Collab, Full Seat | By quote |
 
 - **Academic: Department** also includes syllabus and course implementation assistance, devices that the Nanome support team or a deployment partner can manage, and shared molecular file storage.
-- **Commercial: Cloud** runs on a single-tenant Nanome-hosted stack with premium support. **Commercial: Enterprise** is deployed behind the organization's firewall, on a private cloud or on-premise; its network needs are in [Getting Started](/getting-started#on-prem).
-- Customers in Japan contact Nanome's partner, Fujitsu.
+- **Commercial: Cloud** runs on a single-tenant Nanome-hosted stack with premium support. **Commercial: Enterprise** is deployed behind the organization's firewall, on a private cloud or on-premise; for its network needs, see [Getting Started](/getting-started#on-prem).
+- In Japan, contact Nanome's partner, Fujitsu.
 
 For a quote, use **Contact us** on [nanome.ai/pricing](https://nanome.ai/pricing#contact-form).
 
 ## <AppIcon name="list" /> Assigning seats {#assign}
 
-An admin assigns seats at home.nanome.ai under **Licenses** > **Assign Users**, using each user's account email. Step by step: [Manage Licenses](/home.nanome.ai/licenses). [Accounts & licenses](/getting-started#account) in Getting Started covers getting a whole team ready.
+An admin assigns seats at home.nanome.ai under **Licenses** > **Assign Users**, using each user's account email. Step by step: [Manage Licenses](/home.nanome.ai/licenses). To get a whole team ready, see [Accounts & licenses](/getting-started#account) in Getting Started.
 
 <style scoped>
 /* The 5 seat tables share column widths, so each seat's column starts at the same x in every table. */
