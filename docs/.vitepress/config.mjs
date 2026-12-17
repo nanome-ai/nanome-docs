@@ -384,7 +384,7 @@ export default defineConfig({
         link: '/'
       },
       {
-        text: 'Nanome',
+        text: 'Nanome Discovery Platform',
         collapsed: true,
         items: [
           {

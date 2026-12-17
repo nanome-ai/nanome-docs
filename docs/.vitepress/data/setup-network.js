@@ -138,7 +138,7 @@ export const ONPREM_OUTBOUND = [
 ]
 
 export const ONPREM_ALLOWLIST = [
-  'Nanome v2 on a private VM (on-prem deployments only, not Nanome cloud)',
+  'Nanome Discovery Platform on a private VM (on-prem deployments only, not Nanome cloud)',
   '  VM inbound: TCP 80 (HTTP)',
   '  VM inbound: TCP 443 (HTTPS), only if SSL certificates are provisioned',
   '  Headsets and browsers reach the VM only through the names below.',

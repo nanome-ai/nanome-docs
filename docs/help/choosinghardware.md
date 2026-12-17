@@ -7,7 +7,7 @@ pageClass: n-wide
 
 <Callout type="note" title="Nanome XR, as of 2.7.1">
 
-Hardware for the current release of Nanome. For Nanome Classic (v1.24), see
+Hardware for Nanome Discovery Platform, the current release. For Nanome Classic (v1.24), see
 [Choosing Hardware (Nanome Classic)](/help/choosinghardware-classic).
 
 </Callout>

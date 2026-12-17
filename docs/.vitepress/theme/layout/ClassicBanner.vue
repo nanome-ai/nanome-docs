@@ -1,6 +1,6 @@
 <script setup>
 /**
- * A notice above every Nanome Classic page, pointing at the v2 sections.
+ * A notice above every Nanome Classic page, pointing at the current sections.
  *
  * Classic pages are found by source path, so a new page under `nanome1x/` gets
  * the banner without anyone remembering to add it. `classic: true` in a page's
@@ -24,7 +24,7 @@ const show = computed(() => {
   <aside v-if="show" class="n-classic" aria-label="Nanome Classic notice">
     <p class="n-classic__text">
       <strong>This page is for Nanome Classic (v1.24).</strong>
-      For the current release, Nanome v2, see
+      For the current release, Nanome Discovery Platform (formerly Nanome v2), see
       <a :href="withBase('/nanome_v2/overview')">Nanome XR</a> and
       <a :href="withBase('/nanome_web/overview')">Nanome Web</a>
       (<a href="https://app.nanome.ai" target="_blank" rel="noopener">app.nanome.ai</a>).
