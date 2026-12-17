@@ -8,7 +8,7 @@ Nanome in a headset, with the same projects, workspaces and scenes as [Nanome We
 
 <Callout type="note" title="Looking for Nanome Classic?">
 
-Docs for Nanome XR, version 2. For Nanome Classic (v1.24), the earlier headset app, see the [Nanome Classic docs](/nanome1x/overview). Icons in the Meta Horizon Store: purple for Nanome XR, blue for Classic.
+Docs for Nanome XR, the headset app of Nanome Discovery Platform (formerly Nanome v2). For Nanome Classic (v1.24), the earlier headset app, see the [Nanome Classic docs](/nanome1x/overview). Icons in the Meta Horizon Store and the headset's library: a dark logo on white for Nanome Discovery Platform, a white logo on blue for Nanome Classic.
 
 </Callout>
 

@@ -13,7 +13,7 @@ From boxed headsets to a shared session. For the best experience, use a headset.
 
 <Callout type="note" title="Looking for Nanome Classic?">
 
-Setup for Nanome XR, version 2. For Nanome Classic (v1.24), the earlier headset app, see the [Nanome Classic docs](/nanome1x/overview). In the Meta Horizon Store, Nanome XR has the purple icon and Classic the blue one.
+Setup for Nanome XR, the headset app of Nanome Discovery Platform (formerly Nanome v2). For Nanome Classic (v1.24), the earlier headset app, see the [Nanome Classic docs](/nanome1x/overview). Icons in the Meta Horizon Store and the headset's library: a dark logo on white for Nanome Discovery Platform, a white logo on blue for Nanome Classic.
 
 </Callout>
 
@@ -152,7 +152,7 @@ team.
 
 <ChooserResult when="device=meta fleet=one" verdict="No MDM needed.">
 
-Install Nanome on the headset from the Meta Horizon Store and sign in with its
+Install Nanome Discovery Platform on the headset from the Meta Horizon Store and sign in with its
 own Nanome account. Device management is worth adding once headsets are
 shared or spread across a team.
 
@@ -191,7 +191,7 @@ February 20, 2026, and compatible with Quest 2, 3, 3S, and Pro.
 
 - Enroll Meta Quest headsets and run them without personal Meta accounts
 - Device presets, Wi-Fi profiles, app and file push, and remote wipe
-- Install Nanome from the Managed App Store under Discover Apps
+- Install Nanome Discovery Platform from the Managed App Store under Discover Apps
 
 [Go to the HMS setup guide →](#mdm-setup)
 
@@ -268,7 +268,7 @@ renamed it.
 - Run shared headsets without personal Meta accounts, with a fresh session for
   each user
 - Device presets, Wi-Fi profiles, app and file push, and remote wipe
-- Nanome listed in the Managed App Store under Discover Apps
+- Nanome Discovery Platform listed in the Managed App Store under Discover Apps
 - Current version supported by Meta for Quest 3 and 3S through January 4, 2030,
   with no stated date for Quest 2 and Pro
 
@@ -348,7 +348,7 @@ Meta Quest headsets only.
    Horizon Device Setup app, straight into Shared Mode, with no account needed.
 4. In [Device Manager](https://devicemanager.meta.com), put shared headsets in a
    Shared Mode device preset and assign the Wi-Fi network to it.
-5. Add Nanome from **Apps & Content** > **Discover Apps** in Device Manager.
+5. Add Nanome Discovery Platform from **Apps & Content** > **Discover Apps** in Device Manager.
 
 </Steps>
 
@@ -400,7 +400,7 @@ vary by model.
    upload the token.
 4. During each headset's setup, choose **Connect to your organization** and
    enter the code at work.meta.com/device.
-5. Save Nanome in HMS **Discover Apps**, export the app list as a CSV, and
+5. Save Nanome Discovery Platform in HMS **Discover Apps**, export the app list as a CSV, and
    import it in ManageXR under **VR Content** > **Add Content** > **Meta Horizon
    Store Apps**. Repeat that export when the app list changes. With a private
    Nanome server, upload the matching APK instead.
@@ -514,9 +514,9 @@ headset's browser.
 
 ### <AppIcon name="server" /> On-prem or private VM {#on-prem}
 
-Only for Nanome v2 on the organization's own Linux VM. Skip these checks on
-Nanome cloud. For installation, see Nanome's
-[v2 deployment guide](https://nanome.ai/deploy).
+Only for Nanome Discovery Platform on the organization's own Linux VM. Skip
+these checks on Nanome cloud. For installation, see Nanome's
+[deployment guide](https://nanome.ai/deploy) (titled Nanome v2 Deployment).
 
 <AccordionGroup label="6 checks for on-prem">
 
@@ -658,15 +658,16 @@ the latest release.
 
 <Steps>
 
-1. On the headset, open the Store and search for **Nanome v2**.
-2. Install the app with the purple icon. The blue icon is Nanome Classic.
+1. On the headset, open the Store and search for **Nanome Discovery Platform**.
+2. Install the app with a dark logo on white. Nanome Classic and Nanome AppLab,
+   with white logos on blue, are the earlier headset app.
 
 </Steps>
 
-[Open the store listing](https://www.meta.com/experiences/nanome-v2/25124020873911281/)
+[Open the store listing](https://www.meta.com/experiences/nanome-discovery-platform/25124020873911281/)
 
-Headsets in HMS Shared Mode can't open the consumer store, so push Nanome to
-them from Discover Apps through an MDM.
+Headsets in HMS Shared Mode can't open the consumer store, so push Nanome
+Discovery Platform to them from Discover Apps through an MDM.
 
 </ChooserResult>
 
@@ -695,8 +696,8 @@ either sideloaded or through an MDM.
 
 <ChooserResult when="method=store device=windows" verdict="Not available from a store.">
 
-Current Nanome for Windows isn't sold through a store (the Steam listing is
-Nanome Classic). Download it directly.
+Current Nanome for Windows isn't sold through a store (the Steam listing,
+named Nanome, is Nanome Classic). Download it directly.
 
 </ChooserResult>
 
@@ -705,11 +706,11 @@ Nanome Classic). Download it directly.
 Enroll Quest headsets through HMS first, then add Nanome from each MDM's own
 app library:
 
-- HMS: add Nanome from **Apps & Content** > **Discover Apps** in Device
+- HMS: add Nanome Discovery Platform from **Apps & Content** > **Discover Apps** in Device
   Manager, or upload the APK as a private app.
 - ArborXR: upload the APK to **Content Library** and assign it to a device
   group.
-- ManageXR: save Nanome in HMS Discover Apps and import the exported list
+- ManageXR: save Nanome Discovery Platform in HMS Discover Apps and import the exported list
   under **VR Content** > **Add Content** > **Meta Horizon Store Apps**, or
   upload the APK under VR Content.
 

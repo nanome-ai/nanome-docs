@@ -25,7 +25,7 @@ Answers tagged **Classic** describe Nanome Classic (v1.24), the earlier headset 
 
 <Accordion title="What is Nanome?" teaser="Collaborative molecular modeling for researchers, in a headset or a browser.">
 
-A collaborative molecular modeling tool made for professional researchers working on structures and proteins at the nano scale. Nanome runs in a headset as Nanome XR and in a browser as Nanome Web, with MARA, Nanome's AI assistant, built in. You can analyze the 3D arrangement of molecules from inside a protein binding pocket, surround yourself with crystal data, or show your ligand design to colleagues in the same virtual room. Made for structural biologists, crystallographers, computational chemists, medicinal chemists and protein engineers.
+A collaborative molecular modeling tool made for professional researchers working on structures and proteins at the nano scale. Nanome Discovery Platform runs in a headset as Nanome XR and in a browser as Nanome Web, with MARA, Nanome's AI assistant, built in. You can analyze the 3D arrangement of molecules from inside a protein binding pocket, surround yourself with crystal data, or show your ligand design to colleagues in the same virtual room. Made for structural biologists, crystallographers, computational chemists, medicinal chemists and protein engineers.
 
 </Accordion>
 
@@ -79,13 +79,19 @@ Yes. Nanome XR and Nanome Web sign in, check your license and open workspaces ov
 
 ## <AppIcon name="download" /> Download and updates {#download}
 
-<AccordionGroup label="2 questions">
+<AccordionGroup label="3 questions">
+
+<Accordion title="Where did Nanome v2 go?" teaser="Renamed Nanome Discovery Platform in December 2026.">
+
+Nanome v2 is now Nanome Discovery Platform: Nanome XR in a headset and Nanome Web in a browser. In the Meta Horizon Store and the headset's library, look for **Nanome Discovery Platform**, with a dark logo on white. Nanome Classic (v1.24) and Nanome AppLab, the old App Lab listing, have white logos on blue. Both are the earlier headset app. To install, see [Download &amp; install](/getting-started#install).
+
+</Accordion>
 
 <Accordion title="Where can I download Nanome?" teaser="See Download &amp; install in Getting Started.">
 
-For Nanome XR on each headset, see [Download &amp; install](/getting-started#install).
+For Nanome XR on each headset, install Nanome Discovery Platform: see [Download &amp; install](/getting-started#install).
 
-Download Nanome Classic free from all major VR stores, including Oculus, Steam and VivePort, or directly from the [Versions page](https://nanome.ai/versions). Premium versions with upgraded features are for sale on our website.
+Download Nanome Classic free from the Meta Horizon Store (as Nanome Classic), Steam and Viveport (as Nanome), or directly from the [Versions page](https://nanome.ai/versions). Premium versions with upgraded features are for sale on our website.
 
 </Accordion>
 
